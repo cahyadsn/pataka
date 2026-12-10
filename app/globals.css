@@ -1,12 +1,9 @@
 :root {
   --tanah: #2a1c12;
-  --tanah-tua: #1c120b;
-  --cokelat: #4b3320;
   --cokelat-muda: #6d4c2f;
   --emas: #b6913f;
   --emas-terang: #dcb866;
   --kertas: #f7ecd7;
-  --kertas-tua: #efe0c4;
   --tinta: #38271a;
   --tinta-lembut: #6a5238;
   --garis: #cdb48a;
@@ -475,7 +472,7 @@ button {
     background 0.15s ease;
 }
 
-.pilih:hover:not(:disabled) {
+.pilih:hover {
   border-color: var(--emas);
   transform: translateY(-1px);
   box-shadow: 0 8px 18px rgba(78, 54, 27, 0.16);

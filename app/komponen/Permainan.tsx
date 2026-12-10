@@ -9,7 +9,6 @@ import {
   salinStatus,
   type BabNode,
   type Pilihan,
-  type Status,
 } from "@/lib/naskah";
 
 type RiwayatButir = {
@@ -29,7 +28,6 @@ type Simpanan = {
   versi: 1;
   nodeId: string | null;
   node: BabNode;
-  status: Status;
   riwayat: RiwayatButir[];
   akhir: Akhir | null;
 };
@@ -61,18 +59,11 @@ export default function Permainan() {
   const [tahap, setTahap] = useState<"pembuka" | "cerita" | "akhir">("pembuka");
   const [node, setNode] = useState<BabNode | null>(null);
   const [nodeId, setNodeId] = useState<string | null>(null);
-  const [status, setStatus] = useState<Status>({
-    nyawa: 3,
-    petunjuk: [],
-    barang: [],
-    lokasi: "Trowulan",
-  });
   const [riwayat, setRiwayat] = useState<RiwayatButir[]>([]);
   const [akhir, setAkhir] = useState<Akhir | null>(null);
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
   const [siap, setSiap] = useState(false);
 
-  const panggungRef = useRef<HTMLDivElement | null>(null);
   const sudahTampil = useRef(false);
 
   /* ---------- simpan & pulihkan ---------- */
@@ -87,7 +78,6 @@ export default function Permainan() {
       const simpul = ambilNode(simpan.nodeId) ?? simpan.node;
       setNode(salinNode(simpul));
       setNodeId(simpan.nodeId);
-      setStatus(salinStatus(simpul.status));
       setRiwayat(Array.isArray(simpan.riwayat) ? simpan.riwayat : []);
 
       // Node akhir (pilihan kosong) selalu membuka layar penutup.
@@ -119,11 +109,10 @@ export default function Permainan() {
       versi: 1,
       nodeId,
       node,
-      status,
       riwayat,
       akhir: tahap === "akhir" ? akhir : null,
     });
-  }, [siap, tahap, node, nodeId, status, riwayat, akhir, simpan]);
+  }, [siap, tahap, node, nodeId, riwayat, akhir, simpan]);
 
   /* ---------- gulir ke atas ---------- */
 
@@ -143,7 +132,6 @@ export default function Permainan() {
     simpan(null);
     setNode(salinNode(awal));
     setNodeId(NODE_AWAL);
-    setStatus(salinStatus(awal.status));
     setRiwayat([]);
     setAkhir(null);
     setTahap("cerita");
@@ -157,18 +145,12 @@ export default function Permainan() {
   const pilih = (p: Pilihan) => {
     if (!node) return;
 
-    const riwayatBaru: RiwayatButir[] = [
-      ...riwayat,
-      { bab: node.bab, judul: node.judul, pilihan: p.teks },
-    ];
-
     const berikut = ambilNode(p.next);
     if (!berikut) return;
 
     setNode(salinNode(berikut));
     setNodeId(p.next);
-    setStatus(salinStatus(berikut.status));
-    setRiwayat(riwayatBaru);
+    setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
 
     if (berikut.pilihan.length === 0) {
       setAkhir(akhirDari(berikut));
@@ -221,6 +203,8 @@ export default function Permainan() {
       </main>
     );
   }
+
+  const { status } = node;
 
   if (tahap === "akhir" && akhir) {
     const judulPenutup = akhir.sebab === "nyawa" ? "Napasmu Habis" : "Kasus Ditutup";
@@ -375,7 +359,7 @@ export default function Permainan() {
           </div>
         </aside>
 
-        <main className="panggung" ref={panggungRef}>
+        <main className="panggung">
           <p className="bab-nomor">Bab {node.bab}</p>
           <h2 className="judul-bab">{node.judul}</h2>
           <p className="cerita">{node.cerita}</p>
