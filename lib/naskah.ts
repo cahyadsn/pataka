@@ -32,6 +32,11 @@ export const NASKAH = data as Naskah;
 export const NODE_AWAL = NASKAH.mulai;
 export const LATAR = NASKAH.latar;
 
+/** Nyawa maksimum yang dipakai naskah, dihitung dari semua simpul. */
+export const NYAWA_MAKS = Math.max(
+  ...Object.values(NASKAH.nodes).map((n) => n.status.nyawa),
+);
+
 export function ambilNode(id: string | null | undefined): BabNode | null {
   if (!id) return null;
   return NASKAH.nodes[id] ?? null;

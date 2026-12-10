@@ -431,6 +431,15 @@ button {
   text-wrap: balance;
 }
 
+.judul-bab:focus {
+  outline: none;
+}
+
+.judul-bab:focus-visible {
+  outline: 2px solid var(--merah);
+  outline-offset: 6px;
+}
+
 .cerita {
   margin-top: 18px;
   font-size: 1.03rem;
