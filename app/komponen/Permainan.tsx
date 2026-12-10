@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import {
   LATAR,
   NODE_AWAL,
+  NYAWA_MAKS,
   ambilNode,
   salinStatus,
   type BabNode,
@@ -20,7 +21,6 @@ type RiwayatButir = {
 type Akhir = {
   judul: string;
   cerita: string;
-  sebab: "tuntas" | "nyawa";
   bab: number;
 };
 
@@ -50,7 +50,6 @@ function akhirDari(node: BabNode): Akhir {
   return {
     judul: node.judul,
     cerita: node.cerita,
-    sebab: node.status.nyawa <= 0 ? "nyawa" : "tuntas",
     bab: node.bab,
   };
 }
@@ -65,6 +64,7 @@ export default function Permainan() {
   const [siap, setSiap] = useState(false);
 
   const sudahTampil = useRef(false);
+  const judulRef = useRef<HTMLHeadingElement | null>(null);
 
   /* ---------- simpan & pulihkan ---------- */
 
@@ -122,6 +122,7 @@ export default function Permainan() {
       return;
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
+    if (tahap === "cerita") judulRef.current?.focus({ preventScroll: true });
   }, [node?.bab, node?.judul, tahap]);
 
   /* ---------- alur ---------- */
@@ -207,23 +208,17 @@ export default function Permainan() {
   const { status } = node;
 
   if (tahap === "akhir" && akhir) {
-    const judulPenutup = akhir.sebab === "nyawa" ? "Napasmu Habis" : "Kasus Ditutup";
-
-    const catatanPenutup =
-      akhir.sebab === "nyawa"
-        ? "Tenagamu habis sebelum kebenaran terbuka. Pataka itu masih hilang, dan malam menutup jejaknya."
-        : "Penyelidikan sampai di ujungnya. Lembaran terakhir catatanmu ditutup dengan cap keraton.";
-
     return (
       <div className="penutup">
         <div className="penutup-kartu">
           <p className="songket">Lembaran Terakhir</p>
-          <h2>{judulPenutup}</h2>
+          <h2>Kasus Ditutup</h2>
           <p className="cerita" style={{ marginTop: 14 }}>
             {akhir.cerita}
           </p>
           <p className="catatan-kecil" style={{ marginTop: 18 }}>
-            {catatanPenutup}
+            Penyelidikan sampai di ujungnya. Lembaran terakhir catatanmu ditutup dengan cap
+            keraton.
           </p>
 
           <div className="ringkasan">
@@ -235,7 +230,9 @@ export default function Permainan() {
             </div>
             <div className="ringkasan-baris">
               <strong>Nyawa</strong>
-              <span>{status.nyawa} dari 3</span>
+              <span>
+                {status.nyawa} dari {NYAWA_MAKS}
+              </span>
             </div>
             <div className="ringkasan-baris">
               <strong>Petunjuk</strong>
@@ -287,9 +284,11 @@ export default function Permainan() {
           <div className="panel-bagian">
             <p className="label">Nyawa</p>
             <div className="nyawa-baris">
-              <span className="nyawa-angka">{status.nyawa} / 3</span>
+              <span className="nyawa-angka">
+                {status.nyawa} / {NYAWA_MAKS}
+              </span>
               <span className="nyawa-pip" aria-hidden="true">
-                {[0, 1, 2].map((i) => (
+                {Array.from({ length: NYAWA_MAKS }, (_, i) => (
                   <span key={i} className={`pip ${i < status.nyawa ? "penuh" : "kosong"}`} />
                 ))}
               </span>
@@ -361,7 +360,9 @@ export default function Permainan() {
 
         <main className="panggung">
           <p className="bab-nomor">Bab {node.bab}</p>
-          <h2 className="judul-bab">{node.judul}</h2>
+          <h2 className="judul-bab" ref={judulRef} tabIndex={-1}>
+            {node.judul}
+          </h2>
           <p className="cerita">{node.cerita}</p>
 
           <div className="tombol-pilihan">
