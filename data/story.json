@@ -463,8 +463,8 @@
     },
     "b3cc": {
       "bab": 3,
-      "judul": "Ruang Kosong di Niche",
-      "cerita": "Kamu kembali ke gedhong dengan kain putih di tangan. Niche tempat pataka berdiri masih berbau dupa. Di alasnya ada sisa lilin merah dan butir garam. Kamu menyentuh dinding belakang niche. Sebuah papan kecil bergeser. Di belakangnya ada ruang sempit, dan di dalamnya sepotong kayu naga yang belum selesai diukir. Ukirannya kasar, dibuat cepat. Seseorang sedang membuat pengganti pataka, dan belum selesai. Kamu mendengar pintu di luar berderit. Langkah kaki berhenti. Kemudian suara perempuan bertanya, siapa di dalam.",
+      "judul": "Ruang Kosong di Ceruk Penyimpanan",
+      "cerita": "Kamu kembali ke gedhong dengan kain putih di tangan. Ceruk penyimpanan tempat pataka berdiri masih berbau dupa. Di alasnya ada sisa lilin merah dan butir garam. Kamu menyentuh dinding belakang ceruk penyimpanan. Sebuah papan kecil bergeser. Di belakangnya ada ruang sempit, dan di dalamnya sepotong kayu naga yang belum selesai diukir. Ukirannya kasar, dibuat cepat. Seseorang sedang membuat pengganti pataka, dan belum selesai. Kamu mendengar pintu di luar berderit. Langkah kaki berhenti. Kemudian suara perempuan bertanya, siapa di dalam.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -473,7 +473,7 @@
           "Bau dupa yang tidak biasa",
           "Dupa dipakai sebagai tirai, bukan upacara",
           "Kain putih berbau minyak melati, ada serbuk cendana dan garam",
-          "Ruang rahasia di niche, berisi ukiran naga kasar"
+          "Ruang rahasia di ceruk penyimpanan, berisi ukiran naga kasar"
         ],
         "barang": [
           "lentera",
@@ -785,7 +785,7 @@
     "b6b": {
       "bab": 6,
       "judul": "Timbangan yang Terlalu Ringan",
-      "cerita": "Kamu membawa ukiran naga itu ke gedhong dan menaruhnya di alas niche. Ukiran tiruan itu mengisi ruang, tetapi saat kamu mengangkatnya, beratnya tidak sepadan dengan pataka asli. Pataka asli terbuat dari kayu keras berlapis perak, kata Ki Rangga. Tiruan ini hanya kayu ringan. Artinya, pataka asli belum keluar dari Trowulan. Seseorang masih menyimpannya, menunggu waktu yang tepat untuk membawanya pergi. Ki Rangga menyebut satu tempat yang jarang diperiksa: gudang kecil di belakang balai catatan, tempat menyimpan kain upacara.",
+      "cerita": "Kamu membawa ukiran naga itu ke gedhong dan menaruhnya di alas ceruk penyimpanan. Ukiran tiruan itu mengisi ruang, tetapi saat kamu mengangkatnya, beratnya tidak sepadan dengan pataka asli. Pataka asli terbuat dari kayu keras berlapis perak, kata Ki Rangga. Tiruan ini hanya kayu ringan. Artinya, pataka asli belum keluar dari Trowulan. Seseorang masih menyimpannya, menunggu waktu yang tepat untuk membawanya pergi. Ki Rangga menyebut satu tempat yang jarang diperiksa: gudang kecil di belakang balai catatan, tempat menyimpan kain upacara.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -865,7 +865,7 @@
     "b7a": {
       "bab": 7,
       "judul": "Kesimpulan di Paseban",
-      "cerita": "Kamu meletakkan semua temuan di meja paseban: ukiran kasar, salinan halaman, ceper dupa, kain putih. Ki Rangga menolak percaya. Ia bilang juru tulis itu bekerja di keraton sejak kecil. Arya Wira sudah memegang tali untuk mengikat, tetapi belum ada yang bisa menunjukkan di mana pataka asli berada. Bukti masih berupa bayangan. Di luar, bedug menandai tengah malam. Upacara besar digelar tiga hari lagi, dan pataka harus berdiri di niche sebelum pagi itu. Ki Rangga akhirnya berkata pelan: perempuan itu selalu pulang paling akhir.",
+      "cerita": "Kamu meletakkan semua temuan di meja paseban: ukiran kasar, salinan halaman, ceper dupa, kain putih. Ki Rangga menolak percaya. Ia bilang juru tulis itu bekerja di keraton sejak kecil. Arya Wira sudah memegang tali untuk mengikat, tetapi belum ada yang bisa menunjukkan di mana pataka asli berada. Bukti masih berupa bayangan. Di luar, bedug menandai tengah malam. Upacara besar digelar tiga hari lagi, dan pataka harus berdiri di ceruk penyimpanan sebelum pagi itu. Ki Rangga akhirnya berkata pelan: perempuan itu selalu pulang paling akhir.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -987,7 +987,7 @@
     "b8": {
       "bab": 8,
       "judul": "Tiga Jalan Menjelang Fajar",
-      "cerita": "Semua bukti sudah di tanganmu, tetapi pataka asli belum. Fajar masih dua jam. Arya Wira menunggu perintah, Ki Rangga menunggu keyakinan. Ni Larasati ada di balai catatan, lampunya menyala. Kamu bisa memasang jebakan di niche dan menunggu siapa yang datang menukar tiruan. Kamu bisa membongkar semuanya di paseban sekarang, di depan para pembesar, dan berharap bukti cukup. Atau kamu bisa menyusur sungai utara, karena perahu kecil itu sudah dua kali bergerak malam ini. Satu jalan harus dipilih sebelum bedug berbunyi.",
+      "cerita": "Semua bukti sudah di tanganmu, tetapi pataka asli belum. Fajar masih dua jam. Arya Wira menunggu perintah, Ki Rangga menunggu keyakinan. Ni Larasati ada di balai catatan, lampunya menyala. Kamu bisa memasang jebakan di ceruk penyimpanan dan menunggu siapa yang datang menukar tiruan. Kamu bisa membongkar semuanya di paseban sekarang, di depan para pembesar, dan berharap bukti cukup. Atau kamu bisa menyusur sungai utara, karena perahu kecil itu sudah dua kali bergerak malam ini. Satu jalan harus dipilih sebelum bedug berbunyi.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -1010,7 +1010,7 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Jebakan di niche gedhong pusaka",
+          "teks": "Jebakan di ceruk penyimpanan gedhong pusaka",
           "next": "b9a"
         },
         {
@@ -1027,7 +1027,7 @@
     },
     "b9a": {
       "bab": 9,
-      "judul": "Jebakan di Niche",
+      "judul": "Jebakan di Ceruk Penyimpanan",
       "cerita": "Ni Larasati melangkah masuk tanpa lentera, seperti orang yang hafal jalannya. Ia membuka buntalan kain, dan pataka asli masih terbungkus di dalamnya. Ia belum sempat meletakkannya di alas. Kamu keluar dari tempat sembunyi. Ia tidak menjatuhkan apa pun. Ia hanya menatapmu dan berkata, kamu terlambat satu malam.",
       "status": {
         "nyawa": 3,
@@ -1591,14 +1591,14 @@
     "b11e": {
       "bab": 11,
       "judul": "Paseban Sebelum Fajar",
-      "cerita": "Para pembesar duduk di paseban, dan pataka asli belum berdiri di niche. Bukti di meja cukup untuk menuduh, tetapi belum cukup untuk menutup kasus. Ni Larasati berdiri di baris belakang tanpa diikat. Bedug ketiga akan berbunyi dalam satu jam. Setelah itu, kasus ini ditutup apa pun hasilnya.",
+      "cerita": "Para pembesar duduk di paseban, dan pataka asli belum berdiri di ceruk penyimpanan. Bukti di meja cukup untuk menuduh, tetapi belum cukup untuk menutup kasus. Ni Larasati berdiri di baris belakang tanpa diikat. Bedug ketiga akan berbunyi dalam satu jam. Setelah itu, kasus ini ditutup apa pun hasilnya.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Lentera baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Pataka asli belum berdiri di niche",
+          "Pataka asli belum berdiri di ceruk penyimpanan",
           "Bukti cukup untuk menuduh",
           "Batas waktu satu jam"
         ],
@@ -1725,14 +1725,14 @@
     "b12a": {
       "bab": 12,
       "judul": "Tamat: Pataka Pulang",
-      "cerita": "Pataka asli kembali ke niche sebelum fajar. Ni Larasati mengaku tanpa berkelit: ia membuat tiruan untuk menutupi pencurian, lalu berniat menjual pataka kepada pedagang di muara. Ki Rangga menangis tanpa suara. Arya Wira membawa perempuan itu keluar paseban. Ketika matahari naik, bau dupa sudah hilang dari gedhong. Kamu menutup kasus ini dengan tangan yang bersih.",
+      "cerita": "Pataka asli kembali ke ceruk penyimpanan sebelum fajar. Ni Larasati mengaku tanpa berkelit: ia membuat tiruan untuk menutupi pencurian, lalu berniat menjual pataka kepada pedagang di muara. Ki Rangga menangis tanpa suara. Arya Wira membawa perempuan itu keluar paseban. Ketika matahari naik, bau dupa sudah hilang dari gedhong. Kamu menutup kasus ini dengan tangan yang bersih.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Lentera baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Pataka asli kembali ke niche",
+          "Pataka asli kembali ke ceruk penyimpanan",
           "Juru tulis mengaku dan ditahan"
         ],
         "barang": [
@@ -1747,7 +1747,7 @@
     "b12b": {
       "bab": 12,
       "judul": "Tamat: Benar Tanpa Bukti",
-      "cerita": "Kamu benar, dan itu tidak cukup. Ni Larasati dibebaskan karena bukti tidak menyentuh tangannya. Kaki tangannya membawa pataka asli ke kapal pedagang sebelum pagi. Tiga hari kemudian upacara digelar dengan tiruan di niche. Ki Rangga kehilangan tugasnya, dan Arya Wira dipindahkan ke gapura selatan. Di pasar, orang bercerita bahwa naga itu pulang sendiri.",
+      "cerita": "Kamu benar, dan itu tidak cukup. Ni Larasati dibebaskan karena bukti tidak menyentuh tangannya. Kaki tangannya membawa pataka asli ke kapal pedagang sebelum pagi. Tiga hari kemudian upacara digelar dengan tiruan di ceruk penyimpanan. Ki Rangga kehilangan tugasnya, dan Arya Wira dipindahkan ke gapura selatan. Di pasar, orang bercerita bahwa naga itu pulang sendiri.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -1770,7 +1770,7 @@
     "b12c": {
       "bab": 12,
       "judul": "Tamat: Naga di Seberang Air",
-      "cerita": "Perahu itu melewati tanjung sebelum kamu sampai. Di muara, kapal pedagang sudah menunggu dengan layar siap. Pataka asli meninggalkan Trowulan dalam peti yang ditutup kain, dan tidak ada yang bisa mengejarnya lagi. Ni Larasati tidak kembali ke balai catatan. Di niche gedhong, tiruan kayu berdiri dengan ukiran kasar, dan setiap orang yang lewat berpura-pura tidak melihat. Kasus ini ditutup dengan satu nama: penjaga gedhong yang lengang.",
+      "cerita": "Perahu itu melewati tanjung sebelum kamu sampai. Di muara, kapal pedagang sudah menunggu dengan layar siap. Pataka asli meninggalkan Trowulan dalam peti yang ditutup kain, dan tidak ada yang bisa mengejarnya lagi. Ni Larasati tidak kembali ke balai catatan. Di ceruk penyimpanan gedhong, tiruan kayu berdiri dengan ukiran kasar, dan setiap orang yang lewat berpura-pura tidak melihat. Kasus ini ditutup dengan satu nama: penjaga gedhong yang lengang.",
       "status": {
         "nyawa": 1,
         "petunjuk": [
@@ -1792,7 +1792,7 @@
     "b12d": {
       "bab": 12,
       "judul": "Tamat: Naga di Dasar Sungai",
-      "cerita": "Perahu itu pecah di atas batu. Peti panjang terlepas dan tenggelam sebelum kamu bisa meraihnya. Kamu ditarik ke tepi dengan lengan terluka. Penjaga menyisir dasar sungai sampai pagi, tetapi arus sudah membawanya ke hilir. Ni Larasati hilang di balik tanjung. Di niche gedhong, tiruan kayu berdiri dengan ukiran kasar. Pataka asli tidak pernah ditemukan, dan setiap orang menyebutnya terbawa banjir.",
+      "cerita": "Perahu itu pecah di atas batu. Peti panjang terlepas dan tenggelam sebelum kamu bisa meraihnya. Kamu ditarik ke tepi dengan lengan terluka. Penjaga menyisir dasar sungai sampai pagi, tetapi arus sudah membawanya ke hilir. Ni Larasati hilang di balik tanjung. Di ceruk penyimpanan gedhong pusaka, tiruan kayu berdiri dengan ukiran kasar. Pataka asli tidak pernah ditemukan, dan setiap orang menyebutnya terbawa banjir.",
       "status": {
         "nyawa": 1,
         "petunjuk": [
@@ -1884,7 +1884,7 @@
     "b12h": {
       "bab": 12,
       "judul": "Tamat: Nama yang Dibersihkan",
-      "cerita": "Kamu mengembalikan pataka ke niche tanpa upacara dan membakar salinan catatan di balai catatan. Ki Rangga tidak pernah tahu siapa yang mencurinya. Ni Larasati tetap bekerja sampai malam, dan lampunya tetap menyala. Kesalahan tidak jatuh pada siapa pun, tetapi kebenaran juga tidak pernah ditulis. Setiap kali kamu lewat gedhong, kamu menghitung langkah dan tidak berhenti.",
+      "cerita": "Kamu mengembalikan pataka ke ceruk penyimpanan tanpa upacara dan membakar salinan catatan di balai catatan. Ki Rangga tidak pernah tahu siapa yang mencurinya. Ni Larasati tetap bekerja sampai malam, dan lampunya tetap menyala. Kesalahan tidak jatuh pada siapa pun, tetapi kebenaran juga tidak pernah ditulis. Setiap kali kamu lewat gedhong, kamu menghitung langkah dan tidak berhenti.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -1907,7 +1907,7 @@
     "b12i": {
       "bab": 12,
       "judul": "Tamat: Perahu Terakhir",
-      "cerita": "Perahu itu lolos melewati rantai. Di buritan, Ni Larasati berdiri dengan buntalan panjang, dan ia tidak menoleh lagi. Kamu memilih menyelamatkan peti yang jatuh, bukan mengejar perahunya. Pagi itu pataka kembali ke niche dengan tergesa, dibungkus kain yang basah. Keraton menutup kasus sebagai kecelakaan di sungai. Kamu tahu satu perahu masih berlayar, dan kamu tidak pernah menyebut namanya.",
+      "cerita": "Perahu itu lolos melewati rantai. Di buritan, Ni Larasati berdiri dengan buntalan panjang, dan ia tidak menoleh lagi. Kamu memilih menyelamatkan peti yang jatuh, bukan mengejar perahunya. Pagi itu pataka kembali ke ceruk penyimpanan dengan tergesa, dibungkus kain yang basah. Keraton menutup kasus sebagai kecelakaan di sungai. Kamu tahu satu perahu masih berlayar, dan kamu tidak pernah menyebut namanya.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -1953,7 +1953,7 @@
     "b12k": {
       "bab": 12,
       "judul": "Tamat: Arus Malam",
-      "cerita": "Arus menarikmu ke bawah sebelum kamu mencapai perahu. Air dingin mengisi mulut dan telingamu. Obor di tepian menjauh, lalu menjadi titik kecil. Arya Wira melompat, tetapi arus lebih cepat dari tangannya. Pagi berikutnya mereka menemukan lentera dan surat tugasmu di tepi tanjung. Pataka asli tidak pernah kembali ke niche, dan namamu dicatat sebagai juru tulis yang tenggelam saat bertugas.",
+      "cerita": "Arus menarikmu ke bawah sebelum kamu mencapai perahu. Air dingin mengisi mulut dan telingamu. Obor di tepian menjauh, lalu menjadi titik kecil. Arya Wira melompat, tetapi arus lebih cepat dari tangannya. Pagi berikutnya mereka menemukan lentera dan surat tugasmu di tepi tanjung. Pataka asli tidak pernah kembali ke ceruk penyimpanan, dan namamu dicatat sebagai juru tulis yang tenggelam saat bertugas.",
       "status": {
         "nyawa": 0,
         "petunjuk": [
