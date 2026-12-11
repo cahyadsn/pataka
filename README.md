@@ -24,6 +24,12 @@ npm run build
 npm start
 ```
 
+Untuk memeriksa naskah (tautan pilihan dan simpul akhir):
+
+```bash
+npm run cek-naskah
+```
+
 ## Isi app
 
 - Halaman pembuka: judul, latar, tombol Mulai.
