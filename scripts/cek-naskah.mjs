@@ -69,10 +69,11 @@ if (nodes[mulai]) {
 const yatim = semua.filter((id) => !tercapai.has(id));
 if (yatim.length) gagal(`simpul tidak bisa dicapai dari "${mulai}": ${yatim.join(", ")}`);
 
-// Simpul akhir: tepat 3, `pilihan: []`, dan bisa dicapai.
+// Simpul akhir: tepat 13 (3 lama + 10 baru), `pilihan: []`, dan bisa dicapai.
+const JUMLAH_AKHIR = 13;
 const akhir = semua.filter((id) => Array.isArray(nodes[id]?.pilihan) && nodes[id].pilihan.length === 0);
-if (akhir.length !== 3) {
-  gagal(`jumlah simpul akhir ${akhir.length}, harus 3; ditemukan: ${akhir.join(", ") || "tidak ada"}`);
+if (akhir.length !== JUMLAH_AKHIR) {
+  gagal(`jumlah simpul akhir ${akhir.length}, harus ${JUMLAH_AKHIR}; ditemukan: ${akhir.join(", ") || "tidak ada"}`);
 }
 
 // Simpul dengan pilihan tetapi tanpa tujuan disebut buntu, bukan akhir.

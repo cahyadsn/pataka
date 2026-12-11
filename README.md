@@ -2,7 +2,7 @@
 
 Game cerita interaktif "pilih sendiri petualanganmu" berbahasa Indonesia. Latar: Trowulan, Kerajaan Majapahit, tahun 1350-an. Kamu berperan sebagai juru tulis keraton yang menyelidiki hilangnya pataka dari gedhong pusaka.
 
-Seluruh cerita, bab 1 sampai bab 10, ada di `data/story.json`. Tidak ada kunci API, tidak ada panggilan ke luar, dan tidak perlu jaringan.
+Seluruh cerita, bab 1 sampai bab 12, ada di `data/story.json`. Tidak ada kunci API, tidak ada panggilan ke luar, dan tidak perlu jaringan.
 
 **Main langsung di browser:** <https://pataka-virid.vercel.app>
 
@@ -33,16 +33,18 @@ npm run cek-naskah
 ## Isi app
 
 - Halaman pembuka: judul, latar, tombol Mulai.
-- 32 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, lalu 19 simpul bab 4-10.
+- 58 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 16 simpul bab 4-9, lalu 8 simpul bab 10, 8 simpul bab 11, dan 13 simpul akhir di bab 12.
 - Panel status: nyawa, lokasi, petunjuk, barang. Di layar kecil panel pindah ke atas cerita.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Ulangi dari awal**.
-- Tiga akhir berbeda di bab 10: **Tamat: Pataka Pulang**, **Tamat: Benar Tanpa Bukti**, dan **Tamat: Naga di Seberang Air**. Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**.
+- 13 akhir berbeda di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, dan **Keris di Gang Sempit**.
+- Tiga di antaranya berakhir dengan kecelakaan atau kematian: **Arus Malam** (tenggelam), **Atap yang Retak** (jatuh dari atap), dan **Keris di Gang Sempit** (dibunuh kaki tangan). Simpulnya memakai `"nyawa": 0`.
+- Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**.
 
 ## Berkas penting
 
-- `data/story.json` — naskah lengkap bab 1-10. Teks cerita, judul, status, dan pilihan tidak disunting.
+- `data/story.json` — naskah lengkap bab 1-12.
 - `lib/naskah.ts` — tipe data, pemuat naskah, dan penggabung status.
 - `app/komponen/Permainan.tsx` — layar permainan, status, riwayat, simpanan.
 - `app/globals.css` — tema tanah, emas tua, dan cokelat.

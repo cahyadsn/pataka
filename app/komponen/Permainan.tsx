@@ -198,7 +198,7 @@ export default function Permainan() {
             Mulai
           </button>
           <p className="catatan-kecil">
-            Cerita bercabang · 10 bab · tiga akhir yang berbeda
+            Cerita bercabang · 12 bab · 13 akhir yang berbeda
           </p>
         </div>
       </main>
