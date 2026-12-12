@@ -35,6 +35,7 @@ npm run cek-naskah
 - Halaman pembuka: judul, latar, tombol Mulai.
 - 58 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 16 simpul bab 4-9, lalu 8 simpul bab 10, 8 simpul bab 11, dan 13 simpul akhir di bab 12.
 - Panel status: nyawa, lokasi, petunjuk, barang. Di layar kecil panel pindah ke atas cerita.
+- Galeri akhir: daftar 13 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Ulangi dari awal**.
@@ -47,6 +48,7 @@ npm run cek-naskah
 - `data/story.json` — naskah lengkap bab 1-12.
 - `lib/naskah.ts` — tipe data, pemuat naskah, dan penggabung status.
 - `app/komponen/Permainan.tsx` — layar permainan, status, riwayat, simpanan.
+- `app/komponen/Galeri.tsx` — galeri akhir dan hitungan akhir yang ditemukan.
 - `app/globals.css` — tema tanah, emas tua, dan cokelat.
 - `app/page.tsx`, `app/layout.tsx`, `app/icon.svg` — halaman, metadata, favicon.
 

@@ -37,6 +37,22 @@ export const NYAWA_MAKS = Math.max(
   ...Object.values(NASKAH.nodes).map((n) => n.status.nyawa),
 );
 
+export type AkhirDaftar = {
+  id: string;
+  bab: number;
+  judul: string;
+};
+
+/** Semua simpul akhir, urut menurut id, untuk galeri akhir. */
+export const DAFTAR_AKHIR: AkhirDaftar[] = Object.entries(NASKAH.nodes)
+  .filter(([, n]) => n.pilihan.length === 0)
+  .map(([id, n]) => ({
+    id,
+    bab: n.bab,
+    judul: n.judul.replace(/^Tamat:\s*/, ""),
+  }))
+  .sort((a, b) => a.id.localeCompare(b.id));
+
 export function ambilNode(id: string | null | undefined): BabNode | null {
   if (!id) return null;
   return NASKAH.nodes[id] ?? null;

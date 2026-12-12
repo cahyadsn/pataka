@@ -2,7 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import Galeri from "@/app/komponen/Galeri";
 import {
+  DAFTAR_AKHIR,
   LATAR,
   NODE_AWAL,
   NYAWA_MAKS,
@@ -33,8 +35,32 @@ type Simpanan = {
 };
 
 const KUNCI_SIMPAN = "pataka-naga-amawabhumi-v1";
+const KUNCI_GALERI = "pataka-naga-amawabhumi-akhir-v1";
+
+const ID_AKHIR = new Set(DAFTAR_AKHIR.map((a) => a.id));
 
 const kosong = (daftar: string[]) => daftar.length === 0;
+
+/** Daftar akhir yang pernah dicapai, disaring agar hanya id yang sah. */
+function bacaGaleri(): string[] {
+  try {
+    const mentah = window.localStorage.getItem(KUNCI_GALERI);
+    if (!mentah) return [];
+    const isi = JSON.parse(mentah);
+    if (!Array.isArray(isi)) return [];
+    return isi.filter((id): id is string => typeof id === "string" && ID_AKHIR.has(id));
+  } catch {
+    return [];
+  }
+}
+
+function simpanGaleri(daftar: string[]) {
+  try {
+    window.localStorage.setItem(KUNCI_GALERI, JSON.stringify(daftar));
+  } catch {
+    // localStorage penuh atau diblokir: galeri tetap jalan di sesi ini
+  }
+}
 
 function salinNode(node: BabNode): BabNode {
   return {
@@ -61,6 +87,8 @@ export default function Permainan() {
   const [riwayat, setRiwayat] = useState<RiwayatButir[]>([]);
   const [akhir, setAkhir] = useState<Akhir | null>(null);
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
+  const [ditemukan, setDitemukan] = useState<string[]>([]);
+  const [bukaGaleri, setBukaGaleri] = useState(false);
   const [siap, setSiap] = useState(false);
 
   const sudahTampil = useRef(false);
@@ -70,6 +98,9 @@ export default function Permainan() {
 
   useEffect(() => {
     try {
+      const galeri = bacaGaleri();
+      if (galeri.length) setDitemukan(galeri);
+
       const mentah = window.localStorage.getItem(KUNCI_SIMPAN);
       if (!mentah) return;
       const simpan = JSON.parse(mentah) as Simpanan;
@@ -84,6 +115,11 @@ export default function Permainan() {
       if (simpul.pilihan.length === 0) {
         setAkhir(simpan.akhir ?? akhirDari(simpul));
         setTahap("akhir");
+        if (simpan.nodeId && ID_AKHIR.has(simpan.nodeId)) {
+          setDitemukan((lama) =>
+            lama.includes(simpan.nodeId as string) ? lama : [...lama, simpan.nodeId as string],
+          );
+        }
       } else {
         setTahap("cerita");
       }
@@ -102,6 +138,11 @@ export default function Permainan() {
       // localStorage penuh atau diblokir: permainan tetap jalan
     }
   }, []);
+
+  useEffect(() => {
+    if (!siap) return;
+    simpanGaleri(ditemukan);
+  }, [siap, ditemukan]);
 
   useEffect(() => {
     if (!siap || tahap === "pembuka" || !node) return;
@@ -153,9 +194,10 @@ export default function Permainan() {
     setNodeId(p.next);
     setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
 
-    if (berikut.pilihan.length === 0) {
+    if (berikut.pilihan.length === 0 && p.next) {
       setAkhir(akhirDari(berikut));
       setTahap("akhir");
+      setDitemukan((lama) => (lama.includes(p.next as string) ? lama : [...lama, p.next as string]));
     }
   };
 
@@ -170,6 +212,10 @@ export default function Permainan() {
       </div>
     );
   }
+
+  const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
+  const tutupGaleri = () => setBukaGaleri(false);
+  const galeri = bukaGaleri ? <Galeri ditemukan={ditemukan} onTutup={tutupGaleri} /> : null;
 
   if (tahap === "pembuka" || !node) {
     return (
@@ -200,7 +246,11 @@ export default function Permainan() {
           <p className="catatan-kecil">
             Cerita bercabang · 12 bab · 13 akhir yang berbeda
           </p>
+          <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
+            Galeri akhir · {jumlahAkhir} dari {DAFTAR_AKHIR.length}
+          </button>
         </div>
+        {galeri}
       </main>
     );
   }
@@ -256,14 +306,24 @@ export default function Permainan() {
               <strong>Langkah</strong>
               <span>{riwayat.length} pilihan diambil</span>
             </div>
+            <div className="ringkasan-baris">
+              <strong>Akhir</strong>
+              <span>
+                {jumlahAkhir} dari {DAFTAR_AKHIR.length} ditemukan
+              </span>
+            </div>
           </div>
 
           <div className="aksi-penutup">
             <button className="tombol-utama" type="button" onClick={mulai} style={{ marginTop: 0 }}>
               Main Lagi
             </button>
+            <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
+              Galeri akhir
+            </button>
           </div>
         </div>
+        {galeri}
       </div>
     );
   }
@@ -273,6 +333,9 @@ export default function Permainan() {
       <header className="kepala">
         <p className="kepala-judul">Pataka Sang Hyang Naga Amawabhumi</p>
         <div className="kepala-aksi">
+          <button className="tombol-kecil" type="button" onClick={() => setBukaGaleri(true)}>
+            Galeri akhir ({jumlahAkhir}/{DAFTAR_AKHIR.length})
+          </button>
           <button className="tombol-kecil" type="button" onClick={ulang}>
             Ulangi dari awal
           </button>
@@ -382,6 +445,7 @@ export default function Permainan() {
           </p>
         </main>
       </div>
+      {galeri}
     </div>
   );
 }
