@@ -244,7 +244,7 @@ export default function Permainan() {
             Mulai
           </button>
           <p className="catatan-kecil">
-            Cerita bercabang · 12 bab · 13 akhir yang berbeda
+            Cerita bercabang · 12 bab · 15 akhir yang berbeda
           </p>
           <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
             Galeri akhir · {jumlahAkhir} dari {DAFTAR_AKHIR.length}

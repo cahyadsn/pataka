@@ -33,13 +33,14 @@ npm run cek-naskah
 ## Isi app
 
 - Halaman pembuka: judul, latar, tombol Mulai.
-- 58 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 16 simpul bab 4-9, lalu 8 simpul bab 10, 8 simpul bab 11, dan 13 simpul akhir di bab 12.
-- Panel status: nyawa, lokasi, petunjuk, barang. Di layar kecil panel pindah ke atas cerita.
-- Galeri akhir: daftar 13 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang.
+- 68 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, dan 15 simpul akhir di bab 12.
+- Panel status: nyawa, lokasi, petunjuk, barang. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
+- Bab sela di tengah cerita: pertemuan rahasia Ki Rangga dan Ni Larasati, surat yang tidak pernah dikirim, dan pilihan untuk melindungi salah satu dari mereka. Jalurnya bergabung kembali ke bab 7.
+- Galeri akhir: daftar 15 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Ulangi dari awal**.
-- 13 akhir berbeda di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, dan **Keris di Gang Sempit**.
+- 15 akhir berbeda di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**.
 - Tiga di antaranya berakhir dengan kecelakaan atau kematian: **Arus Malam** (tenggelam), **Atap yang Retak** (jatuh dari atap), dan **Keris di Gang Sempit** (dibunuh kaki tangan). Simpulnya memakai `"nyawa": 0`.
 - Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**.
 

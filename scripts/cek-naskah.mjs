@@ -69,8 +69,8 @@ if (nodes[mulai]) {
 const yatim = semua.filter((id) => !tercapai.has(id));
 if (yatim.length) gagal(`simpul tidak bisa dicapai dari "${mulai}": ${yatim.join(", ")}`);
 
-// Simpul akhir: tepat 13 (3 lama + 10 baru), `pilihan: []`, dan bisa dicapai.
-const JUMLAH_AKHIR = 13;
+// Simpul akhir: tepat 15 (13 akhir lama + 2 akhir bab sela), `pilihan: []`, dan bisa dicapai.
+const JUMLAH_AKHIR = 15;
 const akhir = semua.filter((id) => Array.isArray(nodes[id]?.pilihan) && nodes[id].pilihan.length === 0);
 if (akhir.length !== JUMLAH_AKHIR) {
   gagal(`jumlah simpul akhir ${akhir.length}, harus ${JUMLAH_AKHIR}; ditemukan: ${akhir.join(", ") || "tidak ada"}`);
