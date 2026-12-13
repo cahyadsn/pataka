@@ -57,7 +57,17 @@ npm run cek-naskah
 
 Versi terbit ada di Vercel: <https://pataka-virid.vercel.app>. Proyek Vercel `pataka` terhubung ke GitHub `cahyadsn/pataka`, cabang `main`.
 
-### Rollback deploy
+### Alur ubah kode
+
+Cabang `main` dilindungi. Semua perubahan masuk lewat pull request:
+
+1. Buat cabang baru dari `main`, lalu commit di sana.
+2. Push cabang itu dan buka pull request ke `main`.
+3. Tunggu pemeriksaan `cek-dan-build` lulus, lalu gabungkan.
+
+Push langsung ke `main` ditolak, termasuk oleh pemilik repo. Force push dan hapus `main` juga ditolak. Bila pemeriksaan gagal, perbaiki dulu di cabang yang sama.
+
+## Rollback deploy
 
 Bila versi produksi rusak, kembalikan versi lama dari dashboard Vercel:
 
