@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "cek-naskah": "node scripts/cek-naskah.mjs",
+    "cek-jalur": "node scripts/jelajah-jalur.mjs",
     "start": "next start"
   },
   "dependencies": {
