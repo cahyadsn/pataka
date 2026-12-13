@@ -91,7 +91,7 @@ Build produksi punya gerbang: Vercel menjalankan `node scripts/vercel-cek-ci.mjs
 
 ## Teknologi
 
-- Next.js 15 (App Router) dengan React 19 dan TypeScript.
+- Next.js 16 (App Router) dengan React 19 dan TypeScript.
 - CSS manual, tanpa framework CSS.
 - Data cerita berupa satu berkas JSON.
 
