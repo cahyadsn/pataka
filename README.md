@@ -57,6 +57,18 @@ npm run cek-naskah
 
 Versi terbit ada di Vercel: <https://pataka-virid.vercel.app>. Proyek Vercel `pataka` terhubung ke GitHub `cahyadsn/pataka`, cabang `main`.
 
+### Rollback deploy
+
+Bila versi produksi rusak, kembalikan versi lama dari dashboard Vercel:
+
+1. Buka <https://vercel.com/cahyadsns-projects/pataka/deployments>.
+2. Pilih deploy lama berstatus **Ready** yang ingin dipakai.
+3. Buka menu titik tiga di kanan deploy itu, lalu pilih **Promote to Production**.
+
+Alias `pataka-virid.vercel.app` langsung pindah ke versi itu. Deploy yang rusak tetap ada di riwayat. Perbaiki naskah di `main`, lalu push lagi untuk membuat versi baru.
+
+Vercel menyimpan 10 deploy terakhir. Deploy produksi dihapus setelah 30 hari, jadi rollback hanya bisa ke versi yang masih tersimpan.
+
 Build produksi punya gerbang: Vercel menjalankan `node scripts/vercel-cek-ci.mjs` sebagai langkah pengabaian build. Skrip ini menunggu hasil CI untuk commit itu, lalu melanjutkan build hanya bila CI lulus. Pratinjau tetap dibangun. Bila variabel `GITHUB_CEK_TOKEN` belum diatur di Vercel, build produksi tetap jalan, tetapi log build menampilkan peringatan bahwa gerbang tidak aktif. Untuk memaksa deploy tanpa menunggu CI, taruh `[deploy-langsung]` di pesan commit.
 
 ## Teknologi
