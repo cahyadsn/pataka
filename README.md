@@ -62,10 +62,12 @@ Versi terbit ada di Vercel: <https://pataka-virid.vercel.app>. Proyek Vercel `pa
 Bila versi produksi rusak, kembalikan versi lama dari dashboard Vercel:
 
 1. Buka <https://vercel.com/cahyadsns-projects/pataka/deployments>.
-2. Pilih deploy lama berstatus **Ready** yang ingin dipakai.
-3. Buka menu titik tiga di kanan deploy itu, lalu pilih **Promote to Production**.
+2. Pilih deploy lama berstatus **Ready**.
+3. Buka menu titik tiga di kanan deploy itu, lalu pilih **Instant Rollback**.
 
 Alias `pataka-virid.vercel.app` langsung pindah ke versi itu. Deploy yang rusak tetap ada di riwayat. Perbaiki naskah di `main`, lalu push lagi untuk membuat versi baru.
+
+Batas paket gratis: **Instant Rollback hanya bisa mundur satu deploy produksi.** Untuk versi yang lebih lama, buka deploy itu, pilih **Redeploy**, lalu pastikan target produksi. Redeploy membuat deploy baru dari kode lama.
 
 Vercel menyimpan 10 deploy terakhir. Deploy produksi dihapus setelah 30 hari, jadi rollback hanya bisa ke versi yang masih tersimpan.
 
