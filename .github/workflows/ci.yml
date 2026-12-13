@@ -27,5 +27,8 @@ jobs:
       - name: Cek naskah
         run: npm run cek-naskah
 
+      - name: Jelajah semua jalur cerita
+        run: npm run cek-jalur
+
       - name: Build
         run: npm run build
