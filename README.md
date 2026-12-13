@@ -57,7 +57,7 @@ npm run cek-naskah
 
 Versi terbit ada di Vercel: <https://pataka-virid.vercel.app>. Proyek Vercel `pataka` terhubung ke GitHub `cahyadsn/pataka`, cabang `main`.
 
-Build produksi punya gerbang: Vercel menjalankan `node scripts/vercel-cek-ci.mjs` sebagai langkah pengabaian build. Skrip ini menunggu hasil CI untuk commit itu, lalu melanjutkan build hanya bila CI lulus. Pratinjau tetap dibangun. Bila variabel `GITHUB_CEK_TOKEN` belum diatur di Vercel, build produksi dilewati. Untuk memaksa deploy tanpa menunggu CI, taruh `[deploy-langsung]` di pesan commit.
+Build produksi punya gerbang: Vercel menjalankan `node scripts/vercel-cek-ci.mjs` sebagai langkah pengabaian build. Skrip ini menunggu hasil CI untuk commit itu, lalu melanjutkan build hanya bila CI lulus. Pratinjau tetap dibangun. Bila variabel `GITHUB_CEK_TOKEN` belum diatur di Vercel, build produksi tetap jalan, tetapi log build menampilkan peringatan bahwa gerbang tidak aktif. Untuk memaksa deploy tanpa menunggu CI, taruh `[deploy-langsung]` di pesan commit.
 
 ## Teknologi
 

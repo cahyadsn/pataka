@@ -74,9 +74,15 @@ async function main() {
   }
 
   if (!token) {
-    lewati(
-      "GITHUB_CEK_TOKEN belum diatur di Vercel, jadi status CI tidak bisa dipastikan",
-    );
+    console.log(" ");
+    console.log("##########################################################");
+    console.log("PERINGATAN: GITHUB_CEK_TOKEN belum diatur di Vercel.");
+    console.log("Status CI tidak bisa diperiksa, jadi gerbang deploy TIDAK aktif.");
+    console.log("Build produksi tetap jalan. Hasil CI tidak diperiksa.");
+    console.log("Tambahkan GITHUB_CEK_TOKEN di Vercel untuk mengaktifkan gerbang.");
+    console.log("##########################################################");
+    console.log(" ");
+    bangun("GITHUB_CEK_TOKEN belum ada, build jalan tanpa gerbang CI");
   }
 
   const selesai = Date.now() + batasDetik * 1000;
