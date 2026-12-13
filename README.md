@@ -67,6 +67,10 @@ Cabang `main` dilindungi. Semua perubahan masuk lewat pull request:
 
 Push langsung ke `main` ditolak, termasuk oleh pemilik repo. Force push dan hapus `main` juga ditolak. Bila pemeriksaan gagal, perbaiki dulu di cabang yang sama.
 
+### Pembaruan paket
+
+Berkas `.github/dependabot.yml` mengatur Dependabot untuk paket npm di akar repo. Dependabot memeriksa versi paket sekali seminggu, lalu membuka pull request bila ada pembaruan. PR itu ikut aturan di atas: tunggu `cek-dan-build` lulus, lalu gabungkan.
+
 ## Rollback deploy
 
 Bila versi produksi rusak, kembalikan versi lama dari dashboard Vercel:
