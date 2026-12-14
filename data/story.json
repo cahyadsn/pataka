@@ -2396,7 +2396,7 @@
     "b13a": {
       "bab": 13,
       "judul": "Cincin di Paseban Agung",
-      "cerita": "Paseban agung memanggilmu sebelum bedug kedua. Adipati Raka Praba duduk di kursi paling dekat dengan raja. Ia tidak bertanya siapa pelakunya. Ia berkata, laporan yang bersih lebih berguna daripada laporan yang benar, dan nama pembesar tidak perlu masuk ke dalamnya. Ia meletakkan cincin emas bermata naga di meja. Mata naga itu mengingatkanmu pada bau dupa di gedhong malam itu. Cincin itu bulat dan dingin. Kamu baru sadar tangannya tidak gemetar. Di luar, gamelan mulai lagi. Utusan raja menunggu laporan yang bersih.",
+      "cerita": "Paseban agung memanggilmu sebelum bedug kedua. Pataka asli masih di tanganmu. Di luar pintu, kamu menyerahkannya kepada juru catatan, dan ia mencatatnya di buku. Adipati Raka Praba duduk di kursi paling dekat dengan raja. Ia tidak bertanya siapa pelakunya. Ia berkata, laporan yang bersih lebih berguna daripada laporan yang benar, dan nama pembesar tidak perlu masuk ke dalamnya. Ia meletakkan cincin emas bermata naga di meja. Mata naga itu mengingatkanmu pada bau dupa di gedhong malam itu. Cincin itu bulat dan dingin. Kamu baru sadar tangannya tidak gemetar. Di luar, gamelan mulai lagi. Utusan raja menunggu laporan yang bersih.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -2404,7 +2404,8 @@
           "Lentera baru dinyalakan",
           "Bau dupa yang tidak biasa",
           "Cincin naga Adipati Raka Praba",
-          "Pembesar minta laporan tanpa namanya"
+          "Pembesar minta laporan tanpa namanya",
+          "Pataka asli diserahkan ke juru catatan"
         ],
         "barang": [
           "lentera",
@@ -2470,7 +2471,7 @@
     "b13c": {
       "bab": 13,
       "judul": "Perempuan yang Menunggu di Gapura",
-      "cerita": "Menjelang pagi, Ni Larasati menunggumu di gapura utara. Ia membawa buntalan kecil dan seekor kuda pinjaman. Katanya, Adipati Raka Praba memberi dua tiket perahu ke hilir, satu untuknya dan satu untuk Arya Wira. Arya Wira sudah menerima uang pembesar itu, tetapi belum berangkat. Ni Larasati meletakkan separuh uang tembaga di tanganmu. Katanya, kamu bisa ikut, atau kamu bisa menulis. Di kejauhan, bedug paseban agung berbunyi satu kali. Kuda itu menundukkan kepala. Di belakang kami, lampu paseban agung masih menyala.",
+      "cerita": "Menjelang pagi, Ni Larasati menunggumu di gapura utara. Ia membawa buntalan kecil dan seekor kuda pinjaman. Katanya, Adipati Raka Praba memberi dua tiket perahu ke hilir, satu untuknya dan satu untuk Arya Wira. Arya Wira sudah menerima uang pembesar itu, tetapi belum berangkat. Ni Larasati meletakkan separuh uang tembaga di tanganmu. Katanya, kamu bisa ikut, atau kamu bisa menulis. Di kejauhan, bedug paseban agung berbunyi satu kali. Kuda itu menundukkan kepala. Di belakangmu, lampu paseban agung masih menyala.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -2624,7 +2625,7 @@
     "b15a": {
       "bab": 15,
       "judul": "Paseban Agung Sebelum Upacara",
-      "cerita": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang tanpa ikat. Bedug terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara.",
+      "cerita": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang, tanpa ikat, karena penjaga rumah pembesar melepasnya sebelum upacara. Bedug terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
