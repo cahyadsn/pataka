@@ -2,7 +2,7 @@
 
 Game cerita interaktif "pilih sendiri petualanganmu" berbahasa Indonesia. Latar: Trowulan, Kerajaan Majapahit, tahun 1350-an. Kamu berperan sebagai juru tulis keraton yang menyelidiki hilangnya pataka dari gedhong pusaka.
 
-Seluruh cerita, bab 1 sampai bab 12, ada di `data/story.json`. Tidak ada kunci API, tidak ada panggilan ke luar, dan tidak perlu jaringan.
+Seluruh cerita, bab 1 sampai bab 15, ada di `data/story.json`. Tidak ada kunci API, tidak ada panggilan ke luar, dan tidak perlu jaringan.
 
 **Main langsung di browser:** <https://pataka-virid.vercel.app>
 
@@ -33,20 +33,21 @@ npm run cek-naskah
 ## Isi app
 
 - Halaman pembuka: judul, latar, tombol Mulai.
-- 68 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, dan 15 simpul akhir di bab 12.
+- 83 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 3 simpul bab 14, 3 simpul bab 15, dan 6 simpul akhir di bab 15.
 - Panel status: nyawa, lokasi, petunjuk, barang. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
 - Bab sela di tengah cerita: pertemuan rahasia Ki Rangga dan Ni Larasati, surat yang tidak pernah dikirim, dan pilihan untuk melindungi salah satu dari mereka. Jalurnya bergabung kembali ke bab 7.
-- Galeri akhir: daftar 15 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang.
+- Galeri akhir: daftar 21 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Ulangi dari awal**.
-- 15 akhir berbeda di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**.
-- Tiga di antaranya berakhir dengan kecelakaan atau kematian: **Arus Malam** (tenggelam), **Atap yang Retak** (jatuh dari atap), dan **Keris di Gang Sempit** (dibunuh kaki tangan). Simpulnya memakai `"nyawa": 0`.
+- 21 akhir berbeda. Di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**. Di bab 15: **Meterai di Depan Raja**, **Saksi di Balik Tirai**, **Naga di Rumah Pembesar**, **Buku untuk Sebuah Kebebasan**, **Darah di Halaman Paseban**, dan **Api di Balai Catatan**.
+- Bab 13 sampai 15 adalah lanjutan kasus: persekutuan Adipati Raka Praba, surat bermeterai naga untuk Arya Wira, dan pengkhianatan yang mengikat sumpah, cinta, dan jabatan. Pintu masuknya ada di tiga simpul bab 11. Jalur lama ke bab 12 tetap utuh.
+- Empat di antaranya berakhir dengan kecelakaan atau kematian: **Arus Malam** (tenggelam), **Atap yang Retak** (jatuh dari atap), **Keris di Gang Sempit** (dibunuh kaki tangan), dan **Darah di Halaman Paseban** (tertusuk keris). Simpulnya memakai `"nyawa": 0`.
 - Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**.
 
 ## Berkas penting
 
-- `data/story.json` — naskah lengkap bab 1-12.
+- `data/story.json` — naskah lengkap bab 1-15.
 - `lib/naskah.ts` — tipe data, pemuat naskah, dan penggabung status.
 - `app/komponen/Permainan.tsx` — layar permainan, status, riwayat, simpanan.
 - `app/komponen/Galeri.tsx` — galeri akhir dan hitungan akhir yang ditemukan.
