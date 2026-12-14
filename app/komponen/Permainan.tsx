@@ -275,7 +275,7 @@ export default function Permainan() {
             <div className="ringkasan-baris">
               <strong>Bab akhir</strong>
               <span>
-                Bab {akhir.bab} — {akhir.judul}
+                Bab {akhir.bab} — {akhir.judul.replace(/^Tamat:\s*/, "")}
               </span>
             </div>
             <div className="ringkasan-baris">
