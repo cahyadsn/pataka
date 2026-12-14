@@ -6,7 +6,7 @@
     "b1": {
       "bab": 1,
       "judul": "Gedhong yang Terkunci dari Dalam",
-      "cerita": "Senja turun di Trowulan. Seorang abdi berlari ke paseban, napasnya putus-putus. Pataka Sang Hyang Naga Amawabhumi hilang dari gedhong pusaka. Kamu berdiri di depan pintu kayu itu. Gembok masih utuh. Debu di lantai tidak tersentuh. Tidak ada jejak kaki masuk atau keluar. Tiga orang memegang kunci: Ki Rangga, penjaga tua yang gemetar; Arya Wira, bhayangkara yang matanya tajam; dan Ni Larasati, juru tulis yang menyimpan salinan catatan pusaka. Di sudut, sebuah lentera masih menyala. Minyaknya baru. Seseorang ada di sini tadi. Kamu mencium bau dupa yang tidak biasa. Dari luar, gamelan berhenti. Raja akan bertanya sebelum malam habis.",
+      "cerita": "Senja turun di Trowulan. Seorang abdi berlari ke paseban, napasnya putus-putus. Pataka Sang Hyang Naga Amawabhumi hilang dari gedhong pusaka. Kamu berdiri di depan pintu kayu itu. Gembok masih utuh. Debu di lantai tidak tersentuh. Tidak ada jejak kaki masuk atau keluar. Tiga orang memegang kunci: Ki Rangga, penjaga tua yang gemetar; Arya Wira, bhayangkara yang matanya tajam; dan Ni Larasati, juru tulis yang menyimpan salinan catatan pusaka. Di sudut, sebuah lentera masih menyala. Minyaknya baru. Seseorang ada di sini tadi. Kamu mencium bau dupa yang tidak biasa. Dari luar, gamelan berhenti. Raja akan bertanya sebelum malam habis. Di paseban agung, Adipati Raka Praba sudah menunggu laporan pertama. Ia pembesar yang paling dekat dengan raja, dan katanya ia yang akan menilai kerjamu.",
       "status": {
         "nyawa": 5,
         "petunjuk": [
@@ -38,7 +38,6 @@
         }
       ]
     },
-
     "b2a": {
       "bab": 2,
       "judul": "Bagian yang Tidak Berdebu",
@@ -76,7 +75,6 @@
         }
       ]
     },
-
     "b2b": {
       "bab": 2,
       "judul": "Tiga Kunci, Tiga Cerita",
@@ -114,7 +112,6 @@
         }
       ]
     },
-
     "b2c": {
       "bab": 2,
       "judul": "Jejak di Balik Dupa",
@@ -153,7 +150,6 @@
         }
       ]
     },
-
     "b3aa": {
       "bab": 3,
       "judul": "Garis di Tepi Air",
@@ -192,7 +188,6 @@
         }
       ]
     },
-
     "b3ab": {
       "bab": 3,
       "judul": "Lilin di Bawah Baut",
@@ -231,7 +226,6 @@
         }
       ]
     },
-
     "b3ac": {
       "bab": 3,
       "judul": "Kunci yang Dipinjamkan",
@@ -271,7 +265,6 @@
         }
       ]
     },
-
     "b3ba": {
       "bab": 3,
       "judul": "Halaman yang Hilang",
@@ -311,11 +304,10 @@
         }
       ]
     },
-
     "b3bb": {
       "bab": 3,
       "judul": "Bhayangkara yang Berbohong",
-      "cerita": "Arya Wira menyerahkan kuncinya tanpa melawan. Kunci itu bersih, tetapi ada goresan baru di ujungnya. Kamu bertanya berapa lama ia berjaga di gapura utara. Ia menjawab sampai magrib. Seorang abdi yang lewat berhenti, lalu bilang ia tidak melihat Arya Wira di gapura sejak matahari rendah. Arya Wira mengepalkan tangan. Katanya, ia pergi sebentar. Kamu menunggu. Akhirnya ia mengaku: ia bertemu seorang perempuan di belakang pasar. Ia tidak mau menyebut namanya, tetapi ketika kamu menyebut Ni Larasati, tangannya berhenti bergerak. Bau dupa di bangsal ini makin pekat. Kamu menyadari bohongnya justru membuka jalan lain.",
+      "cerita": "Arya Wira menyerahkan kuncinya tanpa melawan. Kunci itu bersih, tetapi ada goresan baru di ujungnya. Kamu bertanya berapa lama ia berjaga di gapura utara. Ia menjawab sampai magrib. Seorang abdi yang lewat berhenti, lalu bilang ia tidak melihat Arya Wira di gapura sejak matahari rendah. Arya Wira mengepalkan tangan. Katanya, ia pergi sebentar. Kamu menunggu. Akhirnya ia mengaku: ia bertemu seorang perempuan di belakang pasar. Ia tidak mau menyebut namanya, tetapi ketika kamu menyebut Ni Larasati, tangannya berhenti bergerak. Bau dupa di bangsal ini makin pekat. Kamu menyadari bohongnya justru membuka jalan lain. Sebelum pergi, Arya Wira menyebut satu nama: Adipati Raka Praba. Ia bhayangkara rumah itu, dan sumpahnya bukan kepada keraton.",
       "status": {
         "nyawa": 5,
         "petunjuk": [
@@ -351,7 +343,6 @@
         }
       ]
     },
-
     "b3bc": {
       "bab": 3,
       "judul": "Dupa yang Dipesan",
@@ -391,7 +382,6 @@
         }
       ]
     },
-
     "b3ca": {
       "bab": 3,
       "judul": "Minyak Melati",
@@ -431,7 +421,6 @@
         }
       ]
     },
-
     "b3cb": {
       "bab": 3,
       "judul": "Lampu yang Padam",
@@ -472,7 +461,6 @@
         }
       ]
     },
-
     "b3cc": {
       "bab": 3,
       "judul": "Ruang Kosong di Ceruk Penyimpanan",
@@ -512,7 +500,6 @@
         }
       ]
     },
-
     "b4a": {
       "bab": 4,
       "judul": "Jejak Basah di Tangga Balai",
@@ -558,7 +545,6 @@
         }
       ]
     },
-
     "b4b": {
       "bab": 4,
       "judul": "Gang di Belakang Pasar",
@@ -600,7 +586,6 @@
         }
       ]
     },
-
     "b4c": {
       "bab": 4,
       "judul": "Kotak Kayu Ni Larasati",
@@ -645,7 +630,6 @@
         }
       ]
     },
-
     "b4d": {
       "bab": 4,
       "judul": "Dua Orang di Gapura Utara",
@@ -683,7 +667,6 @@
         }
       ]
     },
-
     "b5a": {
       "bab": 5,
       "judul": "Ruang di Balik Rak",
@@ -725,7 +708,6 @@
         }
       ]
     },
-
     "b5b": {
       "bab": 5,
       "judul": "Tukang Ukir di Luar Tembok",
@@ -766,7 +748,6 @@
         }
       ]
     },
-
     "b5c": {
       "bab": 5,
       "judul": "Perahu yang Tidak Kembali",
@@ -808,7 +789,6 @@
         }
       ]
     },
-
     "b5d": {
       "bab": 5,
       "judul": "Ayah yang Tidak Boleh Disebut",
@@ -846,11 +826,10 @@
         }
       ]
     },
-
     "b5e": {
       "bab": 5,
       "judul": "Bhayangkara yang Menyimpan Rahasia",
-      "cerita": "Arya Wira menunggumu di tangga balai catatan. Ia sudah tahu kamu melihat pertemuan di gapura. Ia tidak membela diri. Katanya, ia mengenal Ni Larasati sejak mereka kecil, dan ia mencintainya sejak ia belum tahu kata untuk itu. Ia meninggalkan gapura malam itu untuk memperingatkannya, bukan untuk membantunya mencuri. Ketika kamu bertanya apa yang ia lihat di gedhong, ia menunduk lama. \"Aku melihat punggung seseorang. Aku tidak mau tahu siapa.\" Lalu ia mengangkat kepala. \"Tapi aku tidak akan membiarkan Ki Rangga menanggung ini.\" Di tangannya ada kunci gapura yang masih hangat.",
+      "cerita": "Arya Wira menunggumu di tangga balai catatan. Ia sudah tahu kamu melihat pertemuan di gapura. Ia tidak membela diri. Katanya, ia mengenal Ni Larasati sejak mereka kecil, dan ia mencintainya sejak ia belum tahu kata untuk itu. Ia meninggalkan gapura malam itu untuk memperingatkannya, bukan untuk membantunya mencuri. Ketika kamu bertanya apa yang ia lihat di gedhong, ia menunduk lama. \"Aku melihat punggung seseorang. Aku tidak mau tahu siapa.\" Lalu ia mengangkat kepala. \"Tapi aku tidak akan membiarkan Ki Rangga menanggung ini.\" Di tangannya ada kunci gapura yang masih hangat. Ia juga berkata sumpahnya terikat pada rumah Adipati Raka Praba, dan utang itu tidak bisa ia bayar dengan kebenaran.",
       "status": {
         "nyawa": 5,
         "petunjuk": [
@@ -884,7 +863,6 @@
         }
       ]
     },
-
     "b5f": {
       "bab": 5,
       "judul": "Perempuan yang Mengunci Pintu",
@@ -922,7 +900,6 @@
         }
       ]
     },
-
     "b6a": {
       "bab": 6,
       "judul": "Halaman yang Disalin Dua Kali",
@@ -963,7 +940,6 @@
         }
       ]
     },
-
     "b6b": {
       "bab": 6,
       "judul": "Timbangan yang Terlalu Ringan",
@@ -1004,7 +980,6 @@
         }
       ]
     },
-
     "b6c": {
       "bab": 6,
       "judul": "Uang Tembaga Baru",
@@ -1045,7 +1020,6 @@
         }
       ]
     },
-
     "b6d": {
       "bab": 6,
       "judul": "Janji di Bawah Pohon Sawo",
@@ -1084,11 +1058,10 @@
         }
       ]
     },
-
     "b6e": {
       "bab": 6,
       "judul": "Surat yang Tidak Pernah Dikirim",
-      "cerita": "Di laci kedua, di bawah buku pengeluaran, kamu menemukan dua surat. Yang pertama ditulis Arya Wira untuk Ni Larasati, berisi janji membawanya ke desa di hilir. Surat itu tidak pernah dilipat dan tidak pernah dikirim. Yang kedua lebih tua, ditulis Ki Rangga: permintaan maaf kepada anaknya karena tidak bisa mengakuinya di depan orang. Keduanya memakai tinta yang sama. Kamu membaca sampai habis, lalu menyadari surat itu bisa menjadi bukti, atau bisa menjadi senjata. Di luar, sandal seseorang berhenti di depan pintu.",
+      "cerita": "Di laci kedua, di bawah buku pengeluaran, kamu menemukan dua surat. Yang pertama ditulis Arya Wira untuk Ni Larasati, berisi janji membawanya ke desa di hilir. Surat itu tidak pernah dilipat dan tidak pernah dikirim. Yang kedua lebih tua, ditulis Ki Rangga: permintaan maaf kepada anaknya karena tidak bisa mengakuinya di depan orang. Keduanya memakai tinta yang sama. Kamu membaca sampai habis, lalu menyadari surat itu bisa menjadi bukti, atau bisa menjadi senjata. Di luar, sandal seseorang berhenti di depan pintu. Di lipatan paling bawah ada satu baris lagi: utang Ki Rangga kepada rumah Adipati Raka Praba, dengan angka yang tidak selesai.",
       "status": {
         "nyawa": 4,
         "petunjuk": [
@@ -1123,7 +1096,6 @@
         }
       ]
     },
-
     "b6f": {
       "bab": 6,
       "judul": "Tiga Orang yang Saling Melindungi",
@@ -1161,7 +1133,6 @@
         }
       ]
     },
-
     "b7a": {
       "bab": 7,
       "judul": "Kesimpulan di Paseban",
@@ -1203,7 +1174,6 @@
         }
       ]
     },
-
     "b7b": {
       "bab": 7,
       "judul": "Dupa Terakhir",
@@ -1244,7 +1214,6 @@
         }
       ]
     },
-
     "b7c": {
       "bab": 7,
       "judul": "Tiga Hari Sebelum Upacara",
@@ -1286,11 +1255,10 @@
         }
       ]
     },
-
     "b8": {
       "bab": 8,
       "judul": "Tiga Jalan Menjelang Fajar",
-      "cerita": "Semua bukti sudah di tanganmu, tetapi pataka asli belum. Fajar masih dua jam. Arya Wira menunggu perintah, Ki Rangga menunggu keyakinan. Ni Larasati ada di balai catatan, lampunya menyala. Kamu bisa memasang jebakan di ceruk penyimpanan dan menunggu siapa yang datang menukar tiruan. Kamu bisa membongkar semuanya di paseban sekarang, di depan para pembesar, dan berharap bukti cukup. Atau kamu bisa menyusur sungai utara, karena perahu kecil itu sudah dua kali bergerak malam ini. Satu jalan harus dipilih sebelum bedug berbunyi.",
+      "cerita": "Semua bukti sudah di tanganmu, tetapi pataka asli belum. Fajar masih dua jam. Arya Wira menunggu perintah, Ki Rangga menunggu keyakinan. Ni Larasati ada di balai catatan, lampunya menyala. Kamu bisa memasang jebakan di ceruk penyimpanan dan menunggu siapa yang datang menukar tiruan. Kamu bisa membongkar semuanya di paseban sekarang, di depan para pembesar, dan berharap bukti cukup. Atau kamu bisa menyusur sungai utara, karena perahu kecil itu sudah dua kali bergerak malam ini. Satu jalan harus dipilih sebelum bedug berbunyi. Sebelum fajar, seorang utusan dari paseban agung lewat dan bertanya apakah laporanmu sudah siap untuk Adipati Raka Praba.",
       "status": {
         "nyawa": 4,
         "petunjuk": [
@@ -1328,7 +1296,6 @@
         }
       ]
     },
-
     "b9a": {
       "bab": 9,
       "judul": "Jebakan di Ceruk Penyimpanan",
@@ -1368,7 +1335,6 @@
         }
       ]
     },
-
     "b9b": {
       "bab": 9,
       "judul": "Tuduh di Depan Pembesar",
@@ -1410,7 +1376,6 @@
         }
       ]
     },
-
     "b9c": {
       "bab": 9,
       "judul": "Perahu di Bawah Bulan",
@@ -1451,7 +1416,6 @@
         }
       ]
     },
-
     "b10a": {
       "bab": 10,
       "judul": "Tangan yang Gemetar",
@@ -1495,7 +1459,6 @@
         }
       ]
     },
-
     "b10b": {
       "bab": 10,
       "judul": "Tawaran di Bawah Lampu",
@@ -1539,7 +1502,6 @@
         }
       ]
     },
-
     "b10c": {
       "bab": 10,
       "judul": "Buntalan Berisi Dua Benda",
@@ -1579,7 +1541,6 @@
         }
       ]
     },
-
     "b10d": {
       "bab": 10,
       "judul": "Peti di Bawah Kain Upacara",
@@ -1618,7 +1579,6 @@
         }
       ]
     },
-
     "b10e": {
       "bab": 10,
       "judul": "Kunci yang Tidak Pernah Kembali",
@@ -1658,7 +1618,6 @@
         }
       ]
     },
-
     "b10f": {
       "bab": 10,
       "judul": "Perintah ke Gapura Selatan",
@@ -1698,7 +1657,6 @@
         }
       ]
     },
-
     "b10g": {
       "bab": 10,
       "judul": "Dua Perahu di Arus",
@@ -1739,7 +1697,6 @@
         }
       ]
     },
-
     "b10h": {
       "bab": 10,
       "judul": "Tanjung Ditutup",
@@ -1779,11 +1736,10 @@
         }
       ]
     },
-
     "b11a": {
       "bab": 11,
       "judul": "Pataka di Tangan",
-      "cerita": "Pataka asli akhirnya ada di tanganmu, terbungkus kain yang basah. Saat merebutnya, kamu terpeleset dan lenganmu terbentur. Ni Larasati tidak lagi melawan. Para pembesar sudah menunggu di paseban. Arya Wira memegang tali, dan Ki Rangga menunduk di ambang pintu. Satu keputusan lagi, dan kasus ini ditutup.",
+      "cerita": "Pataka asli akhirnya ada di tanganmu, terbungkus kain yang basah. Saat merebutnya, kamu terpeleset dan lenganmu terbentur. Ni Larasati tidak lagi melawan. Para pembesar sudah menunggu di paseban. Arya Wira memegang tali, dan Ki Rangga menunduk di ambang pintu. Satu keputusan lagi, dan kasus ini ditutup. Sebelum kamu bicara, seorang utusan berpakaian sutra masuk tanpa mengetuk. Ia membawa nama Adipati Raka Praba dan satu permintaan: dengar dulu sebelum melapor.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -1810,14 +1766,18 @@
           "id": "B",
           "teks": "Kembalikan pataka diam-diam dan bakar catatan",
           "next": "b12h"
+        },
+        {
+          "id": "C",
+          "teks": "Dengar dulu utusan Adipati Raka Praba",
+          "next": "b13a"
         }
       ]
     },
-
     "b11b": {
       "bab": 11,
       "judul": "Tawaran Terakhir",
-      "cerita": "Ni Larasati meletakkan sekantong uang tembaga di meja. Ia berkata pataka asli tidak ada di ruangan ini, dan ia menawarkan tukar: uang untukmu, satu malam untuknya. Di luar, fajar masih jauh, dan lampu balai catatan masih menyala. Kamu memegang surat tugas, dan nama keraton ada di atasnya.",
+      "cerita": "Ni Larasati meletakkan sekantong uang tembaga di meja. Ia berkata pataka asli tidak ada di ruangan ini, dan ia menawarkan tukar: uang untukmu, satu malam untuknya. Di luar, fajar masih jauh, dan lampu balai catatan masih menyala. Kamu memegang surat tugas, dan nama keraton ada di atasnya. Di luar pintu, seorang utusan rumah pembesar menunggu dengan surat bermeterai naga.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -1843,10 +1803,14 @@
           "id": "B",
           "teks": "Dengarkan alasan utangnya, lalu lepaskan",
           "next": "b12g"
+        },
+        {
+          "id": "C",
+          "teks": "Tolak uang dan ikuti jejak pembesar",
+          "next": "b13b"
         }
       ]
     },
-
     "b11c": {
       "bab": 11,
       "judul": "Perahu di Hilir",
@@ -1881,7 +1845,6 @@
         }
       ]
     },
-
     "b11d": {
       "bab": 11,
       "judul": "Gang di Belakang Pasar",
@@ -1916,7 +1879,6 @@
         }
       ]
     },
-
     "b11e": {
       "bab": 11,
       "judul": "Paseban Sebelum Fajar",
@@ -1952,7 +1914,6 @@
         }
       ]
     },
-
     "b11f": {
       "bab": 11,
       "judul": "Atap Balai Catatan",
@@ -1986,7 +1947,6 @@
         }
       ]
     },
-
     "b11g": {
       "bab": 11,
       "judul": "Arus Dingin",
@@ -2019,7 +1979,6 @@
         }
       ]
     },
-
     "b11h": {
       "bab": 11,
       "judul": "Rantai di Muara",
@@ -2054,11 +2013,10 @@
         }
       ]
     },
-
     "b11i": {
       "bab": 11,
       "judul": "Dua Nama di Satu Batu",
-      "cerita": "Sebelum kamu memutuskan, Ki Rangga masuk ke paseban dengan pakaian upacara. Ia akan mengaku mencuri pataka. Ceritanya sudah disiapkan: penjaga tua yang khilaf, uang untuk menyembuhkan anaknya, dan permintaan agar Ni Larasati dilepaskan. Ni Larasati berteriak, hal pertama yang ia lakukan sejak kasus ini dimulai. Arya Wira memegang lengan Ki Rangga dan berkata ia akan mengaku sebagai pelaku bersama. Tiga orang berdiri di depanmu, semuanya bersedia dihukum untuk dua yang lain. Di luar, bedug berbunyi. Fajar tinggal satu jam.",
+      "cerita": "Sebelum kamu memutuskan, Ki Rangga masuk ke paseban dengan pakaian upacara. Ia akan mengaku mencuri pataka. Ceritanya sudah disiapkan: penjaga tua yang khilaf, uang untuk menyembuhkan anaknya, dan permintaan agar Ni Larasati dilepaskan. Ni Larasati berteriak, hal pertama yang ia lakukan sejak kasus ini dimulai. Arya Wira memegang lengan Ki Rangga dan berkata ia akan mengaku sebagai pelaku bersama. Tiga orang berdiri di depanmu, semuanya bersedia dihukum untuk dua yang lain. Di luar, bedug berbunyi. Fajar tinggal satu jam. Di tangan Ni Larasati ada surat bermeterai naga yang belum pernah kamu lihat.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -2089,10 +2047,14 @@
           "id": "C",
           "teks": "Lepaskan ketiganya dengan satu syarat",
           "next": "b12g"
+        },
+        {
+          "id": "D",
+          "teks": "Tunda pengakuan, periksa surat bermeterai naga",
+          "next": "b13c"
         }
       ]
     },
-
     "b12a": {
       "bab": 12,
       "judul": "Tamat: Pataka Pulang",
@@ -2115,7 +2077,6 @@
       },
       "pilihan": []
     },
-
     "b12b": {
       "bab": 12,
       "judul": "Tamat: Benar Tanpa Bukti",
@@ -2139,7 +2100,6 @@
       },
       "pilihan": []
     },
-
     "b12c": {
       "bab": 12,
       "judul": "Tamat: Naga di Seberang Air",
@@ -2162,7 +2122,6 @@
       },
       "pilihan": []
     },
-
     "b12d": {
       "bab": 12,
       "judul": "Tamat: Naga di Dasar Sungai",
@@ -2186,7 +2145,6 @@
       },
       "pilihan": []
     },
-
     "b12e": {
       "bab": 12,
       "judul": "Tamat: Sumpah Penjaga",
@@ -2210,7 +2168,6 @@
       },
       "pilihan": []
     },
-
     "b12f": {
       "bab": 12,
       "judul": "Tamat: Upacara Tanpa Naga",
@@ -2234,7 +2191,6 @@
       },
       "pilihan": []
     },
-
     "b12g": {
       "bab": 12,
       "judul": "Tamat: Utang yang Terbayar",
@@ -2258,7 +2214,6 @@
       },
       "pilihan": []
     },
-
     "b12h": {
       "bab": 12,
       "judul": "Tamat: Nama yang Dibersihkan",
@@ -2282,7 +2237,6 @@
       },
       "pilihan": []
     },
-
     "b12i": {
       "bab": 12,
       "judul": "Tamat: Perahu Terakhir",
@@ -2306,7 +2260,6 @@
       },
       "pilihan": []
     },
-
     "b12j": {
       "bab": 12,
       "judul": "Tamat: Naga Kembali ke Lumpur",
@@ -2330,7 +2283,6 @@
       },
       "pilihan": []
     },
-
     "b12k": {
       "bab": 12,
       "judul": "Tamat: Arus Malam",
@@ -2352,7 +2304,6 @@
       },
       "pilihan": []
     },
-
     "b12l": {
       "bab": 12,
       "judul": "Tamat: Atap yang Retak",
@@ -2375,7 +2326,6 @@
       },
       "pilihan": []
     },
-
     "b12m": {
       "bab": 12,
       "judul": "Tamat: Keris di Gang Sempit",
@@ -2398,7 +2348,6 @@
       },
       "pilihan": []
     },
-
     "b12n": {
       "bab": 12,
       "judul": "Tamat: Dua Nama di Batu",
@@ -2422,7 +2371,6 @@
       },
       "pilihan": []
     },
-
     "b12o": {
       "bab": 12,
       "judul": "Tamat: Ayah yang Terlambat",
@@ -2442,6 +2390,461 @@
           "surat tugas"
         ],
         "lokasi": "Gedhong pusaka"
+      },
+      "pilihan": []
+    },
+    "b13a": {
+      "bab": 13,
+      "judul": "Cincin di Paseban Agung",
+      "cerita": "Paseban agung memanggilmu sebelum bedug kedua. Adipati Raka Praba duduk di kursi paling dekat dengan raja. Ia tidak bertanya siapa pelakunya. Ia berkata, laporan yang bersih lebih berguna daripada laporan yang benar, dan nama pembesar tidak perlu masuk ke dalamnya. Ia meletakkan cincin emas bermata naga di meja. Mata naga itu mengingatkanmu pada bau dupa di gedhong malam itu. Cincin itu bulat dan dingin. Kamu baru sadar tangannya tidak gemetar. Di luar, gamelan mulai lagi. Utusan raja menunggu laporan yang bersih.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Cincin naga Adipati Raka Praba",
+          "Pembesar minta laporan tanpa namanya"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Ambil cincin dan tulis laporan tanpa nama pembesar",
+          "next": "b14a"
+        },
+        {
+          "id": "B",
+          "teks": "Tolak cincin dan sebut bau dupa di depan pembesar",
+          "next": "b14b"
+        },
+        {
+          "id": "C",
+          "teks": "Minta buku tamu paseban agung sebelum menjawab",
+          "next": "b14c"
+        }
+      ]
+    },
+    "b13b": {
+      "bab": 13,
+      "judul": "Surat Bermeterai Naga",
+      "cerita": "Ni Larasati menutup pintu balai catatan dengan punggungnya. Di tangannya ada surat yang baru dibuka. Meterai naga di lipatannya masih utuh separuh. Surat itu dari Adipati Raka Praba untuk Arya Wira, dan isinya pendek: serahkan salinan catatan gedhong, dan perempuan di balai catatan boleh pergi ke hilir tanpa nama. Ni Larasati berkata surat itu datang semalam, dan Arya Wira belum menjawab. Ia memintamu membakarnya. Di luar, sandal seorang bhayangkara berhenti di halaman. Lampu di meja bergetar, lalu tenang lagi.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Surat meterai naga untuk Arya Wira",
+          "Arya Wira belum menjawab surat itu"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas"
+        ],
+        "lokasi": "Balai catatan, Trowulan"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Bakar surat itu di depan Ni Larasati",
+          "next": "b14a"
+        },
+        {
+          "id": "B",
+          "teks": "Simpan surat sebagai bukti",
+          "next": "b14b"
+        },
+        {
+          "id": "C",
+          "teks": "Cari Arya Wira dan tanyakan sumpahnya",
+          "next": "b14c"
+        }
+      ]
+    },
+    "b13c": {
+      "bab": 13,
+      "judul": "Perempuan yang Menunggu di Gapura",
+      "cerita": "Menjelang pagi, Ni Larasati menunggumu di gapura utara. Ia membawa buntalan kecil dan seekor kuda pinjaman. Katanya, Adipati Raka Praba memberi dua tiket perahu ke hilir, satu untuknya dan satu untuk Arya Wira. Arya Wira sudah menerima uang pembesar itu, tetapi belum berangkat. Ni Larasati meletakkan separuh uang tembaga di tanganmu. Katanya, kamu bisa ikut, atau kamu bisa menulis. Di kejauhan, bedug paseban agung berbunyi satu kali. Kuda itu menundukkan kepala. Di belakang kami, lampu paseban agung masih menyala.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Dua tiket perahu dari rumah pembesar",
+          "Arya Wira sudah menerima uang pembesar"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas"
+        ],
+        "lokasi": "Gapura utara, Trowulan"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Ikut dia ke rumah pembesar",
+          "next": "b14a"
+        },
+        {
+          "id": "B",
+          "teks": "Kembalikan uang dan bawa dia ke balai catatan",
+          "next": "b14b"
+        },
+        {
+          "id": "C",
+          "teks": "Biarkan dia pergi, lalu susul Arya Wira ke barak",
+          "next": "b14c"
+        }
+      ]
+    },
+    "b14a": {
+      "bab": 14,
+      "judul": "Pendapa Rumah Pembesar",
+      "cerita": "Rumah Adipati Raka Praba punya pendapa batu dan penjaga tanpa tombak. Kamu masuk lewat pintu dapur, dan menemukan buku pembayaran di meja juru tulisnya. Tiga baris ditulis dengan tinta yang sama: uang untuk bhayangkara, uang untuk perahu, dan uang untuk mulut yang diam. Nama Arya Wira ada di baris pertama. Di ujung lorong, sebuah pintu ditutup dari luar, dan Ni Larasati memanggil namamu dari baliknya. Arya Wira berdiri di ambang pendapa. Ia melihat buku di tanganmu, lalu melihat lantai. Ia tidak bertanya bagaimana kamu masuk.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Buku pembayaran rumah pembesar",
+          "Nama Arya Wira di baris pertama",
+          "Ni Larasati ditahan di rumah pembesar"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "buku pembayaran"
+        ],
+        "lokasi": "Rumah Adipati Raka Praba"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Tunjukkan buku itu kepada Arya Wira",
+          "next": "b15a"
+        },
+        {
+          "id": "B",
+          "teks": "Minta dia memilih antara sumpah dan perempuan itu",
+          "next": "b15b"
+        },
+        {
+          "id": "C",
+          "teks": "Bawa buku itu ke paseban agung",
+          "next": "b15c"
+        }
+      ]
+    },
+    "b14b": {
+      "bab": 14,
+      "judul": "Halaman Buku yang Dipotong",
+      "cerita": "Buku tamu balai catatan kehilangan satu halaman, dan potongannya rapi. Salinan Ni Larasati masih menyimpan halaman itu: tiga malam sebelum pataka hilang, utusan rumah Adipati Raka Praba masuk dan keluar dua kali. Di bawah catatan itu ada tanda tangan Ki Rangga. Kamu memanggilnya. Penjaga tua itu tidak membantah. Katanya, ia membuka pintu samping karena diperintah, dan ia menutup gedhong dari dalam karena takut. Uang yang ia terima datang dari rumah pembesar, bukan dari pencuri. Ia menyerahkan kunci cadangan, lalu bertanya apakah namanya harus ditulis.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Halaman buku tamu dipotong",
+          "Utusan rumah pembesar masuk dua kali",
+          "Ki Rangga membuka pintu samping karena diperintah"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "salinan catatan"
+        ],
+        "lokasi": "Balai catatan, Trowulan"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Tulis nama Ki Rangga dan bawa bukti ke paseban",
+          "next": "b15a"
+        },
+        {
+          "id": "B",
+          "teks": "Janjikan namanya tidak ditulis, minta ia bersaksi",
+          "next": "b15b"
+        },
+        {
+          "id": "C",
+          "teks": "Minta ia menandai halaman itu dan simpan salinannya",
+          "next": "b15c"
+        }
+      ]
+    },
+    "b14c": {
+      "bab": 14,
+      "judul": "Barak Bhayangkara Sebelum Terang",
+      "cerita": "Arya Wira sedang melipat pakaian jaga ketika kamu masuk. Di atas meja ada surat perintah bermeterai naga: jaga gapura air, jangan biarkan juru tulis keraton lewat. Ia tidak menyembunyikan surat itu. Katanya, ia bhayangkara rumah Adipati Raka Praba sejak umur dua belas, dan sumpah itu lebih tua daripada tugasnya di keraton. Ia mengaku pernah berbohong di paseban, dan bohong itu sudah cukup untuk mengikatnya. Ia berkata Ni Larasati akan dibawa ke rumah pembesar pagi ini. Lalu ia menutup peti, dan menunggu kamu bicara.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Surat perintah bermeterai naga",
+          "Sumpah Arya Wira kepada rumah pembesar",
+          "Ni Larasati akan dibawa pagi ini"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "surat meterai"
+        ],
+        "lokasi": "Barak bhayangkara"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Minta ia melanggar perintah dan ikut ke paseban",
+          "next": "b15a"
+        },
+        {
+          "id": "B",
+          "teks": "Tawarkan ampun bila ia bersaksi",
+          "next": "b15b"
+        },
+        {
+          "id": "C",
+          "teks": "Tinggalkan dia dan kejar Ni Larasati",
+          "next": "b15c"
+        }
+      ]
+    },
+    "b15a": {
+      "bab": 15,
+      "judul": "Paseban Agung Sebelum Upacara",
+      "cerita": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan salinan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang tanpa ikat. Bedug terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Salinan catatan di balik kain",
+          "Pembesar bicara lebih dulu di paseban"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "salinan catatan"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Buka salinan catatan di depan raja",
+          "next": "b15e1"
+        },
+        {
+          "id": "B",
+          "teks": "Serahkan salinan catatan lewat tangan Ni Larasati",
+          "next": "b15e2"
+        }
+      ]
+    },
+    "b15b": {
+      "bab": 15,
+      "judul": "Tirai di Balik Singgasana",
+      "cerita": "Di balik tirai, meja juru tulis pembesar masih hangat. Buku lain ada di sana, dijilid kain kuning, dan di dalamnya utang rumah Adipati Raka Praba kepada pedagang di muara. Kamu baru membuka halaman ketiga ketika tirai digeser. Pembesar itu berdiri tanpa pengawal. Katanya, buku itu miliknya, dan orang yang membacanya harus memilih: keluar sebagai saksi, atau keluar sebagai abu. Di halaman, kuda berhenti. Ni Larasati dipanggil namanya oleh seorang penjaga.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Buku kuning berisi utang pembesar",
+          "Pembesar menawarkan pilihan di balik tirai"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "buku kuning"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Pegang buku dan berteriak memanggil raja",
+          "next": "b15e3"
+        },
+        {
+          "id": "B",
+          "teks": "Tukar buku dengan kebebasan Ni Larasati",
+          "next": "b15e4"
+        }
+      ]
+    },
+    "b15c": {
+      "bab": 15,
+      "judul": "Halaman Paseban yang Basah",
+      "cerita": "Hujan turun di halaman paseban agung. Ni Larasati dibawa keluar oleh dua penjaga rumah pembesar, dan Arya Wira berdiri di antara mereka dan gapura. Ia masih memakai ikat kepala bhayangkara rumah itu. Salah satu penjaga mencabut keris, bukan untuk membunuh, hanya untuk menakut-nakuti perempuan yang berjalan terlalu lambat. Arya Wira tidak bergerak. Kamu memegang salinan catatan di tangan, dan kertas itu basah. Di depan, upacara dimulai tanpa menunggu siapa pun.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Ni Larasati dibawa keluar oleh penjaga pembesar",
+          "Keris di halaman paseban"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "salinan catatan"
+        ],
+        "lokasi": "Halaman paseban agung"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Berdiri di antara keris dan Ni Larasati",
+          "next": "b15e5"
+        },
+        {
+          "id": "B",
+          "teks": "Tarik Ni Larasati dan bakar semua salinan di balai catatan",
+          "next": "b15e6"
+        }
+      ]
+    },
+    "b15e1": {
+      "bab": 15,
+      "judul": "Tamat: Meterai di Depan Raja",
+      "cerita": "Kamu membuka salinan catatan di depan raja, lalu menyebut satu nama: Adipati Raka Praba. Kamu tidak membawa semua kertas, tetapi kamu membawa cukup: halaman tamu yang hilang, utusan yang keluar masuk balai catatan, dan uang yang berpindah tangan. Paseban agung diam. Pembesar itu tidak membantah. Ia hanya menoleh ke Arya Wira, dan Arya Wira menunduk. Raja mencabut tugas pembesar itu sebelum bedug berbunyi, lalu memindahkannya ke rumah tamu di luar tembok. Arya Wira dilepas dari sumpahnya dan dijatuhi tugas jaga di gapura utara selama satu tahun. Ni Larasati kembali ke balai catatan. Sebulan kemudian, surat yang tidak pernah dikirim akhirnya sampai ke tangannya, dan kali ini ada balasan.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Salinan catatan dibuka di paseban",
+          "Raja mencabut tugas Adipati Raka Praba"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "salinan catatan"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": []
+    },
+    "b15e2": {
+      "bab": 15,
+      "judul": "Tamat: Saksi di Balik Tirai",
+      "cerita": "Kamu tidak bicara sendiri. Kamu menyerahkan salinan catatan kepada Ni Larasati, dan ia berdiri di depan raja dengan suara yang tidak bergetar. Ia menyebut utusan, uang, dan halaman yang hilang. Raja mendengarkan sampai habis. Adipati Raka Praba kehilangan kursinya di paseban, tetapi tidak kehilangan nama. Ni Larasati dikirim ke hilir dengan surat tugas baru, jauh dari Trowulan. Arya Wira mengantarnya sampai gapura, lalu kembali ke barak. Kamu tetap di balai catatan, dan setiap bulan kamu menyalin satu halaman untuk mereka berdua.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Ni Larasati bersaksi di depan raja",
+          "Pembesar kehilangan kursinya"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas",
+          "salinan catatan"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": []
+    },
+    "b15e3": {
+      "bab": 15,
+      "judul": "Tamat: Naga di Rumah Pembesar",
+      "cerita": "Kamu berteriak, dan tirai itu jatuh. Raja mendengar, tetapi yang ia lihat hanyalah juru tulis keraton memegang buku milik pembesar. Adipati Raka Praba berkata buku itu catatan utang pribadi, bukan catatan keraton. Tidak ada yang membantah. Kasus ditutup, dan upacara berjalan. Pataka baru kembali ke ceruk sebulan kemudian. Sebulan kemudian pataka dipindahkan ke rumah pembesar dengan alasan keamanan. Kamu dipindah ke balai arsip di desa utara, dan di sana kamu menyalin naskah lama sampai tua. Buku kuning itu tidak pernah kamu lihat lagi, tetapi setiap malam hujan kamu masih mendengar tirai itu digeser.",
+      "status": {
+        "nyawa": 1,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Buku kuning diambil pembesar",
+          "Pataka dipindahkan ke rumah pembesar"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas"
+        ],
+        "lokasi": "Balai arsip, desa utara"
+      },
+      "pilihan": []
+    },
+    "b15e4": {
+      "bab": 15,
+      "judul": "Tamat: Buku untuk Sebuah Kebebasan",
+      "cerita": "Kamu menukar buku kuning itu dengan satu nama. Adipati Raka Praba menerima tukar itu tanpa senyum. Ni Larasati dilepas di gapura selatan sebelum bedug, tanpa catatan, tanpa tuduhan. Pataka tetap di ceruk, dan kasus ditutup sebagai kelalaian penjaga. Ki Rangga kehilangan kuncinya dan tidak pernah bicara kepadamu lagi. Arya Wira berhenti dari bhayangkara dan menjadi tukang perahu di sungai utara. Setiap bulan kamu membeli satu tikar dari pasar, dan setiap bulan tikar itu tidak pernah kamu pakai.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Buku kuning ditukar dengan kebebasan Ni Larasati",
+          "Kasus ditutup sebagai kelalaian penjaga"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas"
+        ],
+        "lokasi": "Gapura selatan, Trowulan"
+      },
+      "pilihan": []
+    },
+    "b15e5": {
+      "bab": 15,
+      "judul": "Tamat: Darah di Halaman Paseban",
+      "cerita": "Kamu berdiri di antara keris dan Ni Larasati. Penjaga itu tidak bermaksud membunuh, tetapi hujan membuat tangannya licin. Keris masuk di bawah tulang rusukmu, dan halaman paseban menjadi merah sebelum gamelan berhenti. Arya Wira menangkap perempuan itu dan membawanya lari ke gapura. Adipati Raka Praba menyebut kejadian itu kecelakaan, dan tidak ada yang menulis namanya. Upacara tetap digelar pagi itu. Ni Larasati tidak kembali ke Trowulan. Di batu dekat gapura utara ada satu nama yang diukir kecil, dan itu namamu.",
+      "status": {
+        "nyawa": 0,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Keris di halaman paseban",
+          "Nama pembesar tidak pernah ditulis"
+        ],
+        "barang": [
+          "lentera",
+          "surat tugas"
+        ],
+        "lokasi": "Halaman paseban agung"
+      },
+      "pilihan": []
+    },
+    "b15e6": {
+      "bab": 15,
+      "judul": "Tamat: Api di Balai Catatan",
+      "cerita": "Kamu menarik Ni Larasati dari halaman, dan bersama Arya Wira kamu membakar semua salinan di balai catatan. Semua salinan, surat, dan halaman tamu menjadi abu sebelum fajar. Tanpa kertas, kasus ini tidak punya tubuh. Adipati Raka Praba tetap duduk di paseban agung, dan pataka kembali ke ceruk tanpa satu pun nama tertulis. Kamu kehilangan tugasmu, lalu ikut perahu ke hilir bersama dua orang yang tidak pernah kamu tulis namanya. Di hulu, orang bilang juru tulis keraton itu gila. Di perahu, kamu menyimpan satu halaman yang tidak ikut terbakar.",
+      "status": {
+        "nyawa": 2,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Lentera baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Semua salinan dibakar di balai catatan",
+          "Satu halaman disimpan"
+        ],
+        "barang": [
+          "lentera",
+          "satu halaman"
+        ],
+        "lokasi": "Balai catatan, Trowulan"
       },
       "pilihan": []
     }
