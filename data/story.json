@@ -2415,17 +2415,17 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Ambil cincin dan tulis laporan tanpa nama pembesar",
+          "teks": "Ikuti utusan pembesar ke rumahnya dan cari catatan pembayaran",
           "next": "b14a"
         },
         {
           "id": "B",
-          "teks": "Tolak cincin dan sebut bau dupa di depan pembesar",
+          "teks": "Tolak cincin dan periksa buku tamu di balai catatan",
           "next": "b14b"
         },
         {
           "id": "C",
-          "teks": "Minta buku tamu paseban agung sebelum menjawab",
+          "teks": "Tolak cincin dan cari Arya Wira di barak",
           "next": "b14c"
         }
       ]
@@ -2452,12 +2452,12 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Bakar surat itu di depan Ni Larasati",
+          "teks": "Bakar surat itu, lalu susup ke rumah pembesar",
           "next": "b14a"
         },
         {
           "id": "B",
-          "teks": "Simpan surat sebagai bukti",
+          "teks": "Simpan surat dan bawa ke balai catatan untuk dicocokkan",
           "next": "b14b"
         },
         {
@@ -2528,17 +2528,17 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Tunjukkan buku itu kepada Arya Wira",
+          "teks": "Bawa Arya Wira dan buku pembayaran ke paseban",
           "next": "b15a"
         },
         {
           "id": "B",
-          "teks": "Minta dia memilih antara sumpah dan perempuan itu",
+          "teks": "Ikuti juru tulis pembesar ke balik tirai singgasana",
           "next": "b15b"
         },
         {
           "id": "C",
-          "teks": "Bawa buku itu ke paseban agung",
+          "teks": "Bawa catatan itu ke halaman paseban",
           "next": "b15c"
         }
       ]
@@ -2567,17 +2567,17 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Tulis nama Ki Rangga dan bawa bukti ke paseban",
+          "teks": "Bawa salinan halaman itu dan kunci cadangan ke paseban",
           "next": "b15a"
         },
         {
           "id": "B",
-          "teks": "Janjikan namanya tidak ditulis, minta ia bersaksi",
+          "teks": "Periksa meja juru tulis pembesar di balik tirai paseban",
           "next": "b15b"
         },
         {
           "id": "C",
-          "teks": "Minta ia menandai halaman itu dan simpan salinannya",
+          "teks": "Bawa halaman bertanda itu ke halaman paseban",
           "next": "b15c"
         }
       ]
@@ -2611,7 +2611,7 @@
         },
         {
           "id": "B",
-          "teks": "Tawarkan ampun bila ia bersaksi",
+          "teks": "Suruh Arya Wira mengawalmu ke balik tirai singgasana",
           "next": "b15b"
         },
         {
@@ -2624,32 +2624,32 @@
     "b15a": {
       "bab": 15,
       "judul": "Paseban Agung Sebelum Upacara",
-      "cerita": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan salinan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang tanpa ikat. Bedug terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara.",
+      "cerita": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang tanpa ikat. Bedug terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Lentera baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Salinan catatan di balik kain",
+          "Catatan di balik kain",
           "Pembesar bicara lebih dulu di paseban"
         ],
         "barang": [
           "lentera",
           "surat tugas",
-          "salinan catatan"
+          "catatan"
         ],
         "lokasi": "Paseban agung, Trowulan"
       },
       "pilihan": [
         {
           "id": "A",
-          "teks": "Buka salinan catatan di depan raja",
+          "teks": "Buka catatan itu di depan raja",
           "next": "b15e1"
         },
         {
           "id": "B",
-          "teks": "Serahkan salinan catatan lewat tangan Ni Larasati",
+          "teks": "Serahkan catatan itu lewat tangan Ni Larasati",
           "next": "b15e2"
         }
       ]
@@ -2690,7 +2690,7 @@
     "b15c": {
       "bab": 15,
       "judul": "Halaman Paseban yang Basah",
-      "cerita": "Hujan turun di halaman paseban agung. Ni Larasati dibawa keluar oleh dua penjaga rumah pembesar, dan Arya Wira berdiri di antara mereka dan gapura. Ia masih memakai ikat kepala bhayangkara rumah itu. Salah satu penjaga mencabut keris, bukan untuk membunuh, hanya untuk menakut-nakuti perempuan yang berjalan terlalu lambat. Arya Wira tidak bergerak. Kamu memegang salinan catatan di tangan, dan kertas itu basah. Di depan, upacara dimulai tanpa menunggu siapa pun.",
+      "cerita": "Hujan turun di halaman paseban agung. Ni Larasati dibawa keluar oleh dua penjaga rumah pembesar, dan Arya Wira berdiri di antara mereka dan gapura. Ia masih memakai ikat kepala bhayangkara rumah itu. Salah satu penjaga mencabut keris, bukan untuk membunuh, hanya untuk menakut-nakuti perempuan yang berjalan terlalu lambat. Arya Wira tidak bergerak. Kamu memegang catatan di tangan, dan kertas itu basah. Di depan, upacara dimulai tanpa menunggu siapa pun.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -2703,7 +2703,7 @@
         "barang": [
           "lentera",
           "surat tugas",
-          "salinan catatan"
+          "catatan"
         ],
         "lokasi": "Halaman paseban agung"
       },
@@ -2723,20 +2723,20 @@
     "b15e1": {
       "bab": 15,
       "judul": "Tamat: Meterai di Depan Raja",
-      "cerita": "Kamu membuka salinan catatan di depan raja, lalu menyebut satu nama: Adipati Raka Praba. Kamu tidak membawa semua kertas, tetapi kamu membawa cukup: halaman tamu yang hilang, utusan yang keluar masuk balai catatan, dan uang yang berpindah tangan. Paseban agung diam. Pembesar itu tidak membantah. Ia hanya menoleh ke Arya Wira, dan Arya Wira menunduk. Raja mencabut tugas pembesar itu sebelum bedug berbunyi, lalu memindahkannya ke rumah tamu di luar tembok. Arya Wira dilepas dari sumpahnya dan dijatuhi tugas jaga di gapura utara selama satu tahun. Ni Larasati kembali ke balai catatan. Sebulan kemudian, surat yang tidak pernah dikirim akhirnya sampai ke tangannya, dan kali ini ada balasan.",
+      "cerita": "Kamu membuka catatan itu di depan raja, lalu menyebut satu nama: Adipati Raka Praba. Kamu tidak membawa semua kertas, tetapi kamu membawa cukup: halaman tamu yang hilang, utusan yang keluar masuk balai catatan, dan uang yang berpindah tangan. Paseban agung diam. Pembesar itu tidak membantah. Ia hanya menoleh ke Arya Wira, dan Arya Wira menunduk. Raja mencabut tugas pembesar itu sebelum bedug berbunyi, lalu memindahkannya ke rumah tamu di luar tembok. Arya Wira dilepas dari sumpahnya dan dijatuhi tugas jaga di gapura utara selama satu tahun. Ni Larasati kembali ke balai catatan. Sebulan kemudian, surat yang tidak pernah dikirim akhirnya sampai ke tangannya, dan kali ini ada balasan.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Lentera baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Salinan catatan dibuka di paseban",
+          "Catatan dibuka di paseban",
           "Raja mencabut tugas Adipati Raka Praba"
         ],
         "barang": [
           "lentera",
           "surat tugas",
-          "salinan catatan"
+          "catatan"
         ],
         "lokasi": "Paseban agung, Trowulan"
       },
@@ -2745,7 +2745,7 @@
     "b15e2": {
       "bab": 15,
       "judul": "Tamat: Saksi di Balik Tirai",
-      "cerita": "Kamu tidak bicara sendiri. Kamu menyerahkan salinan catatan kepada Ni Larasati, dan ia berdiri di depan raja dengan suara yang tidak bergetar. Ia menyebut utusan, uang, dan halaman yang hilang. Raja mendengarkan sampai habis. Adipati Raka Praba kehilangan kursinya di paseban, tetapi tidak kehilangan nama. Ni Larasati dikirim ke hilir dengan surat tugas baru, jauh dari Trowulan. Arya Wira mengantarnya sampai gapura, lalu kembali ke barak. Kamu tetap di balai catatan, dan setiap bulan kamu menyalin satu halaman untuk mereka berdua.",
+      "cerita": "Kamu tidak bicara sendiri. Kamu menyerahkan catatan itu kepada Ni Larasati, dan ia berdiri di depan raja dengan suara yang tidak bergetar. Ia menyebut utusan, uang, dan halaman yang hilang. Raja mendengarkan sampai habis. Adipati Raka Praba kehilangan kursinya di paseban, tetapi tidak kehilangan nama. Ni Larasati dikirim ke hilir dengan surat tugas baru, jauh dari Trowulan. Arya Wira mengantarnya sampai gapura, lalu kembali ke barak. Kamu tetap di balai catatan, dan setiap bulan kamu menyalin satu halaman untuk mereka berdua.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -2758,7 +2758,7 @@
         "barang": [
           "lentera",
           "surat tugas",
-          "salinan catatan"
+          "catatan"
         ],
         "lokasi": "Paseban agung, Trowulan"
       },
