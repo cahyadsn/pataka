@@ -324,6 +324,10 @@ export default function Permainan() {
             Penyelidikan sampai di ujungnya. Lembaran terakhir catatanmu ditutup dengan cap
             keraton.
           </p>
+          <p className="petunjuk-lanjut">
+            Perjalanan ini baru satu dari {DAFTAR_AKHIR.length} kemungkinan. Coba pilihan
+            berbeda di bab-bab awal untuk membuka akhir yang belum kamu temui.
+          </p>
 
           <div className="ringkasan">
             <div className="ringkasan-baris">
