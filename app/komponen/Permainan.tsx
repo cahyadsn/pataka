@@ -262,7 +262,7 @@ export default function Permainan() {
   }
 
   const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
-  const tutupGaleri = () => setBukaGaleri(false);
+  const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
   const hapusGaleri = () => {
     setDitemukan([]);
     simpanGaleri([]);
