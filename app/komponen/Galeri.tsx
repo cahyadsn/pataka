@@ -10,18 +10,64 @@ type Props = {
   onHapus: () => void;
 };
 
+const FOKUS_BISA = [
+  "button:not(:disabled)",
+  "a[href]",
+  "input:not(:disabled)",
+  "select:not(:disabled)",
+  "textarea:not(:disabled)",
+  '[tabindex]:not([tabindex="-1"])',
+].join(", ");
+
 export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
   const tombolRef = useRef<HTMLButtonElement | null>(null);
+  const kartuRef = useRef<HTMLDivElement | null>(null);
+  const onTutupRef = useRef(onTutup);
 
   useEffect(() => {
+    onTutupRef.current = onTutup;
+  }, [onTutup]);
+
+  useEffect(() => {
+    const pembuka = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     tombolRef.current?.focus();
 
     const tekan = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onTutup();
+      if (e.key === "Escape") {
+        onTutupRef.current();
+        return;
+      }
+      if (e.key !== "Tab") return;
+
+      const kartu = kartuRef.current;
+      if (!kartu) return;
+      const bisa = Array.from(kartu.querySelectorAll<HTMLElement>(FOKUS_BISA)).filter(
+        (el) => el.tabIndex !== -1 && el.offsetParent !== null,
+      );
+      if (bisa.length === 0) return;
+
+      const pertama = bisa[0];
+      const terakhir = bisa[bisa.length - 1];
+      const aktif = document.activeElement;
+      const diLuar = !kartu.contains(aktif);
+
+      if (e.shiftKey) {
+        if (diLuar || aktif === pertama) {
+          e.preventDefault();
+          terakhir.focus();
+        }
+      } else if (diLuar || aktif === terakhir) {
+        e.preventDefault();
+        pertama.focus();
+      }
     };
+
     window.addEventListener("keydown", tekan);
-    return () => window.removeEventListener("keydown", tekan);
-  }, [onTutup]);
+    return () => {
+      window.removeEventListener("keydown", tekan);
+      if (pembuka && document.contains(pembuka)) pembuka.focus();
+    };
+  }, []);
 
   const jumlah = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
 
@@ -34,6 +80,8 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
     )
       return;
     onHapus();
+    // Tombol ini menjadi nonaktif setelah daftar kosong; pindahkan fokus ke Tutup.
+    tombolRef.current?.focus();
   };
 
   return (
@@ -43,6 +91,7 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="galeri-judul"
+        ref={kartuRef}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="galeri-kepala">
