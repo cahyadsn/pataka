@@ -54,6 +54,7 @@ npm run cek-naskah
 - `app/komponen/Galeri.tsx` — galeri akhir dan hitungan akhir yang ditemukan.
 - `app/globals.css` — tema tanah, emas tua, dan cokelat.
 - `app/page.tsx`, `app/layout.tsx`, `app/icon.svg` — halaman, metadata, favicon.
+- `shots/pembuka.webp`, `shots/hp-bab4.webp`, `shots/penutup.webp` — tangkapan layar halaman pembuka, layar permainan di ponsel, dan layar penutup.
 
 ## Tautan publik
 
