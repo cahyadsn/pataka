@@ -7,9 +7,10 @@ import { DAFTAR_AKHIR } from "@/lib/naskah";
 type Props = {
   ditemukan: string[];
   onTutup: () => void;
+  onHapus: () => void;
 };
 
-export default function Galeri({ ditemukan, onTutup }: Props) {
+export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
   const tombolRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
@@ -23,6 +24,17 @@ export default function Galeri({ ditemukan, onTutup }: Props) {
   }, [onTutup]);
 
   const jumlah = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
+
+  const hapus = () => {
+    if (jumlah === 0) return;
+    if (
+      !window.confirm(
+        "Hapus semua akhir yang sudah ditemukan? Daftar ini tidak bisa dikembalikan.",
+      )
+    )
+      return;
+    onHapus();
+  };
 
   return (
     <div className="galeri-latar" onClick={onTutup}>
@@ -61,10 +73,20 @@ export default function Galeri({ ditemukan, onTutup }: Props) {
           })}
         </ol>
 
-        <p className="catatan-kecil" style={{ marginTop: 20 }}>
-          Akhir yang sudah kamu capai tercatat di peramban ini. Ulangi cerita dengan pilihan
-          berbeda untuk membuka sisanya.
-        </p>
+        <div className="galeri-kaki">
+          <p className="catatan-kecil">
+            Akhir yang sudah kamu capai tercatat di peramban ini. Ulangi cerita dengan pilihan
+            berbeda untuk membuka sisanya.
+          </p>
+          <button
+            className="galeri-hapus"
+            type="button"
+            onClick={hapus}
+            disabled={jumlah === 0}
+          >
+            Hapus galeri
+          </button>
+        </div>
       </div>
     </div>
   );

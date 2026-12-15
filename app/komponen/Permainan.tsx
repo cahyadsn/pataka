@@ -215,7 +215,13 @@ export default function Permainan() {
 
   const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
   const tutupGaleri = () => setBukaGaleri(false);
-  const galeri = bukaGaleri ? <Galeri ditemukan={ditemukan} onTutup={tutupGaleri} /> : null;
+  const hapusGaleri = () => {
+    setDitemukan([]);
+    simpanGaleri([]);
+  };
+  const galeri = bukaGaleri ? (
+    <Galeri ditemukan={ditemukan} onTutup={tutupGaleri} onHapus={hapusGaleri} />
+  ) : null;
 
   if (tahap === "pembuka" || !node) {
     return (

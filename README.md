@@ -36,7 +36,7 @@ npm run cek-naskah
 - 83 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 3 simpul bab 14, 3 simpul bab 15, dan 6 simpul akhir di bab 15.
 - Panel status: nyawa, lokasi, petunjuk, barang. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
 - Bab sela di tengah cerita: pertemuan rahasia Ki Rangga dan Ni Larasati, surat yang tidak pernah dikirim, dan pilihan untuk melindungi salah satu dari mereka. Jalurnya bergabung kembali ke bab 7.
-- Galeri akhir: daftar 21 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang.
+- Galeri akhir: daftar 21 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang. Tombol **Hapus galeri** di panel galeri mengosongkan daftar akhir yang sudah ditemukan setelah konfirmasi. Tombol nonaktif bila belum ada akhir yang ditemukan.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Ulangi dari awal**.
