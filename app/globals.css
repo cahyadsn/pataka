@@ -193,6 +193,7 @@ button {
 
 .kepala-aksi {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -210,6 +211,16 @@ button {
 .tombol-kecil:hover {
   background: rgba(247, 236, 215, 0.13);
   border-color: var(--emas-terang);
+}
+
+.tombol-kecil:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.tombol-kecil:disabled:hover {
+  background: rgba(247, 236, 215, 0.06);
+  border-color: rgba(182, 145, 63, 0.5);
 }
 
 .grid {

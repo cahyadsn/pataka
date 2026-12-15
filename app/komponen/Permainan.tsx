@@ -26,12 +26,19 @@ type Akhir = {
   bab: number;
 };
 
+type Langkah = {
+  nodeId: string | null;
+  node: BabNode;
+  riwayat: RiwayatButir[];
+};
+
 type Simpanan = {
   versi: 1;
   nodeId: string | null;
   node: BabNode;
   riwayat: RiwayatButir[];
   akhir: Akhir | null;
+  sebelum?: Langkah[];
 };
 
 const KUNCI_SIMPAN = "pataka-naga-amawabhumi-v1";
@@ -80,11 +87,37 @@ function akhirDari(node: BabNode): Akhir {
   };
 }
 
+/** Rapikan tumpukan langkah dari simpanan. Buang butir yang rusak atau bukan simpul cerita. */
+function rapikanLangkah(mentah: unknown): Langkah[] {
+  if (!Array.isArray(mentah)) return [];
+  const hasil: Langkah[] = [];
+  for (const butir of mentah) {
+    if (!butir || typeof butir !== "object") continue;
+    const x = butir as Partial<Langkah>;
+    const nodeId = typeof x.nodeId === "string" ? x.nodeId : null;
+    const simpul = ambilNode(nodeId) ?? x.node;
+    if (!simpul) continue;
+    try {
+      const salinan = salinNode(simpul);
+      if (salinan.pilihan.length === 0) continue;
+      hasil.push({
+        nodeId,
+        node: salinan,
+        riwayat: Array.isArray(x.riwayat) ? x.riwayat : [],
+      });
+    } catch {
+      // butir rusak: lewati
+    }
+  }
+  return hasil;
+}
+
 export default function Permainan() {
   const [tahap, setTahap] = useState<"pembuka" | "cerita" | "akhir">("pembuka");
   const [node, setNode] = useState<BabNode | null>(null);
   const [nodeId, setNodeId] = useState<string | null>(null);
   const [riwayat, setRiwayat] = useState<RiwayatButir[]>([]);
+  const [sebelum, setSebelum] = useState<Langkah[]>([]);
   const [akhir, setAkhir] = useState<Akhir | null>(null);
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
   const [ditemukan, setDitemukan] = useState<string[]>([]);
@@ -110,6 +143,7 @@ export default function Permainan() {
       setNode(salinNode(simpul));
       setNodeId(simpan.nodeId);
       setRiwayat(Array.isArray(simpan.riwayat) ? simpan.riwayat : []);
+      setSebelum(rapikanLangkah(simpan.sebelum));
 
       // Node akhir (pilihan kosong) selalu membuka layar penutup.
       if (simpul.pilihan.length === 0) {
@@ -152,8 +186,9 @@ export default function Permainan() {
       node,
       riwayat,
       akhir: tahap === "akhir" ? akhir : null,
+      sebelum,
     });
-  }, [siap, tahap, node, nodeId, riwayat, akhir, simpan]);
+  }, [siap, tahap, node, nodeId, riwayat, akhir, sebelum, simpan]);
 
   /* ---------- gulir ke atas ---------- */
 
@@ -175,6 +210,7 @@ export default function Permainan() {
     setNode(salinNode(awal));
     setNodeId(NODE_AWAL);
     setRiwayat([]);
+    setSebelum([]);
     setAkhir(null);
     setTahap("cerita");
   };
@@ -190,6 +226,7 @@ export default function Permainan() {
     const berikut = ambilNode(p.next);
     if (!berikut) return;
 
+    setSebelum((lama) => [...lama, { nodeId, node: salinNode(node), riwayat }]);
     setNode(salinNode(berikut));
     setNodeId(p.next);
     setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
@@ -202,6 +239,17 @@ export default function Permainan() {
   };
 
   /* ---------- tampilan ---------- */
+
+  const kembali = () => {
+    if (sebelum.length === 0) return;
+    const terakhir = sebelum[sebelum.length - 1];
+    setSebelum(sebelum.slice(0, -1));
+    setNode(salinNode(terakhir.node));
+    setNodeId(terakhir.nodeId);
+    setRiwayat(terakhir.riwayat);
+    setAkhir(null);
+    setTahap("cerita");
+  };
 
   if (!siap) {
     return (
@@ -335,6 +383,14 @@ export default function Permainan() {
         <div className="kepala-aksi">
           <button className="tombol-kecil" type="button" onClick={() => setBukaGaleri(true)}>
             Galeri akhir ({jumlahAkhir}/{DAFTAR_AKHIR.length})
+          </button>
+          <button
+            className="tombol-kecil"
+            type="button"
+            onClick={kembali}
+            disabled={sebelum.length === 0}
+          >
+            Kembali satu langkah
           </button>
           <button className="tombol-kecil" type="button" onClick={ulang}>
             Ulangi dari awal
