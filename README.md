@@ -6,7 +6,7 @@ Seluruh cerita, bab 1 sampai bab 15, ada di `data/story.json`. Tidak ada kunci A
 
 **Main langsung di browser:** <https://pataka-virid.vercel.app>
 
-![Layar bab 1 dengan panel status, nyawa, dan tiga pilihan](shots/bab1.png)
+![Layar bab 1 dengan panel status, nyawa, dan tiga pilihan](shots/bab1.webp)
 
 ## Menjalankan
 
