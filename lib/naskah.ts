@@ -27,6 +27,7 @@ export type Naskah = {
 };
 
 import data from "@/data/story.json";
+import petunjukAkhir from "@/data/petunjuk-akhir.json";
 
 export const NASKAH = data as Naskah;
 export const NODE_AWAL = NASKAH.mulai;
@@ -41,7 +42,11 @@ export type AkhirDaftar = {
   id: string;
   bab: number;
   judul: string;
+  /** Petunjuk singkat bab dan pilihan yang membuka akhir ini. */
+  petunjuk: string;
 };
+
+const PETA_PETUNJUK = petunjukAkhir as Record<string, string>;
 
 /** Semua simpul akhir, urut menurut id, untuk galeri akhir. */
 export const DAFTAR_AKHIR: AkhirDaftar[] = Object.entries(NASKAH.nodes)
@@ -50,6 +55,7 @@ export const DAFTAR_AKHIR: AkhirDaftar[] = Object.entries(NASKAH.nodes)
     id,
     bab: n.bab,
     judul: n.judul.replace(/^Tamat:\s*/, ""),
+    petunjuk: PETA_PETUNJUK[id] ?? "",
   }))
   .sort((a, b) => a.id.localeCompare(b.id));
 

@@ -271,6 +271,7 @@ export default function Permainan() {
   }
 
   const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
+  const belumDitemukan = DAFTAR_AKHIR.filter((a) => !ditemukan.includes(a.id));
   const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
   const hapusGaleri = () => {
     setDitemukan([]);
@@ -377,6 +378,20 @@ export default function Permainan() {
             Perjalanan ini baru satu dari {DAFTAR_AKHIR.length} kemungkinan. Coba pilihan
             berbeda di bab-bab awal untuk membuka akhir yang belum kamu temui.
           </p>
+
+          {belumDitemukan.length > 0 && (
+            <section className="petunjuk-akhir" aria-labelledby="judul-petunjuk-akhir">
+              <h3 id="judul-petunjuk-akhir">Akhir yang Belum Ditemukan</h3>
+              <ul className="daftar-petunjuk-akhir">
+                {belumDitemukan.map((a) => (
+                  <li key={a.id}>
+                    <span className="petunjuk-akhir-teks">{a.petunjuk}</span>
+                    <span className="petunjuk-akhir-bab">Akhir bab {a.bab}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <div className="ringkasan">
             <div className="ringkasan-baris">

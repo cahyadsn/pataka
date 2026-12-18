@@ -40,7 +40,7 @@ npm run cek-naskah
 - 83 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 3 simpul bab 14, 3 simpul bab 15, dan 6 simpul akhir di bab 15.
 - Panel status: nyawa, lokasi, petunjuk, barang. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
 - Bab sela di tengah cerita: pertemuan rahasia Ki Rangga dan Ni Larasati, surat yang tidak pernah dikirim, dan pilihan untuk melindungi salah satu dari mereka. Jalurnya bergabung kembali ke bab 7.
-- Galeri akhir: daftar 21 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang. Tombol **Hapus galeri** di panel galeri mengosongkan daftar akhir yang sudah ditemukan setelah konfirmasi. Tombol nonaktif bila belum ada akhir yang ditemukan. Fokus papan ketik terkunci di dalam panel, tombol Escape menutup panel, dan fokus kembali ke tombol yang membuka panel.
+- Galeri akhir: daftar 21 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang. Tombol **Hapus galeri** di panel galeri mengosongkan daftar akhir yang sudah ditemukan setelah konfirmasi. Tombol nonaktif bila belum ada akhir yang ditemukan. Fokus papan ketik terkunci di dalam panel, tombol Escape menutup panel, dan fokus kembali ke tombol yang membuka panel. Tiap akhir yang belum ditemukan menampilkan petunjuk berisi bab dan pilihan yang perlu dicoba, diambil dari `data/petunjuk-akhir.json`.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Kembali satu langkah** di layar permainan untuk membatalkan pilihan terakhir. Tombol nonaktif saat belum ada pilihan.
@@ -48,11 +48,12 @@ npm run cek-naskah
 - 21 akhir berbeda. Di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**. Di bab 15: **Meterai di Depan Raja**, **Saksi di Balik Tirai**, **Naga di Rumah Pembesar**, **Buku untuk Sebuah Kebebasan**, **Darah di Halaman Paseban**, dan **Api di Balai Catatan**.
 - Bab 13 sampai 15 adalah lanjutan kasus: persekutuan Adipati Raka Praba, surat bermeterai naga untuk Arya Wira, dan pengkhianatan yang mengikat sumpah, cinta, dan jabatan. Pintu masuknya ada di tiga simpul bab 11. Jalur lama ke bab 12 tetap utuh.
 - Empat di antaranya berakhir dengan kecelakaan atau kematian: **Arus Malam** (tenggelam), **Atap yang Retak** (jatuh dari atap), **Keris di Gang Sempit** (dibunuh kaki tangan), dan **Darah di Halaman Paseban** (tertusuk keris). Simpulnya memakai `"nyawa": 0`.
-- Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**. Layar penutup juga memuat satu petunjuk lembut, sama untuk semua akhir, agar pemain mencoba jalur lain tanpa membocorkan isi akhir. Di layar itu ada **Ringkasan Perjalanan** berisi daftar pilihan yang diambil, serta tombol **Salin ringkasan** untuk menyalin nama akhir, jumlah langkah, dan jumlah akhir yang ditemukan.
+- Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**. Layar penutup juga memuat satu petunjuk lembut dan daftar **Akhir yang Belum Ditemukan** berisi petunjuk bab yang perlu dicoba, tanpa membocorkan nama akhir. Di layar itu ada **Ringkasan Perjalanan** berisi daftar pilihan yang diambil, serta tombol **Salin ringkasan** untuk menyalin nama akhir, jumlah langkah, dan jumlah akhir yang ditemukan.
 
 ## Berkas penting
 
 - `data/story.json` — naskah lengkap bab 1-15.
+- `data/petunjuk-akhir.json` — petunjuk bab dan pilihan untuk tiap akhir yang belum ditemukan.
 - `lib/naskah.ts` — tipe data, pemuat naskah, dan penggabung status.
 - `app/komponen/Permainan.tsx` — layar permainan, status, riwayat, simpanan.
 - `app/komponen/Galeri.tsx` — galeri akhir dan hitungan akhir yang ditemukan.

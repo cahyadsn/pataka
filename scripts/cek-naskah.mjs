@@ -76,6 +76,37 @@ if (akhir.length !== JUMLAH_AKHIR) {
   gagal(`jumlah simpul akhir ${akhir.length}, harus ${JUMLAH_AKHIR}; ditemukan: ${akhir.join(", ") || "tidak ada"}`);
 }
 
+// Petunjuk untuk tiap akhir yang belum ditemukan: harus ada dan menyebut bab yang sah.
+const jalurPetunjuk = join(akar, "data", "petunjuk-akhir.json");
+let petunjukAkhir = {};
+try {
+  petunjukAkhir = JSON.parse(readFileSync(jalurPetunjuk, "utf8"));
+} catch (e) {
+  gagal(`gagal membaca data/petunjuk-akhir.json: ${e.message}`);
+}
+if (!petunjukAkhir || typeof petunjukAkhir !== "object" || Array.isArray(petunjukAkhir)) {
+  gagal("data/petunjuk-akhir.json harus berupa objek id akhir ke teks petunjuk");
+  petunjukAkhir = {};
+}
+const daftarBab = new Set(semua.map((id) => nodes[id]?.bab).filter((b) => Number.isInteger(b)));
+for (const id of akhir) {
+  const teks = petunjukAkhir[id];
+  if (typeof teks !== "string" || !teks.trim()) {
+    gagal(`akhir "${id}" tidak punya petunjuk di data/petunjuk-akhir.json`);
+    continue;
+  }
+  const babDisebut = [...teks.matchAll(/\bbab\s+(\d+)\b/gi)].map((m) => Number(m[1]));
+  if (babDisebut.length === 0) {
+    gagal(`petunjuk akhir "${id}" tidak menyebut bab yang perlu dicoba`);
+  }
+  for (const b of babDisebut) {
+    if (!daftarBab.has(b)) gagal(`petunjuk akhir "${id}" menyebut bab ${b} yang tidak ada`);
+  }
+}
+for (const id of Object.keys(petunjukAkhir)) {
+  if (!akhir.includes(id)) gagal(`petunjuk untuk "${id}" bukan simpul akhir`);
+}
+
 // Simpul dengan pilihan tetapi tanpa tujuan disebut buntu, bukan akhir.
 for (const id of semua) {
   const pilihan = Array.isArray(nodes[id]?.pilihan) ? nodes[id].pilihan : [];

@@ -115,7 +115,10 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
                 <span className="galeri-no" aria-hidden="true">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="galeri-nama">{terbuka ? a.judul : "Belum ditemukan"}</span>
+                <span className="galeri-isi">
+                  <span className="galeri-nama">{terbuka ? a.judul : "Belum ditemukan"}</span>
+                  {!terbuka && <span className="galeri-petunjuk">{a.petunjuk}</span>}
+                </span>
                 <span className="galeri-bab">Bab {a.bab}</span>
               </li>
             );
@@ -124,8 +127,8 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
 
         <div className="galeri-kaki">
           <p className="catatan-kecil">
-            Akhir yang sudah kamu capai tercatat di peramban ini. Ulangi cerita dengan pilihan
-            berbeda untuk membuka sisanya.
+            Akhir yang sudah kamu capai tercatat di peramban ini. Tiap akhir yang belum
+            ditemukan memuat petunjuk bab dan pilihan yang perlu dicoba.
           </p>
           <button
             className="galeri-hapus"
