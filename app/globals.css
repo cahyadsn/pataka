@@ -597,6 +597,58 @@ button {
   color: #5b4328;
 }
 
+.ringkasan-perjalanan {
+  margin-top: 24px;
+  border-top: 1px solid var(--garis);
+  padding-top: 20px;
+}
+
+.ringkasan-perjalanan h3 {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cokelat-muda);
+}
+
+.ringkasan-perjalanan .kosong-teks {
+  margin-top: 12px;
+  color: #7c6547;
+}
+
+.daftar-langkah-penutup {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.daftar-langkah-penutup li {
+  display: grid;
+  gap: 2px;
+  border-left: 1px solid rgba(182, 145, 63, 0.55);
+  padding-left: 12px;
+  font-size: 0.88rem;
+}
+
+.langkah-bab {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cokelat-muda);
+}
+
+.langkah-pilih {
+  color: #4b3723;
+  line-height: 1.5;
+}
+
+.status-salin {
+  font-size: 0.78rem;
+  color: #6b4f2c;
+}
+
 .aksi-penutup {
   margin-top: 28px;
   display: flex;

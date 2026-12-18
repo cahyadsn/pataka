@@ -122,10 +122,12 @@ export default function Permainan() {
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
   const [ditemukan, setDitemukan] = useState<string[]>([]);
   const [bukaGaleri, setBukaGaleri] = useState(false);
+  const [statusSalin, setStatusSalin] = useState<"siap" | "tersalin" | "gagal">("siap");
   const [siap, setSiap] = useState(false);
 
   const sudahTampil = useRef(false);
   const judulRef = useRef<HTMLHeadingElement | null>(null);
+  const timerSalin = useRef<number | null>(null);
 
   /* ---------- simpan & pulihkan ---------- */
 
@@ -190,6 +192,12 @@ export default function Permainan() {
     });
   }, [siap, tahap, node, nodeId, riwayat, akhir, sebelum, simpan]);
 
+  useEffect(() => {
+    return () => {
+      if (timerSalin.current !== null) window.clearTimeout(timerSalin.current);
+    };
+  }, []);
+
   /* ---------- gulir ke atas ---------- */
 
   useEffect(() => {
@@ -212,6 +220,7 @@ export default function Permainan() {
     setRiwayat([]);
     setSebelum([]);
     setAkhir(null);
+    setStatusSalin("siap");
     setTahap("cerita");
   };
 
@@ -266,6 +275,46 @@ export default function Permainan() {
   const hapusGaleri = () => {
     setDitemukan([]);
     simpanGaleri([]);
+  };
+
+  const salinRingkasan = async () => {
+    if (!akhir) return;
+    const nama = akhir.judul.replace(/^Tamat:\s*/, "");
+    const teks = [
+      `Akhir: ${nama} (Bab ${akhir.bab})`,
+      `Langkah: ${riwayat.length} pilihan`,
+      `Akhir ditemukan: ${jumlahAkhir} dari ${DAFTAR_AKHIR.length}`,
+    ].join("\n");
+
+    let berhasil = false;
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(teks);
+        berhasil = true;
+      }
+    } catch {
+      berhasil = false;
+    }
+
+    if (!berhasil) {
+      try {
+        const area = document.createElement("textarea");
+        area.value = teks;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        berhasil = document.execCommand("copy");
+        area.remove();
+      } catch {
+        berhasil = false;
+      }
+    }
+
+    setStatusSalin(berhasil ? "tersalin" : "gagal");
+    if (timerSalin.current !== null) window.clearTimeout(timerSalin.current);
+    timerSalin.current = window.setTimeout(() => setStatusSalin("siap"), 2400);
   };
   const galeri = bukaGaleri ? (
     <Galeri ditemukan={ditemukan} onTutup={tutupGaleri} onHapus={hapusGaleri} />
@@ -372,13 +421,41 @@ export default function Permainan() {
             </div>
           </div>
 
+          <section className="ringkasan-perjalanan" aria-labelledby="judul-ringkasan-perjalanan">
+            <h3 id="judul-ringkasan-perjalanan">Ringkasan Perjalanan</h3>
+            {riwayat.length === 0 ? (
+              <p className="kosong-teks">Belum ada pilihan tercatat.</p>
+            ) : (
+              <ol className="daftar-langkah-penutup">
+                {riwayat.map((r, i) => (
+                  <li key={`${r.bab}-${i}`}>
+                    <span className="langkah-bab">
+                      Bab {r.bab} · {r.judul}
+                    </span>
+                    <span className="langkah-pilih">{r.pilihan}</span>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </section>
+
           <div className="aksi-penutup">
             <button className="tombol-utama" type="button" onClick={mulai} style={{ marginTop: 0 }}>
               Main Lagi
             </button>
+            <button className="tautan-galeri" type="button" onClick={salinRingkasan}>
+              Salin ringkasan
+            </button>
             <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
               Galeri akhir
             </button>
+            <span className="status-salin" role="status" aria-live="polite">
+              {statusSalin === "tersalin"
+                ? "Ringkasan perjalanan tersalin."
+                : statusSalin === "gagal"
+                  ? "Gagal menyalin. Salin manual dari layar."
+                  : ""}
+            </span>
           </div>
         </div>
         {galeri}
