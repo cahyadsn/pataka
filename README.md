@@ -1,8 +1,10 @@
 # Pataka Sang Hyang Naga Amawabhumi
 
-Game cerita interaktif "pilih sendiri petualanganmu" berbahasa Indonesia. Latar: Trowulan, Kerajaan Majapahit, tahun 1350-an. Kamu berperan sebagai juru tulis keraton yang menyelidiki hilangnya pataka dari gedhong pusaka.
+Game cerita interaktif "pilih sendiri petualanganmu" berbahasa Indonesia. Latar: Trowulan, Kerajaan Majapahit, tahun 1350-an. Kamu berperan sebagai juru tulis keraton yang menyelidiki hilangnya pataka dari gudang pusaka.
 
 Seluruh cerita, bab 1 sampai bab 15, ada di `data/story.json`. Tidak ada kunci API, tidak ada panggilan ke luar, dan tidak perlu jaringan.
+
+Cerita memakai benda dan istilah sezaman Majapahit abad ke-14, antara lain lontar (daun palem untuk menulis), pelita (lampu minyak), piagem (surat perintah), bale, pasak kayu pada pintu, genderang, dan tabuh-tabuhan pengganti gamelan.
 
 **Main langsung di browser:** <https://pataka-virid.vercel.app>
 
@@ -46,10 +48,10 @@ npm run cek-naskah
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
 - Tombol **Kembali satu langkah** di layar permainan untuk membatalkan pilihan terakhir. Tombol nonaktif saat belum ada pilihan.
 - Tombol **Ulangi dari awal**.
-- 21 akhir berbeda. Di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**. Di bab 15: **Meterai di Depan Raja**, **Saksi di Balik Tirai**, **Naga di Rumah Pembesar**, **Buku untuk Sebuah Kebebasan**, **Darah di Halaman Paseban**, dan **Api di Balai Catatan**.
-- Bab 13 sampai 15 adalah lanjutan kasus: persekutuan Adipati Raka Praba, surat bermeterai naga untuk Arya Wira, dan pengkhianatan yang mengikat sumpah, cinta, dan jabatan. Pintu masuknya ada di tiga simpul bab 11. Jalur lama ke bab 12 tetap utuh.
+- 21 akhir berbeda. Di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**. Di bab 15: **Meterai di Depan Raja**, **Saksi di Balik Tirai**, **Naga di Rumah Pembesar**, **Lontar untuk Sebuah Kebebasan**, **Darah di Halaman Paseban**, dan **Api di Bale Catatan**.
+- Bab 13 sampai 15 adalah lanjutan perkara: persekutuan Adipati Raka Praba, surat bermeterai naga untuk Arya Wira, dan pengkhianatan yang mengikat sumpah, cinta, dan jabatan. Pintu masuknya ada di tiga simpul bab 11. Jalur lama ke bab 12 tetap utuh.
 - Empat di antaranya berakhir dengan kecelakaan atau kematian: **Arus Malam** (tenggelam), **Atap yang Retak** (jatuh dari atap), **Keris di Gang Sempit** (dibunuh kaki tangan), dan **Darah di Halaman Paseban** (tertusuk keris). Simpulnya memakai `"nyawa": 0`.
-- Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan kasus serta tombol **Main Lagi**. Layar penutup juga memuat satu petunjuk lembut, sama untuk semua akhir, agar pemain mencoba jalur lain tanpa membocorkan isi akhir. Di layar itu ada **Ringkasan Perjalanan** berisi daftar pilihan yang diambil, serta tombol **Salin ringkasan** untuk menyalin nama akhir, jumlah langkah, dan jumlah akhir yang ditemukan.
+- Simpul akhir punya `"pilihan": []`, dan app langsung menampilkan layar penutup berisi ringkasan perkara serta tombol **Main Lagi**. Layar penutup juga memuat satu petunjuk lembut, sama untuk semua akhir, agar pemain mencoba jalur lain tanpa membocorkan isi akhir. Di layar itu ada **Ringkasan Perjalanan** berisi daftar pilihan yang diambil, serta tombol **Salin ringkasan** untuk menyalin nama akhir, jumlah langkah, dan jumlah akhir yang ditemukan.
 
 ## Berkas penting
 
