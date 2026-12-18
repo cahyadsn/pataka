@@ -401,7 +401,10 @@ button {
 /* ---------- Panggung cerita ---------- */
 
 .panggung {
-  background: var(--kertas);
+  background:
+    linear-gradient(180deg, rgba(247, 236, 215, 0.9) 0%, rgba(247, 236, 215, 0.86) 55%, rgba(247, 236, 215, 0.93) 100%),
+    url("/latar-cerita.webp") center / cover no-repeat,
+    var(--kertas);
   border: 1px solid var(--garis);
   border-radius: 4px;
   padding: 34px clamp(20px, 4vw, 44px) 32px;
@@ -530,7 +533,7 @@ button {
   padding-top: 14px;
   border-top: 1px solid rgba(140, 108, 50, 0.25);
   font-size: 0.78rem;
-  color: #7c6547;
+  color: #5c462d;
   letter-spacing: 0.02em;
 }
 
