@@ -260,18 +260,19 @@ export default function Permainan() {
     setTahap("cerita");
   };
 
+  const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
+
   if (!siap) {
     return (
       <div className="pembuka">
         <p className="catatan-kecil" style={{ color: "#d8c39c" }}>
-          Menyiapkan gedhong pusaka…
+          Menyiapkan gudang pusaka…
         </p>
       </div>
     );
   }
 
   const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
-  const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
   const hapusGaleri = () => {
     setDitemukan([]);
     simpanGaleri([]);
@@ -339,8 +340,8 @@ export default function Permainan() {
           <h1>Pataka Sang Hyang Naga Amawabhumi</h1>
           <p className="latar">{LATAR}</p>
           <p className="ringkas">
-            Senja itu pataka pusaka hilang dari gedhong yang terkunci dari dalam. Kamu, juru
-            tulis keraton, memegang lentera dan surat tugas. Tiga orang memegang kunci. Malam ini
+            Senja itu pataka pusaka hilang dari gudang yang terkunci dari dalam. Kamu, juru
+            tulis keraton, memegang pelita dan piagem. Tiga orang memegang kunci. Malam ini
             kamu harus memilih: mengejar bukti, atau kehilangan jejak.
           </p>
           <button className="tombol-utama" type="button" onClick={mulai}>
@@ -365,12 +366,12 @@ export default function Permainan() {
       <div className="penutup">
         <div className="penutup-kartu">
           <p className="songket">Lembaran Terakhir</p>
-          <h2>Kasus Ditutup</h2>
+          <h2>Perkara Ditutup</h2>
           <p className="cerita" style={{ marginTop: 14 }}>
             {akhir.cerita}
           </p>
           <p className="catatan-kecil" style={{ marginTop: 18 }}>
-            Penyelidikan sampai di ujungnya. Lembaran terakhir catatanmu ditutup dengan cap
+            Penyelidikan sampai di ujungnya. Lembaran terakhir catatanmu ditutup dengan meterai
             keraton.
           </p>
           <p className="petunjuk-lanjut">
