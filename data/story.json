@@ -2075,7 +2075,8 @@
         ],
         "lokasi": "Gedhong pusaka"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: serahkan pataka dan pelaku ke pembesar, atau tunggu di bawah balai catatan dengan obor."
     },
     "b12b": {
       "bab": 12,
@@ -2098,7 +2099,8 @@
         ],
         "lokasi": "Paseban"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: tolak uang Ni Larasati dan tahan dia."
     },
     "b12c": {
       "bab": 12,
@@ -2120,7 +2122,8 @@
         ],
         "lokasi": "Tepi muara"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: terus kejar perahu sampai kapal pedagang."
     },
     "b12d": {
       "bab": 12,
@@ -2143,7 +2146,8 @@
         ],
         "lokasi": "Sungai utara"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: tabrak perahu, pegang tali tambatan, atau tarik peti dari air."
     },
     "b12e": {
       "bab": 12,
@@ -2166,7 +2170,8 @@
         ],
         "lokasi": "Paseban"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: minta satu malam lagi di paseban."
     },
     "b12f": {
       "bab": 12,
@@ -2189,7 +2194,8 @@
         ],
         "lokasi": "Paseban"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar."
     },
     "b12g": {
       "bab": 12,
@@ -2212,7 +2218,8 @@
         ],
         "lokasi": "Tepi sungai utara"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: dengarkan alasan utang Ni Larasati lalu lepaskan, atau lepaskan ketiganya dengan satu syarat."
     },
     "b12h": {
       "bab": 12,
@@ -2235,7 +2242,8 @@
         ],
         "lokasi": "Gedhong pusaka"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: kembalikan pataka diam-diam dan bakar catatan."
     },
     "b12i": {
       "bab": 12,
@@ -2258,7 +2266,8 @@
         ],
         "lokasi": "Gedhong pusaka"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: biarkan perahu lolos dan selamatkan pataka."
     },
     "b12j": {
       "bab": 12,
@@ -2281,7 +2290,8 @@
         ],
         "lokasi": "Gudang tepi sungai"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: ikuti kaki tangan diam-diam ke gudang."
     },
     "b12k": {
       "bab": 12,
@@ -2302,7 +2312,8 @@
         ],
         "lokasi": "Sungai utara"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 10: lompat ke air di Dua Perahu di Arus, lalu di bab 11 berenang melawan arus."
     },
     "b12l": {
       "bab": 12,
@@ -2324,7 +2335,8 @@
         ],
         "lokasi": "Halaman balai catatan"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: panjat atap balai catatan lewat talang."
     },
     "b12m": {
       "bab": 12,
@@ -2346,7 +2358,8 @@
         ],
         "lokasi": "Gang belakang pasar"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11: hadang kaki tangan di gang sempit."
     },
     "b12n": {
       "bab": 12,
@@ -2369,7 +2382,8 @@
         ],
         "lokasi": "Paseban, Trowulan"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu tolak semua pengakuan dan tahan Ni Larasati."
     },
     "b12o": {
       "bab": 12,
@@ -2391,7 +2405,8 @@
         ],
         "lokasi": "Gedhong pusaka"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu biarkan dia mengaku."
     },
     "b13a": {
       "bab": 13,
@@ -2741,7 +2756,8 @@
         ],
         "lokasi": "Paseban agung, Trowulan"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja."
     },
     "b15e2": {
       "bab": 15,
@@ -2763,7 +2779,8 @@
         ],
         "lokasi": "Paseban agung, Trowulan"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 serahkan catatan lewat tangan Ni Larasati."
     },
     "b15e3": {
       "bab": 15,
@@ -2784,7 +2801,8 @@
         ],
         "lokasi": "Balai arsip, desa utara"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 pegang buku lalu berteriak."
     },
     "b15e4": {
       "bab": 15,
@@ -2805,7 +2823,8 @@
         ],
         "lokasi": "Gapura selatan, Trowulan"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 tukar buku dengan kebebasan Ni Larasati."
     },
     "b15e5": {
       "bab": 15,
@@ -2826,7 +2845,8 @@
         ],
         "lokasi": "Halaman paseban agung"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa buku ke halaman paseban dan di bab 15 berdiri di antara keris dan Ni Larasati."
     },
     "b15e6": {
       "bab": 15,
@@ -2847,7 +2867,8 @@
         ],
         "lokasi": "Balai catatan, Trowulan"
       },
-      "pilihan": []
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa buku ke halaman paseban dan di bab 15 tarik Ni Larasati lalu bakar salinan."
     }
   }
 }

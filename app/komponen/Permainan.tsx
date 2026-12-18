@@ -374,23 +374,22 @@ export default function Permainan() {
             Penyelidikan sampai di ujungnya. Lembaran terakhir catatanmu ditutup dengan cap
             keraton.
           </p>
-          <p className="petunjuk-lanjut">
-            Perjalanan ini baru satu dari {DAFTAR_AKHIR.length} kemungkinan. Coba pilihan
-            berbeda di bab-bab awal untuk membuka akhir yang belum kamu temui.
-          </p>
-
-          {belumDitemukan.length > 0 && (
-            <section className="petunjuk-akhir" aria-labelledby="judul-petunjuk-akhir">
+          {belumDitemukan.length > 0 ? (
+            <section className="ringkasan-perjalanan" aria-labelledby="judul-petunjuk-akhir">
               <h3 id="judul-petunjuk-akhir">Akhir yang Belum Ditemukan</h3>
-              <ul className="daftar-petunjuk-akhir">
+              <ul className="daftar-langkah-penutup">
                 {belumDitemukan.map((a) => (
                   <li key={a.id}>
-                    <span className="petunjuk-akhir-teks">{a.petunjuk}</span>
-                    <span className="petunjuk-akhir-bab">Akhir bab {a.bab}</span>
+                    <span className="langkah-bab">Akhir bab {a.bab}</span>
+                    <span className="langkah-pilih">{a.petunjuk}</span>
                   </li>
                 ))}
               </ul>
             </section>
+          ) : (
+            <p className="petunjuk-lanjut">
+              Semua {DAFTAR_AKHIR.length} akhir sudah ditemukan.
+            </p>
           )}
 
           <div className="ringkasan">
