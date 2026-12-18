@@ -158,6 +158,12 @@ button {
   transform: translateY(0);
 }
 
+.tombol-utama:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
 .catatan-kecil {
   margin-top: 18px;
   font-size: 0.8rem;
@@ -268,6 +274,10 @@ button {
   font-size: 1.5rem;
   color: #f3e4c4;
   letter-spacing: 0.04em;
+}
+
+.nyawa-angka.rendah {
+  color: #f0a48f;
 }
 
 .nyawa-pip {
@@ -526,6 +536,29 @@ button {
 
 .pilih-teks {
   flex: 1;
+}
+
+.pilih-risiko {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  padding: 2px 6px;
+  border: 1px solid rgba(140, 58, 42, 0.35);
+  border-radius: 2px;
+  color: #8c3a2a;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.peringatan-nyawa {
+  margin-top: 18px;
+  padding: 10px 14px;
+  border-left: 2px solid var(--merah);
+  background: rgba(140, 58, 42, 0.08);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #6d2d22;
 }
 
 .catatan-nyawa {

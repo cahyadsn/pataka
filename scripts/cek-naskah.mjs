@@ -52,6 +52,23 @@ for (const id of semua) {
   });
 }
 
+// Biaya nyawa pada pilihan dan teks pengganti saat nyawa rendah.
+for (const id of semua) {
+  const node = nodes[id];
+  if (
+    node?.ceritaRendah !== undefined &&
+    (typeof node.ceritaRendah !== "string" || !node.ceritaRendah.trim())
+  ) {
+    gagal(`simpul "${id}": \`ceritaRendah\` harus teks yang tidak kosong`);
+  }
+  pilihanDari(id).forEach((p, i) => {
+    if (p?.nyawa === undefined) return;
+    if (!Number.isInteger(p.nyawa) || p.nyawa >= 0) {
+      gagal(`simpul "${id}" pilihan ke-${i + 1}: \`nyawa\` harus bilangan bulat negatif`);
+    }
+  });
+}
+
 // Semua simpul harus bisa dicapai dari simpul awal.
 const tercapai = new Set();
 if (nodes[mulai]) {

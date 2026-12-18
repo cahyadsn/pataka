@@ -2,6 +2,8 @@ export type Pilihan = {
   id: string;
   teks: string;
   next: string | null;
+  /** Biaya nyawa bila pilihan ini diambil. Nilainya bilangan bulat negatif. */
+  nyawa?: number;
 };
 
 export type Status = {
@@ -15,6 +17,8 @@ export type BabNode = {
   bab: number;
   judul: string;
   cerita: string;
+  /** Teks pengganti saat nyawa tinggal 2 atau kurang. */
+  ceritaRendah?: string;
   status: Status;
   pilihan: Pilihan[];
 };
@@ -56,6 +60,11 @@ export const DAFTAR_AKHIR: AkhirDaftar[] = Object.entries(NASKAH.nodes)
 export function ambilNode(id: string | null | undefined): BabNode | null {
   if (!id) return null;
   return NASKAH.nodes[id] ?? null;
+}
+
+export function hitungNyawa(sekarang: number, berikut: BabNode, pilihan: Pilihan): number {
+  const dasar = Math.min(sekarang, berikut.status.nyawa);
+  return Math.max(0, dasar + (pilihan.nyawa ?? 0));
 }
 
 export function salinStatus(s: Status): Status {
