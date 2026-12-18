@@ -260,6 +260,8 @@ export default function Permainan() {
     setTahap("cerita");
   };
 
+  const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
+
   if (!siap) {
     return (
       <div className="pembuka">
@@ -271,7 +273,6 @@ export default function Permainan() {
   }
 
   const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
-  const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
   const hapusGaleri = () => {
     setDitemukan([]);
     simpanGaleri([]);
