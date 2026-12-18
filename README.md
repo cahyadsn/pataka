@@ -6,6 +6,10 @@ Seluruh cerita, bab 1 sampai bab 15, ada di `data/story.json`. Tidak ada kunci A
 
 **Main langsung di browser:** <https://pataka-virid.vercel.app>
 
+![Ilustrasi Trowulan: gerbang candi bentar, pendopo, dan juru tulis dengan naskah di tangan](public/latar-cerita.webp)
+
+Ilustrasi di atas dipakai sebagai latar panggung cerita, dengan lapis kertas tipis agar teks tetap terbaca.
+
 ![Layar bab 1 dengan panel status, nyawa, dan tiga pilihan](shots/bab1.webp)
 
 ## Menjalankan
@@ -53,6 +57,7 @@ npm run cek-naskah
 - `app/komponen/Permainan.tsx` — layar permainan, status, riwayat, simpanan.
 - `app/komponen/Galeri.tsx` — galeri akhir dan hitungan akhir yang ditemukan.
 - `app/globals.css` — tema tanah, emas tua, dan cokelat.
+- `public/latar-cerita.webp` — ilustrasi latar panggung cerita.
 - `app/page.tsx`, `app/layout.tsx`, `app/icon.svg` — halaman, metadata, favicon.
 - `shots/pembuka.webp`, `shots/hp-bab4.webp`, `shots/penutup.webp` — tangkapan layar halaman pembuka, layar permainan di ponsel, dan layar penutup.
 
