@@ -867,8 +867,17 @@ button {
   color: #b3a38a;
 }
 
-.galeri-nama {
+.galeri-isi {
   flex: 1;
+  display: grid;
+  gap: 3px;
+}
+
+.galeri-petunjuk {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #7c6547;
+  font-style: normal;
 }
 
 .galeri-bab {
