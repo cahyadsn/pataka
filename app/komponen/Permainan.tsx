@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import FaktaSejarah from "@/app/komponen/FaktaSejarah";
 import Galeri from "@/app/komponen/Galeri";
 import {
   DAFTAR_AKHIR,
@@ -122,6 +123,7 @@ export default function Permainan() {
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
   const [ditemukan, setDitemukan] = useState<string[]>([]);
   const [bukaGaleri, setBukaGaleri] = useState(false);
+  const [bukaFakta, setBukaFakta] = useState(false);
   const [statusSalin, setStatusSalin] = useState<"siap" | "tersalin" | "gagal">("siap");
   const [siap, setSiap] = useState(false);
 
@@ -261,6 +263,7 @@ export default function Permainan() {
   };
 
   const tutupGaleri = useCallback(() => setBukaGaleri(false), []);
+  const tutupFakta = useCallback(() => setBukaFakta(false), []);
 
   if (!siap) {
     return (
@@ -320,6 +323,7 @@ export default function Permainan() {
   const galeri = bukaGaleri ? (
     <Galeri ditemukan={ditemukan} onTutup={tutupGaleri} onHapus={hapusGaleri} />
   ) : null;
+  const fakta = bukaFakta ? <FaktaSejarah onTutup={tutupFakta} /> : null;
 
   if (tahap === "pembuka" || !node) {
     return (
@@ -350,11 +354,17 @@ export default function Permainan() {
           <p className="catatan-kecil">
             Cerita bercabang · 15 bab · 21 akhir yang berbeda
           </p>
-          <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
-            Galeri akhir · {jumlahAkhir} dari {DAFTAR_AKHIR.length}
-          </button>
+          <div className="pembuka-tautan">
+            <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
+              Galeri akhir · {jumlahAkhir} dari {DAFTAR_AKHIR.length}
+            </button>
+            <button className="tautan-galeri" type="button" onClick={() => setBukaFakta(true)}>
+              Fakta sejarah &amp; istilah
+            </button>
+          </div>
         </div>
         {galeri}
+        {fakta}
       </main>
     );
   }
@@ -450,6 +460,9 @@ export default function Permainan() {
             <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>
               Galeri akhir
             </button>
+            <button className="tautan-galeri" type="button" onClick={() => setBukaFakta(true)}>
+              Fakta sejarah &amp; istilah
+            </button>
             <span className="status-salin" role="status" aria-live="polite">
               {statusSalin === "tersalin"
                 ? "Ringkasan perjalanan tersalin."
@@ -460,6 +473,7 @@ export default function Permainan() {
           </div>
         </div>
         {galeri}
+        {fakta}
       </div>
     );
   }
@@ -471,6 +485,9 @@ export default function Permainan() {
         <div className="kepala-aksi">
           <button className="tombol-kecil" type="button" onClick={() => setBukaGaleri(true)}>
             Galeri akhir ({jumlahAkhir}/{DAFTAR_AKHIR.length})
+          </button>
+          <button className="tombol-kecil" type="button" onClick={() => setBukaFakta(true)}>
+            Fakta &amp; istilah
           </button>
           <button
             className="tombol-kecil"
@@ -590,6 +607,7 @@ export default function Permainan() {
         </main>
       </div>
       {galeri}
+      {fakta}
     </div>
   );
 }
