@@ -204,6 +204,52 @@ if (!putaran.length) {
     .reduce((total, id) => total + jumlah.get(id), 0n);
 }
 
+// 8. Telusuri keadaan (simpul, nyawa) dengan biaya nyawa pada pilihan.
+const nyawaAwal = Number.isInteger(nodes[mulai]?.status?.nyawa) ? nodes[mulai].status.nyawa : 0;
+const keadaan = new Set([`${mulai}|${nyawaAwal}`]);
+const antreKeadaan = [[mulai, nyawaAwal]];
+const akhirDenganNyawa = new Map();
+const simpulGagal = new Set();
+const simpulNyawaRendah = new Set();
+
+for (let i = 0; i < antreKeadaan.length; i += 1) {
+  const [id, nyawa] = antreKeadaan[i];
+  const pilihan = pilihanDari(id);
+  if (nyawa > 0 && nyawa <= 2) simpulNyawaRendah.add(id);
+  if (pilihan.length === 0) {
+    const lama = akhirDenganNyawa.get(id);
+    if (lama === undefined || nyawa > lama) akhirDenganNyawa.set(id, nyawa);
+    continue;
+  }
+  if (nyawa <= 0) {
+    simpulGagal.add(id);
+    continue;
+  }
+  for (const p of pilihan) {
+    const next = p?.next;
+    if (typeof next !== "string" || !nodes[next]) continue;
+    const biaya = typeof p.nyawa === "number" ? p.nyawa : 0;
+    const nyawaBaru = Math.max(0, Math.min(nyawa, nodes[next].status.nyawa) + biaya);
+    const kunci = `${next}|${nyawaBaru}`;
+    if (!keadaan.has(kunci)) {
+      keadaan.add(kunci);
+      antreKeadaan.push([next, nyawaBaru]);
+    }
+  }
+}
+
+const akhirTanpaNyawa = akhir.filter((id) => !akhirDenganNyawa.has(id));
+if (akhirTanpaNyawa.length) {
+  galat.push(`akhir tidak tercapai dengan nyawa cukup: ${akhirTanpaNyawa.join(", ")}`);
+}
+for (const id of semua) {
+  if (nodes[id]?.ceritaRendah !== undefined && !simpulNyawaRendah.has(id)) {
+    galat.push(
+      `simpul "${id}" punya ceritaRendah, tetapi tidak tercapai saat nyawa rendah (1-2)`,
+    );
+  }
+}
+
 console.log(`Simpul: ${semua.length} | akhir: ${akhir.length} | tercapai: ${tercapai.size}`);
 console.log(`Akhir tercapai: ${akhir.length - akhirTidakTercapai.length} dari ${akhir.length}`);
 console.log(
@@ -211,6 +257,9 @@ console.log(
     ? "Jumlah jalur: tidak dihitung karena ada putaran"
     : `Jalur dari "${mulai}" ke akhir: ${totalJalur}`,
 );
+if (simpulGagal.size) {
+  console.log(`Simpul yang bisa berakhir karena nyawa habis: ${[...simpulGagal].sort().join(", ")}`);
+}
 for (const c of catatan) console.warn(`PERINGATAN: ${c}`);
 
 if (galat.length) {
