@@ -10,6 +10,7 @@ import {
   NODE_AWAL,
   NYAWA_MAKS,
   ambilNode,
+  hitungNyawa,
   salinStatus,
   type BabNode,
   type Pilihan,
@@ -75,9 +76,21 @@ function salinNode(node: BabNode): BabNode {
     bab: node.bab,
     judul: node.judul,
     cerita: node.cerita,
+    ceritaRendah: node.ceritaRendah,
     status: salinStatus(node.status),
     pilihan: node.pilihan.map((p) => ({ ...p })),
   };
+}
+
+/** Pertahankan nyawa yang lebih rendah dari simpanan, misalnya akibat pilihan berisiko. */
+function gabungNyawa(salinan: BabNode, tersimpan: unknown): BabNode {
+  if (tersimpan && typeof tersimpan === "object") {
+    const nyawa = (tersimpan as Partial<BabNode>).status?.nyawa;
+    if (typeof nyawa === "number" && Number.isInteger(nyawa)) {
+      salinan.status.nyawa = Math.max(0, Math.min(salinan.status.nyawa, nyawa));
+    }
+  }
+  return salinan;
 }
 
 function akhirDari(node: BabNode): Akhir {
@@ -99,7 +112,7 @@ function rapikanLangkah(mentah: unknown): Langkah[] {
     const simpul = ambilNode(nodeId) ?? x.node;
     if (!simpul) continue;
     try {
-      const salinan = salinNode(simpul);
+      const salinan = gabungNyawa(salinNode(simpul), x.node);
       if (salinan.pilihan.length === 0) continue;
       hasil.push({
         nodeId,
@@ -114,7 +127,7 @@ function rapikanLangkah(mentah: unknown): Langkah[] {
 }
 
 export default function Permainan() {
-  const [tahap, setTahap] = useState<"pembuka" | "cerita" | "akhir">("pembuka");
+  const [tahap, setTahap] = useState<"pembuka" | "cerita" | "akhir" | "gagal">("pembuka");
   const [node, setNode] = useState<BabNode | null>(null);
   const [nodeId, setNodeId] = useState<string | null>(null);
   const [riwayat, setRiwayat] = useState<RiwayatButir[]>([]);
@@ -143,8 +156,8 @@ export default function Permainan() {
       const simpan = JSON.parse(mentah) as Simpanan;
       if (!simpan || simpan.versi !== 1 || !simpan.node) return;
 
-      const simpul = ambilNode(simpan.nodeId) ?? simpan.node;
-      setNode(salinNode(simpul));
+      const simpul = gabungNyawa(salinNode(ambilNode(simpan.nodeId) ?? simpan.node), simpan.node);
+      setNode(simpul);
       setNodeId(simpan.nodeId);
       setRiwayat(Array.isArray(simpan.riwayat) ? simpan.riwayat : []);
       setSebelum(rapikanLangkah(simpan.sebelum));
@@ -158,6 +171,8 @@ export default function Permainan() {
             lama.includes(simpan.nodeId as string) ? lama : [...lama, simpan.nodeId as string],
           );
         }
+      } else if (simpul.status.nyawa <= 0) {
+        setTahap("gagal");
       } else {
         setTahap("cerita");
       }
@@ -237,15 +252,20 @@ export default function Permainan() {
     const berikut = ambilNode(p.next);
     if (!berikut) return;
 
+    const salinanBerikut = salinNode(berikut);
+    salinanBerikut.status.nyawa = hitungNyawa(node.status.nyawa, berikut, p);
+
     setSebelum((lama) => [...lama, { nodeId, node: salinNode(node), riwayat }]);
-    setNode(salinNode(berikut));
+    setNode(salinanBerikut);
     setNodeId(p.next);
     setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
 
-    if (berikut.pilihan.length === 0 && p.next) {
-      setAkhir(akhirDari(berikut));
+    if (salinanBerikut.pilihan.length === 0 && p.next) {
+      setAkhir(akhirDari(salinanBerikut));
       setTahap("akhir");
       setDitemukan((lama) => (lama.includes(p.next as string) ? lama : [...lama, p.next as string]));
+    } else if (salinanBerikut.status.nyawa <= 0) {
+      setTahap("gagal");
     }
   };
 
@@ -370,6 +390,38 @@ export default function Permainan() {
   }
 
   const { status } = node;
+
+  if (tahap === "gagal") {
+    return (
+      <div className="penutup">
+        <div className="penutup-kartu">
+          <p className="songket">Lembaran Terhenti</p>
+          <h2>Nyawa Habis</h2>
+          <p className="cerita" style={{ marginTop: 14 }}>
+            Tenagamu habis di {status.lokasi}. Penyelidikan berhenti sebelum pataka kembali.
+          </p>
+          <p className="catatan-kecil" style={{ marginTop: 18 }}>
+            Pilihan berisiko menguras nyawa. Kembali satu langkah untuk mencoba pilihan lain,
+            atau ulangi dari awal.
+          </p>
+          <div className="aksi-penutup">
+            <button
+              className="tombol-utama"
+              type="button"
+              onClick={kembali}
+              disabled={sebelum.length === 0}
+              style={{ marginTop: 0 }}
+            >
+              Kembali satu langkah
+            </button>
+            <button className="tautan-galeri" type="button" onClick={ulang}>
+              Ulangi dari awal
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   if (tahap === "akhir" && akhir) {
     return (
@@ -508,7 +560,7 @@ export default function Permainan() {
           <div className="panel-bagian">
             <p className="label">Nyawa</p>
             <div className="nyawa-baris">
-              <span className="nyawa-angka">
+              <span className={`nyawa-angka${status.nyawa <= 2 ? " rendah" : ""}`}>
                 {status.nyawa} / {NYAWA_MAKS}
               </span>
               <span className="nyawa-pip" aria-hidden="true">
@@ -587,7 +639,15 @@ export default function Permainan() {
           <h2 className="judul-bab" ref={judulRef} tabIndex={-1}>
             {node.judul}
           </h2>
-          <p className="cerita">{node.cerita}</p>
+          <p className="cerita">
+            {node.ceritaRendah && status.nyawa <= 2 ? node.ceritaRendah : node.cerita}
+          </p>
+
+          {status.nyawa <= 2 && (
+            <p className="peringatan-nyawa" role="status">
+              Nyawa tinggal {status.nyawa}. Pilihan berisiko bisa mengakhiri penyelidikan.
+            </p>
+          )}
 
           <div className="tombol-pilihan">
             {node.pilihan.map((p) => (
@@ -596,13 +656,15 @@ export default function Permainan() {
                   {p.id}
                 </span>
                 <span className="pilih-teks">{p.teks}</span>
+                {p.nyawa ? (
+                  <span className="pilih-risiko">Nyawa −{Math.abs(p.nyawa)}</span>
+                ) : null}
               </button>
             ))}
           </div>
 
           <p className="catatan-nyawa">
-            Nyawa hanya berkurang bila tindakanmu berisiko dan gagal. Bila nyawa habis,
-            penyelidikan berakhir.
+            Pilihan bertanda Nyawa −1 berisiko. Bila nyawa habis, penyelidikan berakhir.
           </p>
         </main>
       </div>

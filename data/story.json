@@ -212,7 +212,8 @@
         {
           "id": "A",
           "teks": "Hadang orang di tikungan dinding",
-          "next": "b4a"
+          "next": "b4a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -526,7 +527,8 @@
         {
           "id": "A",
           "teks": "Naik ke atap lewat tangga belakang",
-          "next": "b5a"
+          "next": "b5a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -1092,7 +1094,8 @@
         {
           "id": "C",
           "teks": "Bakar surat itu",
-          "next": "b7c"
+          "next": "b7c",
+          "nyawa": -1
         }
       ]
     },
@@ -1321,7 +1324,8 @@
         {
           "id": "A",
           "teks": "Pegang tangannya sebelum ia lari",
-          "next": "b10a"
+          "next": "b10a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -1402,7 +1406,8 @@
         {
           "id": "A",
           "teks": "Kejar perahu itu",
-          "next": "b10g"
+          "next": "b10g",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -1440,7 +1445,8 @@
         {
           "id": "A",
           "teks": "Rebut buntalan di pelukannya",
-          "next": "b11a"
+          "next": "b11a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -1457,7 +1463,8 @@
           "teks": "Ikuti Ki Rangga yang memanggil namamu",
           "next": "b11i"
         }
-      ]
+      ],
+      "ceritaRendah": "Kamu memegang pergelangan tangannya, tetapi tanganmu sendiri gemetar. Pataka asli masih terbungkus kain di pelukannya, dan tiruan kayu ada di tangan lain. Ni Larasati tidak melawan, tetapi kulitnya dingin. Ia berkata pelan bahwa pedagang di muara sudah menunggu sejak sore. Arya Wira masuk dari pintu samping dengan obor. Di luar, hujan turun, dan pelita bale catatan padam. Bahumu sakit, dan setiap tarikan napas terasa pendek. Kamu tidak punya banyak tenaga lagi untuk mengejar."
     },
     "b10b": {
       "bab": 10,
@@ -1532,7 +1539,8 @@
         {
           "id": "B",
           "teks": "Kejar kaki tangan ke pasar",
-          "next": "b11d"
+          "next": "b11d",
+          "nyawa": -1
         },
         {
           "id": "C",
@@ -1688,14 +1696,16 @@
         {
           "id": "B",
           "teks": "Lompat ke air dan tarik perahu itu",
-          "next": "b11g"
+          "next": "b11g",
+          "nyawa": -1
         },
         {
           "id": "C",
           "teks": "Putar haluan dan tutup tanjung",
           "next": "b11h"
         }
-      ]
+      ],
+      "ceritaRendah": "Perahu kecil itu berbelok ke tanjung. Kamu mendayung perahu lain sendirian, dan air masuk ke lambung. Buntalan panjang di buritan perahu depan memantulkan cahaya bulan. Perempuan di haluan tidak menoleh. Di seberang, pelita kapal pedagang menyala satu per satu. Arus menarik perahumu ke batu. Lenganmu sudah berat, dan penglihatanmu kabur oleh air garam. Satu dayung lagi yang salah akan membuatmu tenggelam."
     },
     "b10h": {
       "bab": 10,
@@ -1843,7 +1853,8 @@
           "teks": "Tabrak perahu itu",
           "next": "b12d"
         }
-      ]
+      ],
+      "ceritaRendah": "Perahu di depan hampir mencapai kapal pedagang. Layar kapal sudah setengah terbuka, dan tali tambatannya dilepas satu per satu. Perahumu menghantam tonggak, dan air masuk ke lambung. Arya Wira menimba air dengan tangan kosong. Buntalan panjang itu masih di buritan perahu depan, dan air di antara dua perahu sangat gelap. Kamu menggigil, dan jari-jarimu hampir tidak bisa memegang dayung. Satu benturan lagi bisa menenggelamkan perahumu."
     },
     "b11d": {
       "bab": 11,
@@ -1945,7 +1956,8 @@
           "teks": "Tunggu di bawah dengan obor",
           "next": "b12a"
         }
-      ]
+      ],
+      "ceritaRendah": "Di atas atap bale catatan, seseorang menurunkan buntalan kain lewat talang. Buntalan itu terlalu ringan untuk pataka asli; isinya catatan yang akan dibakar. Sebelum turun, orang itu menyebut tempat peti ditahan. Kamu terpeleset di anak tangga, dan bahumu terbentur. Hujan membuat talang licin. Arya Wira menahan lenganmu, lalu melepaskannya. Darah menetes dari pelipismu, dan lututmu sulit menahan berat badan. Satu langkah salah di atap basah ini bisa menjadi akhir."
     },
     "b11g": {
       "bab": 11,
@@ -1977,7 +1989,8 @@
           "teks": "Pegang tali tambatan",
           "next": "b12d"
         }
-      ]
+      ],
+      "ceritaRendah": "Kamu melompat dan air menutup kepalamu. Arus menarik ke bawah, lalu melemparmu ke permukaan. Perahu itu berputar tidak jauh dari tanganmu, dan tali tambatan terurai di samping batu. Kakimu mulai berat. Di tepian, obor bergerak ke arahmu. Paru-parumu terbakar, dan pandanganmu menghitam di tepi. Kamu hanya punya satu tarikan napas lagi."
     },
     "b11h": {
       "bab": 11,
@@ -2417,7 +2430,8 @@
         {
           "id": "A",
           "teks": "Ikuti utusan pembesar ke rumahnya dan cari catatan pembayaran",
-          "next": "b14a"
+          "next": "b14a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -2454,7 +2468,8 @@
         {
           "id": "A",
           "teks": "Bakar surat itu, lalu susup ke rumah pembesar",
-          "next": "b14a"
+          "next": "b14a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -2535,14 +2550,16 @@
         {
           "id": "B",
           "teks": "Ikuti juru tulis pembesar ke balik tirai singgasana",
-          "next": "b15b"
+          "next": "b15b",
+          "nyawa": -1
         },
         {
           "id": "C",
           "teks": "Bawa lontar pembayaran itu ke halaman paseban",
           "next": "b15c"
         }
-      ]
+      ],
+      "ceritaRendah": "Rumah Adipati Raka Praba punya pendapa batu dan penjaga tanpa tombak. Ni Larasati masuk lewat pintu depan, dan kamu menyusul lewat pintu dapur. Di meja juru tulisnya ada lontar pembayaran. Tiga baris ditulis dengan tinta yang sama: uang untuk bhayangkara, uang untuk perahu, dan uang untuk mulut yang diam. Nama Arya Wira ada di baris pertama. Di ujung lorong, sebuah pintu ditutup dari luar, dan Ni Larasati memanggil namamu dari baliknya. Arya Wira berdiri di ambang pendapa. Ia melihat lontar di tanganmu, lalu melihat lantai. Ia tidak bertanya bagaimana kamu masuk. Kamu bersandar di kusen untuk menahan tubuhmu tetap tegak. Luka di bahumu terbuka lagi, dan darah menyerap ke kain."
     },
     "b14b": {
       "bab": 14,
@@ -2608,7 +2625,8 @@
         {
           "id": "A",
           "teks": "Minta ia melanggar perintah dan ikut ke paseban",
-          "next": "b15a"
+          "next": "b15a",
+          "nyawa": -1
         },
         {
           "id": "B",
@@ -2653,7 +2671,8 @@
           "teks": "Serahkan catatan itu lewat tangan Ni Larasati",
           "next": "b15e2"
         }
-      ]
+      ],
+      "ceritaRendah": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Di luar pintu, kamu menyatukan semua lontar yang kamu bawa menjadi satu ikat, dan sejak itu kamu menyebutnya catatan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang, tanpa ikat, karena penjaga rumah pembesar melepasnya sebelum upacara. Genderang terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara. Kakimu hampir tidak kuat menopangmu. Setiap kali kamu menelan, tenggorokanmu kering, dan suara raja terdengar seperti dari balik air."
     },
     "b15b": {
       "bab": 15,
@@ -2679,14 +2698,16 @@
         {
           "id": "A",
           "teks": "Pegang lontar dan berteriak memanggil raja",
-          "next": "b15e3"
+          "next": "b15e3",
+          "nyawa": -1
         },
         {
           "id": "B",
           "teks": "Tukar lontar dengan kebebasan Ni Larasati",
           "next": "b15e4"
         }
-      ]
+      ],
+      "ceritaRendah": "Kamu kembali ke paseban agung lewat pintu samping, sebelum genderang terakhir. Di balik tirai, meja juru tulis pembesar masih hangat. Lontar lain ada di sana, bersampul kain kuning, dan di dalamnya utang rumah Adipati Raka Praba kepada pedagang di muara. Kamu baru membuka lembar ketiga ketika tirai digeser. Pembesar itu berdiri tanpa pengawal. Katanya, lontar itu miliknya, dan orang yang membacanya harus memilih: keluar sebagai saksi, atau keluar sebagai abu. Di halaman, kuda berhenti. Ni Larasati dipanggil namanya oleh seorang penjaga. Kamu memegang lontar itu dengan kedua tangan karena tanganmu tidak lagi kuat. Napasmu berat, dan bajumu basah oleh keringat dingin."
     },
     "b15c": {
       "bab": 15,
@@ -2717,9 +2738,11 @@
         {
           "id": "B",
           "teks": "Tarik Ni Larasati dan bakar semua salinan di bale catatan",
-          "next": "b15e6"
+          "next": "b15e6",
+          "nyawa": -1
         }
-      ]
+      ],
+      "ceritaRendah": "Hujan turun di halaman paseban agung. Semua lontar yang kamu bawa sudah kamu satukan jadi satu ikat, dan kamu menyebutnya catatan. Ni Larasati dibawa keluar oleh dua penjaga rumah pembesar, dan Arya Wira berdiri di antara mereka dan gapura. Ia masih memakai ikat kepala bhayangkara rumah itu. Salah satu penjaga mencabut keris, bukan untuk membunuh, hanya untuk menakut-nakuti perempuan yang berjalan terlalu lambat. Arya Wira tidak bergerak. Kamu memegang catatan di tangan, dan lontar itu basah. Di depan, upacara dimulai tanpa menunggu siapa pun. Lututmu gemetar, dan penglihatanmu kabur oleh hujan. Kamu tahu satu langkah maju sekarang bisa menjadi langkah terakhir."
     },
     "b15e1": {
       "bab": 15,
