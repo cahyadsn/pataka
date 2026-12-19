@@ -716,8 +716,16 @@ button {
   color: var(--tanah);
 }
 
-.pembuka .tautan-galeri {
+.pembuka-tautan {
   margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pembuka-tautan .tautan-galeri {
+  margin-top: 0;
 }
 
 .galeri-latar {
@@ -878,6 +886,134 @@ button {
   outline-offset: 2px;
 }
 
+/* ---------- Fakta sejarah dan istilah ---------- */
+
+.fakta-kartu {
+  max-width: 760px;
+}
+
+.fakta-pengantar {
+  margin-top: 14px;
+  font-size: 0.92rem;
+  color: #4b3723;
+}
+
+.fakta-bagian {
+  margin-top: 24px;
+  border-top: 1px solid var(--garis);
+  padding-top: 20px;
+}
+
+.fakta-bagian h3 {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cokelat-muda);
+}
+
+.fakta-daftar {
+  margin-top: 14px;
+  display: grid;
+  gap: 16px;
+}
+
+.fakta-butir h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--tanah);
+}
+
+.fakta-butir p {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #4b3723;
+}
+
+.istilah-daftar {
+  margin: 14px 0 0;
+  display: grid;
+  gap: 0;
+}
+
+.istilah-butir {
+  display: grid;
+  grid-template-columns: minmax(110px, 170px) minmax(0, 1fr);
+  gap: 14px;
+  padding: 9px 0;
+  border-bottom: 1px dashed rgba(140, 108, 50, 0.28);
+  font-size: 0.89rem;
+}
+
+.istilah-butir:last-child {
+  border-bottom: none;
+}
+
+.istilah-butir dt {
+  font-weight: 600;
+  color: var(--tanah);
+}
+
+.istilah-butir dd {
+  margin: 0;
+  line-height: 1.6;
+  color: #4b3723;
+}
+
+.referensi-daftar {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.referensi-butir {
+  display: grid;
+  gap: 2px;
+  padding-left: 12px;
+  border-left: 2px solid rgba(182, 145, 63, 0.65);
+  font-size: 0.89rem;
+}
+
+.referensi-butir a {
+  color: #6b3a1e;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(107, 58, 30, 0.4);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.referensi-butir a:hover {
+  color: var(--merah);
+}
+
+.referensi-butir a:focus-visible {
+  outline: 2px solid var(--merah);
+  outline-offset: 2px;
+}
+
+.referensi-penerbit {
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cokelat-muda);
+}
+
+.referensi-catatan {
+  color: #5c462d;
+  line-height: 1.55;
+}
+
+.fakta-kartu .galeri-kaki {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--garis);
+}
+
 /* ---------- Tanggap layar ---------- */
 
 @media (max-width: 860px) {
@@ -932,6 +1068,16 @@ button {
   .ringkasan-baris strong {
     display: block;
     margin-bottom: 4px;
+  }
+
+  .istilah-butir {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .fakta-kartu {
+    padding-left: 16px;
+    padding-right: 16px;
   }
 }
 
