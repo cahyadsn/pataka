@@ -706,7 +706,7 @@ export default function Permainan() {
                     {p.syarat?.length ? (
                       <span className={`pilih-syarat${terkunci ? " kurang" : ""}`}>
                         {terkunci
-                          ? `Butuh bukti: ${kurang.join(", ")}`
+                          ? `Butuh bukti: ${kurang.join(", ")}.${p.petunjukSyarat ? ` ${p.petunjukSyarat}` : ""}`
                           : `Syarat bukti: ${p.syarat.join(", ")}`}
                       </span>
                     ) : null}

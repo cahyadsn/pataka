@@ -27,6 +27,7 @@ if (!nodes || typeof nodes !== "object" || Array.isArray(nodes)) {
 }
 
 const semua = Object.keys(nodes);
+const daftarBab = new Set(semua.map((id) => nodes[id]?.bab).filter((b) => Number.isInteger(b)));
 // Ambil pilihan sebuah simpul; catat bila bentuknya salah.
 const pilihanDari = (id) => {
   const pilihan = nodes[id]?.pilihan;
@@ -113,12 +114,37 @@ for (const id of semua) {
   });
 
   pilihanDari(id).forEach((p, i) => {
+    if (p?.petunjukSyarat !== undefined) {
+      const label = `simpul "${id}" pilihan ke-${i + 1}`;
+      if (typeof p.petunjukSyarat !== "string" || !p.petunjukSyarat.trim()) {
+        gagal(`${label}: \`petunjukSyarat\` harus teks yang tidak kosong`);
+      } else if (!Array.isArray(p.syarat) || p.syarat.length === 0) {
+        gagal(`${label}: \`petunjukSyarat\` hanya untuk pilihan bersyarat`);
+      } else {
+        const babDisebut = [...p.petunjukSyarat.matchAll(/\bbab\s+(\d+)\b/gi)].map((m) =>
+          Number(m[1]),
+        );
+        if (babDisebut.length === 0) {
+          gagal(`${label}: \`petunjukSyarat\` harus menyebut bab asal bukti`);
+        }
+        for (const b of babDisebut) {
+          if (!daftarBab.has(b)) {
+            gagal(`${label}: \`petunjukSyarat\` menyebut bab ${b} yang tidak ada`);
+          }
+        }
+      }
+    }
     if (p?.syarat === undefined) return;
     if (!Array.isArray(p.syarat) || p.syarat.length === 0) {
       gagal(
         `simpul "${id}" pilihan ke-${i + 1}: \`syarat\` harus array teks yang tidak kosong`,
       );
       return;
+    }
+    if (typeof p.petunjukSyarat !== "string" || !p.petunjukSyarat.trim()) {
+      gagal(
+        `simpul "${id}" pilihan ke-${i + 1}: pilihan bersyarat wajib punya \`petunjukSyarat\``,
+      );
     }
     const unik = new Set();
     for (const b of p.syarat) {
@@ -165,7 +191,6 @@ if (akhir.length !== JUMLAH_AKHIR) {
 }
 
 // Petunjuk untuk tiap akhir yang belum ditemukan: ada di simpul akhir dan menyebut bab yang sah.
-const daftarBab = new Set(semua.map((id) => nodes[id]?.bab).filter((b) => Number.isInteger(b)));
 for (const id of akhir) {
   const teks = nodes[id]?.petunjuk;
   if (typeof teks !== "string" || !teks.trim()) {
