@@ -40,7 +40,8 @@ npm run cek-naskah
 
 - Halaman pembuka: judul, latar, tombol Mulai.
 - 83 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 3 simpul bab 14, 3 simpul bab 15, dan 6 simpul akhir di bab 15.
-- Panel status: nyawa, lokasi, petunjuk, barang. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
+- Panel status: nyawa, lokasi, petunjuk, barang & bukti. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
+- Barang & bukti dibawa lintas bab. Sebagian pilihan di bab 9–15 punya syarat bukti; tombol menampilkan **Butuh bukti: ...** dan nonaktif sampai barang itu ada. Beberapa simpul melepas barang, misalnya pelita saat jatuh ke sungai atau pataka saat diserahkan.
 - Pilihan berisiko ditandai **Nyawa −1** dan mengurangi nyawa saat dipilih. Saat nyawa tinggal 2 atau kurang, beberapa simpul memakai teks cerita berbeda dan muncul peringatan. Bila nyawa habis sebelum simpul akhir, muncul layar **Nyawa Habis** dengan tombol **Kembali satu langkah** dan **Ulangi dari awal**.
 - Bab sela di tengah cerita: pertemuan rahasia Ki Rangga dan Ni Larasati, surat yang tidak pernah dikirim, dan pilihan untuk melindungi salah satu dari mereka. Jalurnya bergabung kembali ke bab 7.
 - Galeri akhir: daftar 21 akhir beserta berapa yang sudah ditemukan. Tersimpan di `localStorage` (kunci `pataka-naga-amawabhumi-akhir-v1`), jadi tetap ada setelah refresh dan setelah mulai ulang. Tombol **Hapus galeri** di panel galeri mengosongkan daftar akhir yang sudah ditemukan setelah konfirmasi. Tombol nonaktif bila belum ada akhir yang ditemukan. Fokus papan ketik terkunci di dalam panel, tombol Escape menutup panel, dan fokus kembali ke tombol yang membuka panel. Tiap akhir yang belum ditemukan menampilkan petunjuk berisi bab dan pilihan yang perlu dicoba, diambil dari kolom `petunjuk` pada simpul akhir di `data/story.json`.
@@ -56,7 +57,7 @@ npm run cek-naskah
 
 ## Berkas penting
 
-- `data/story.json` — naskah lengkap bab 1-15, termasuk `petunjuk` pada simpul akhir.
+- `data/story.json` — naskah lengkap bab 1-15, termasuk `petunjuk` pada simpul akhir, `syarat` bukti pada pilihan, dan `lepas` barang pada simpul.
 - `data/fakta-sejarah.json` — fakta sejarah, istilah cerita, dan daftar referensi.
 - `lib/naskah.ts` — tipe data, pemuat naskah, dan penggabung status.
 - `lib/fakta-sejarah.ts` — tipe data dan pemuat panel fakta sejarah.

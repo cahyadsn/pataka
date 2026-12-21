@@ -10,7 +10,10 @@ import {
   NODE_AWAL,
   NYAWA_MAKS,
   ambilNode,
+  gabungBarang,
   hitungNyawa,
+  kekuranganSyarat,
+  penuhiSyarat,
   salinStatus,
   type BabNode,
   type Pilihan,
@@ -78,7 +81,11 @@ function salinNode(node: BabNode): BabNode {
     cerita: node.cerita,
     ceritaRendah: node.ceritaRendah,
     status: salinStatus(node.status),
-    pilihan: node.pilihan.map((p) => ({ ...p })),
+    pilihan: node.pilihan.map((p) => ({
+      ...p,
+      syarat: p.syarat ? [...p.syarat] : undefined,
+    })),
+    lepas: node.lepas ? [...node.lepas] : undefined,
   };
 }
 
@@ -88,6 +95,17 @@ function gabungNyawa(salinan: BabNode, tersimpan: unknown): BabNode {
     const nyawa = (tersimpan as Partial<BabNode>).status?.nyawa;
     if (typeof nyawa === "number" && Number.isInteger(nyawa)) {
       salinan.status.nyawa = Math.max(0, Math.min(salinan.status.nyawa, nyawa));
+    }
+  }
+  return salinan;
+}
+
+/** Pertahankan barang & bukti yang sudah dibawa, bukan hanya bawaan simpul. */
+function gabungBarangTersimpan(salinan: BabNode, tersimpan: unknown): BabNode {
+  if (tersimpan && typeof tersimpan === "object") {
+    const barang = (tersimpan as Partial<BabNode>).status?.barang;
+    if (Array.isArray(barang)) {
+      salinan.status.barang = barang.filter((b): b is string => typeof b === "string");
     }
   }
   return salinan;
@@ -112,7 +130,7 @@ function rapikanLangkah(mentah: unknown): Langkah[] {
     const simpul = ambilNode(nodeId) ?? x.node;
     if (!simpul) continue;
     try {
-      const salinan = gabungNyawa(salinNode(simpul), x.node);
+      const salinan = gabungBarangTersimpan(gabungNyawa(salinNode(simpul), x.node), x.node);
       if (salinan.pilihan.length === 0) continue;
       hasil.push({
         nodeId,
@@ -156,7 +174,10 @@ export default function Permainan() {
       const simpan = JSON.parse(mentah) as Simpanan;
       if (!simpan || simpan.versi !== 1 || !simpan.node) return;
 
-      const simpul = gabungNyawa(salinNode(ambilNode(simpan.nodeId) ?? simpan.node), simpan.node);
+      const simpul = gabungBarangTersimpan(
+        gabungNyawa(salinNode(ambilNode(simpan.nodeId) ?? simpan.node), simpan.node),
+        simpan.node,
+      );
       setNode(simpul);
       setNodeId(simpan.nodeId);
       setRiwayat(Array.isArray(simpan.riwayat) ? simpan.riwayat : []);
@@ -248,12 +269,14 @@ export default function Permainan() {
 
   const pilih = (p: Pilihan) => {
     if (!node) return;
+    if (!penuhiSyarat(node.status.barang, p.syarat)) return;
 
     const berikut = ambilNode(p.next);
     if (!berikut) return;
 
     const salinanBerikut = salinNode(berikut);
     salinanBerikut.status.nyawa = hitungNyawa(node.status.nyawa, berikut, p);
+    salinanBerikut.status.barang = gabungBarang(node.status.barang, berikut);
 
     setSebelum((lama) => [...lama, { nodeId, node: salinNode(node), riwayat }]);
     setNode(salinanBerikut);
@@ -604,7 +627,7 @@ export default function Permainan() {
           </div>
 
           <div className="panel-bagian">
-            <p className="label">Barang</p>
+            <p className="label">Barang &amp; bukti</p>
             {kosong(status.barang) ? (
               <p className="kosong-teks">Tangan kosong.</p>
             ) : (
@@ -664,21 +687,41 @@ export default function Permainan() {
           )}
 
           <div className="tombol-pilihan">
-            {node.pilihan.map((p) => (
-              <button key={p.id} className="pilih" type="button" onClick={() => pilih(p)}>
-                <span className="pilih-id" aria-hidden="true">
-                  {p.id}
-                </span>
-                <span className="pilih-teks">{p.teks}</span>
-                {p.nyawa ? (
-                  <span className="pilih-risiko">Nyawa −{Math.abs(p.nyawa)}</span>
-                ) : null}
-              </button>
-            ))}
+            {node.pilihan.map((p) => {
+              const kurang = kekuranganSyarat(status.barang, p.syarat);
+              const terkunci = kurang.length > 0;
+              return (
+                <button
+                  key={p.id}
+                  className={`pilih${terkunci ? " terkunci" : ""}`}
+                  type="button"
+                  onClick={() => pilih(p)}
+                  disabled={terkunci}
+                >
+                  <span className="pilih-id" aria-hidden="true">
+                    {p.id}
+                  </span>
+                  <span className="pilih-teks">
+                    {p.teks}
+                    {p.syarat?.length ? (
+                      <span className={`pilih-syarat${terkunci ? " kurang" : ""}`}>
+                        {terkunci
+                          ? `Butuh bukti: ${kurang.join(", ")}`
+                          : `Syarat bukti: ${p.syarat.join(", ")}`}
+                      </span>
+                    ) : null}
+                  </span>
+                  {p.nyawa ? (
+                    <span className="pilih-risiko">Nyawa −{Math.abs(p.nyawa)}</span>
+                  ) : null}
+                </button>
+              );
+            })}
           </div>
 
           <p className="catatan-nyawa">
-            Pilihan bertanda Nyawa −1 berisiko. Bila nyawa habis, penyelidikan berakhir.
+            Pilihan bertanda Nyawa −1 berisiko. Pilihan bertanda Butuh bukti memerlukan barang
+            tertentu. Bila nyawa habis, penyelidikan berakhir.
           </p>
         </main>
       </div>

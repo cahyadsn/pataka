@@ -536,6 +536,38 @@ button {
 
 .pilih-teks {
   flex: 1;
+  display: grid;
+  gap: 6px;
+}
+
+.pilih-syarat {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #6b4f2c;
+  letter-spacing: 0.01em;
+}
+
+.pilih-syarat.kurang {
+  color: var(--merah);
+  font-weight: 600;
+}
+
+.pilih.terkunci,
+.pilih:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+  background: #f0e4cf;
+  border-style: dashed;
+  transform: none;
+  box-shadow: none;
+}
+
+.pilih.terkunci:hover,
+.pilih:disabled:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--garis);
+  background: #f0e4cf;
 }
 
 .pilih-risiko {
