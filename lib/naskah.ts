@@ -6,6 +6,8 @@ export type Pilihan = {
   nyawa?: number;
   /** Barang & bukti yang harus dibawa agar pilihan ini bisa diambil. */
   syarat?: string[];
+  /** Tempat dan bab asal bukti, tampil saat syarat belum terpenuhi. */
+  petunjukSyarat?: string;
 };
 
 export type Status = {

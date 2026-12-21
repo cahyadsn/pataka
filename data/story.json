@@ -1371,7 +1371,8 @@
           "next": "b10e",
           "syarat": [
             "dua surat"
-          ]
+          ],
+          "petunjukSyarat": "Didapat di bab 6 (Surat yang Tidak Pernah Dikirim)."
         },
         {
           "id": "C",
@@ -1813,7 +1814,8 @@
           "next": "b13b",
           "syarat": [
             "lontar pengeluaran"
-          ]
+          ],
+          "petunjukSyarat": "Didapat di bab 6 (Uang Tembaga Baru)."
         }
       ]
     },
@@ -1911,7 +1913,8 @@
           "next": "b12f",
           "syarat": [
             "lontar pengeluaran"
-          ]
+          ],
+          "petunjukSyarat": "Didapat di bab 6 (Uang Tembaga Baru)."
         },
         {
           "id": "B",
@@ -2055,7 +2058,8 @@
           "next": "b12n",
           "syarat": [
             "dua surat"
-          ]
+          ],
+          "petunjukSyarat": "Didapat di bab 6 (Surat yang Tidak Pernah Dikirim)."
         },
         {
           "id": "C",
@@ -2450,7 +2454,8 @@
           "nyawa": -1,
           "syarat": [
             "lontar pengeluaran"
-          ]
+          ],
+          "petunjukSyarat": "Didapat di bab 6 (Uang Tembaga Baru)."
         },
         {
           "id": "B",
@@ -2689,7 +2694,8 @@
           "next": "b15e1",
           "syarat": [
             "lontar pembayaran"
-          ]
+          ],
+          "petunjukSyarat": "Didapat di bab 14 (Pendapa Rumah Pembesar)."
         },
         {
           "id": "B",
