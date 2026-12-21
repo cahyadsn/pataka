@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Memeriksa data/story.json: tautan pilihan, keterjangkauan, dan simpul akhir.
+// Memeriksa data/story.json: tautan pilihan, keterjangkauan, simpul akhir,
+// syarat bukti, dan barang yang lepas.
 
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -36,6 +37,23 @@ const pilihanDari = (id) => {
   return pilihan;
 };
 
+// Semua barang yang dikenal, dari status.barang semua simpul.
+const semuaBarang = new Set();
+for (const id of semua) {
+  const barang = nodes[id]?.status?.barang;
+  if (!Array.isArray(barang)) {
+    gagal(`simpul "${id}": \`status.barang\` harus berupa array`);
+    continue;
+  }
+  barang.forEach((b, i) => {
+    if (typeof b !== "string" || !b.trim()) {
+      gagal(`simpul "${id}": \`status.barang\` ke-${i + 1} harus teks yang tidak kosong`);
+    } else {
+      semuaBarang.add(b);
+    }
+  });
+}
+
 // Simpul awal.
 const mulai = naskah.mulai;
 if (!nodes[mulai]) gagal(`simpul awal \`mulai\` = "${mulai}" tidak ada di \`nodes\``);
@@ -52,7 +70,7 @@ for (const id of semua) {
   });
 }
 
-// Biaya nyawa pada pilihan dan teks pengganti saat nyawa rendah.
+// Biaya nyawa, syarat bukti, teks pengganti, dan barang yang lepas.
 for (const id of semua) {
   const node = nodes[id];
   if (
@@ -61,10 +79,63 @@ for (const id of semua) {
   ) {
     gagal(`simpul "${id}": \`ceritaRendah\` harus teks yang tidak kosong`);
   }
+
+  if (node?.lepas !== undefined) {
+    if (!Array.isArray(node.lepas)) {
+      gagal(`simpul "${id}": \`lepas\` harus berupa array`);
+    } else {
+      const unik = new Set();
+      node.lepas.forEach((b, i) => {
+        if (typeof b !== "string" || !b.trim()) {
+          gagal(`simpul "${id}": \`lepas\` ke-${i + 1} harus teks yang tidak kosong`);
+        } else if (!semuaBarang.has(b)) {
+          gagal(`simpul "${id}": \`lepas\` menyebut barang tidak dikenal "${b}"`);
+        } else if (unik.has(b)) {
+          gagal(`simpul "${id}": \`lepas\` menyebut "${b}" lebih dari sekali`);
+        }
+        unik.add(b);
+      });
+    }
+  }
+
+  const idPilihan = new Set();
   pilihanDari(id).forEach((p, i) => {
+    if (typeof p?.id === "string") {
+      if (idPilihan.has(p.id)) {
+        gagal(`simpul "${id}": id pilihan "${p.id}" dipakai lebih dari sekali`);
+      }
+      idPilihan.add(p.id);
+    }
     if (p?.nyawa === undefined) return;
     if (!Number.isInteger(p.nyawa) || p.nyawa >= 0) {
       gagal(`simpul "${id}" pilihan ke-${i + 1}: \`nyawa\` harus bilangan bulat negatif`);
+    }
+  });
+
+  pilihanDari(id).forEach((p, i) => {
+    if (p?.syarat === undefined) return;
+    if (!Array.isArray(p.syarat) || p.syarat.length === 0) {
+      gagal(
+        `simpul "${id}" pilihan ke-${i + 1}: \`syarat\` harus array teks yang tidak kosong`,
+      );
+      return;
+    }
+    const unik = new Set();
+    for (const b of p.syarat) {
+      if (typeof b !== "string" || !b.trim()) {
+        gagal(
+          `simpul "${id}" pilihan ke-${i + 1}: setiap \`syarat\` harus teks yang tidak kosong`,
+        );
+      } else if (!semuaBarang.has(b)) {
+        gagal(
+          `simpul "${id}" pilihan ke-${i + 1}: syarat "${b}" bukan barang yang dikenal`,
+        );
+      } else if (unik.has(b)) {
+        gagal(
+          `simpul "${id}" pilihan ke-${i + 1}: syarat menyebut "${b}" lebih dari sekali`,
+        );
+      }
+      unik.add(b);
     }
   });
 }
@@ -124,7 +195,16 @@ for (const id of semua) {
 }
 
 // Ringkasan dan hasil.
-console.log(`Simpul: ${semua.length} | tercapai: ${tercapai.size} | akhir: ${akhir.join(", ") || "tidak ada"}`);
+const jumlahBersyarat = semua.reduce(
+  (n, id) => n + pilihanDari(id).filter((p) => Array.isArray(p?.syarat) && p.syarat.length > 0).length,
+  0,
+);
+const jumlahLepas = semua.filter(
+  (id) => Array.isArray(nodes[id]?.lepas) && nodes[id].lepas.length > 0,
+).length;
+console.log(
+  `Simpul: ${semua.length} | tercapai: ${tercapai.size} | akhir: ${akhir.join(", ") || "tidak ada"} | pilihan bersyarat: ${jumlahBersyarat} | simpul melepas barang: ${jumlahLepas}`,
+);
 if (galat.length) {
   console.error(`\nGAGAL: ${galat.length} masalah`);
   for (const g of galat) console.error(`- ${g}`);

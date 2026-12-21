@@ -1315,8 +1315,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Gudang pusaka"
       },
@@ -1356,9 +1355,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan",
-          "salinan catatan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -1371,7 +1368,10 @@
         {
           "id": "B",
           "teks": "Desak Ki Rangga bersaksi soal kunci yang ditinggal",
-          "next": "b10e"
+          "next": "b10e",
+          "syarat": [
+            "dua surat"
+          ]
         },
         {
           "id": "C",
@@ -1397,8 +1397,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Sungai utara"
       },
@@ -1436,8 +1435,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Gudang pusaka"
       },
@@ -1481,8 +1479,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Gudang pusaka"
       },
@@ -1525,8 +1522,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Gudang pusaka"
       },
@@ -1603,8 +1599,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -1682,8 +1677,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Sungai utara"
       },
@@ -1723,8 +1717,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Mulut tanjung"
       },
@@ -1817,7 +1810,10 @@
         {
           "id": "C",
           "teks": "Tolak uang dan ikuti jejak pembesar",
-          "next": "b13b"
+          "next": "b13b",
+          "syarat": [
+            "lontar pengeluaran"
+          ]
         }
       ]
     },
@@ -1837,8 +1833,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Sungai utara"
       },
@@ -1872,8 +1867,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Gang belakang pasar"
       },
@@ -1906,9 +1900,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan",
-          "salinan catatan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -1916,7 +1908,10 @@
         {
           "id": "A",
           "teks": "Bongkar semuanya sekarang",
-          "next": "b12f"
+          "next": "b12f",
+          "syarat": [
+            "lontar pengeluaran"
+          ]
         },
         {
           "id": "B",
@@ -1974,6 +1969,7 @@
           "Tali tambatan terurai di samping batu"
         ],
         "barang": [
+          "pelita",
           "piagem"
         ],
         "lokasi": "Sungai utara"
@@ -1990,7 +1986,10 @@
           "next": "b12d"
         }
       ],
-      "ceritaRendah": "Kamu melompat dan air menutup kepalamu. Arus menarik ke bawah, lalu melemparmu ke permukaan. Perahu itu berputar tidak jauh dari tanganmu, dan tali tambatan terurai di samping batu. Kakimu mulai berat. Di tepian, obor bergerak ke arahmu. Paru-parumu terbakar, dan pandanganmu menghitam di tepi. Kamu hanya punya satu tarikan napas lagi."
+      "ceritaRendah": "Kamu melompat dan air menutup kepalamu. Arus menarik ke bawah, lalu melemparmu ke permukaan. Perahu itu berputar tidak jauh dari tanganmu, dan tali tambatan terurai di samping batu. Kakimu mulai berat. Di tepian, obor bergerak ke arahmu. Paru-parumu terbakar, dan pandanganmu menghitam di tepi. Kamu hanya punya satu tarikan napas lagi.",
+      "lepas": [
+        "pelita"
+      ]
     },
     "b11h": {
       "bab": 11,
@@ -2008,8 +2007,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Mulut tanjung"
       },
@@ -2054,7 +2052,10 @@
         {
           "id": "B",
           "teks": "Tolak semua pengakuan dan tahan Ni Larasati",
-          "next": "b12n"
+          "next": "b12n",
+          "syarat": [
+            "dua surat"
+          ]
         },
         {
           "id": "C",
@@ -2107,8 +2108,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -2130,8 +2130,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Tepi muara"
       },
@@ -2154,8 +2153,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Sungai utara"
       },
@@ -2178,8 +2176,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -2202,13 +2199,12 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar."
+      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar. Syarat bukti: bawa lontar pengeluaran dari bab 6 (Uang Tembaga Baru)."
     },
     "b12g": {
       "bab": 12,
@@ -2298,8 +2294,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Gudang tepi sungai"
       },
@@ -2321,12 +2316,16 @@
           "Pataka asli tidak kembali"
         ],
         "barang": [
+          "pelita",
           "piagem"
         ],
         "lokasi": "Sungai utara"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 10: lompat ke air di Dua Perahu di Arus, lalu di bab 11 berenang melawan arus."
+      "petunjuk": "Coba bab 10: lompat ke air di Dua Perahu di Arus, lalu di bab 11 berenang melawan arus.",
+      "lepas": [
+        "pelita"
+      ]
     },
     "b12l": {
       "bab": 12,
@@ -2366,13 +2365,16 @@
           "Pataka asli tidak ditemukan"
         ],
         "barang": [
-          "piagem",
-          "kain putih"
+          "pelita",
+          "piagem"
         ],
         "lokasi": "Gang belakang pasar"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: hadang kaki tangan di gang sempit."
+      "petunjuk": "Coba bab 11: hadang kaki tangan di gang sempit.",
+      "lepas": [
+        "pelita"
+      ]
     },
     "b12n": {
       "bab": 12,
@@ -2390,13 +2392,12 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "salinan catatan"
+          "piagem"
         ],
         "lokasi": "Paseban, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu tolak semua pengakuan dan tahan Ni Larasati."
+      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu tolak semua pengakuan dan tahan Ni Larasati. Syarat bukti: bawa dua surat dari bab 6 (Surat yang Tidak Pernah Dikirim)."
     },
     "b12o": {
       "bab": 12,
@@ -2446,7 +2447,10 @@
           "id": "A",
           "teks": "Ikuti utusan pembesar ke rumahnya dan cari catatan pembayaran",
           "next": "b14a",
-          "nyawa": -1
+          "nyawa": -1,
+          "syarat": [
+            "lontar pengeluaran"
+          ]
         },
         {
           "id": "B",
@@ -2458,6 +2462,9 @@
           "teks": "Tolak cincin dan cari Arya Wira di asrama",
           "next": "b14c"
         }
+      ],
+      "lepas": [
+        "pataka asli"
       ]
     },
     "b13b": {
@@ -2679,7 +2686,10 @@
         {
           "id": "A",
           "teks": "Buka catatan itu di depan raja",
-          "next": "b15e1"
+          "next": "b15e1",
+          "syarat": [
+            "lontar pembayaran"
+          ]
         },
         {
           "id": "B",
@@ -2780,7 +2790,7 @@
         "lokasi": "Paseban agung, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja. Syarat bukti: bawa lontar pembayaran dari bab 14 (Pendapa Rumah Pembesar)."
     },
     "b15e2": {
       "bab": 15,
@@ -2825,7 +2835,10 @@
         "lokasi": "Bale catatan, desa utara"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 pegang lontar lalu berteriak."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 pegang lontar lalu berteriak.",
+      "lepas": [
+        "lontar kuning"
+      ]
     },
     "b15e4": {
       "bab": 15,
@@ -2847,7 +2860,10 @@
         "lokasi": "Gapura selatan, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 tukar lontar dengan kebebasan Ni Larasati."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 tukar lontar dengan kebebasan Ni Larasati.",
+      "lepas": [
+        "lontar kuning"
+      ]
     },
     "b15e5": {
       "bab": 15,
@@ -2891,7 +2907,10 @@
         "lokasi": "Bale catatan, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 tarik Ni Larasati lalu bakar salinan."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 tarik Ni Larasati lalu bakar salinan.",
+      "lepas": [
+        "catatan"
+      ]
     }
   }
 }

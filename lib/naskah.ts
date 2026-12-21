@@ -4,11 +4,14 @@ export type Pilihan = {
   next: string | null;
   /** Biaya nyawa bila pilihan ini diambil. Nilainya bilangan bulat negatif. */
   nyawa?: number;
+  /** Barang & bukti yang harus dibawa agar pilihan ini bisa diambil. */
+  syarat?: string[];
 };
 
 export type Status = {
   nyawa: number;
   petunjuk: string[];
+  /** Barang & bukti yang dipegang saat ini. */
   barang: string[];
   lokasi: string;
 };
@@ -23,6 +26,8 @@ export type BabNode = {
   pilihan: Pilihan[];
   /** Petunjuk bab dan pilihan untuk simpul akhir yang belum ditemukan. */
   petunjuk?: string;
+  /** Barang & bukti yang lepas saat memasuki simpul ini. */
+  lepas?: string[];
 };
 
 export type Naskah = {
@@ -70,6 +75,27 @@ export function ambilNode(id: string | null | undefined): BabNode | null {
 export function hitungNyawa(sekarang: number, berikut: BabNode, pilihan: Pilihan): number {
   const dasar = Math.min(sekarang, berikut.status.nyawa);
   return Math.max(0, dasar + (pilihan.nyawa ?? 0));
+}
+
+/** Barang yang dibawa setelah memasuki simpul berikut. */
+export function gabungBarang(sekarang: string[], berikut: BabNode): string[] {
+  const hasil = [...sekarang];
+  for (const b of berikut.status.barang) {
+    if (!hasil.includes(b)) hasil.push(b);
+  }
+  for (const b of berikut.lepas ?? []) {
+    const i = hasil.indexOf(b);
+    if (i >= 0) hasil.splice(i, 1);
+  }
+  return hasil;
+}
+
+export function penuhiSyarat(barang: string[], syarat?: string[]): boolean {
+  return !syarat || syarat.every((s) => barang.includes(s));
+}
+
+export function kekuranganSyarat(barang: string[], syarat?: string[]): string[] {
+  return (syarat ?? []).filter((s) => !barang.includes(s));
 }
 
 export function salinStatus(s: Status): Status {

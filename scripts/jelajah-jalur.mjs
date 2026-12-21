@@ -204,16 +204,57 @@ if (!putaran.length) {
     .reduce((total, id) => total + jumlah.get(id), 0n);
 }
 
-// 8. Telusuri keadaan (simpul, nyawa) dengan biaya nyawa pada pilihan.
+// 8. Telusuri keadaan (simpul, nyawa, barang) dengan biaya nyawa dan syarat bukti.
 const nyawaAwal = Number.isInteger(nodes[mulai]?.status?.nyawa) ? nodes[mulai].status.nyawa : 0;
-const keadaan = new Set([`${mulai}|${nyawaAwal}`]);
-const antreKeadaan = [[mulai, nyawaAwal]];
+const barangAwal = Array.isArray(nodes[mulai]?.status?.barang)
+  ? [...new Set(nodes[mulai].status.barang)]
+  : [];
+const kunciBarang = (barang) => [...barang].sort().join("|");
+const barangSesudah = (sekarang, id) => {
+  const set = new Set(sekarang);
+  for (const b of nodes[id]?.status?.barang ?? []) set.add(b);
+  for (const b of nodes[id]?.lepas ?? []) set.delete(b);
+  return [...set];
+};
+const kekuranganSyarat = (barang, p) =>
+  (Array.isArray(p?.syarat) ? p.syarat : []).filter((b) => !barang.includes(b));
+
+const pilihanBersyarat = [];
+for (const id of semua) {
+  pilihanDari(id).forEach((p) => {
+    if (Array.isArray(p?.syarat) && p.syarat.length > 0) {
+      pilihanBersyarat.push({
+        kunci: `${id}|${p.id}`,
+        label: `simpul "${id}" pilihan ${p.id} (${p.teks}) butuh: ${p.syarat.join(", ")}`,
+      });
+    }
+  });
+}
+const syaratTerpenuhi = new Set();
+const syaratTerkunci = new Set();
+
+const kunciAwal = `${mulai}|${nyawaAwal}|${kunciBarang(barangAwal)}`;
+const keadaan = new Set([kunciAwal]);
+const antreKeadaan = [{ id: mulai, nyawa: nyawaAwal, barang: barangAwal }];
+const indukKeadaan = new Map([[kunciAwal, null]]);
 const akhirDenganNyawa = new Map();
-const simpulGagal = new Set();
+const simpulGagal = new Map();
+const simpulBuntu = new Map();
 const simpulNyawaRendah = new Set();
 
+const contohJalurKeadaan = (kunci) => {
+  const urut = [];
+  let kini = kunci;
+  while (kini !== null && kini !== undefined) {
+    urut.push(String(kini).split("|")[0]);
+    kini = indukKeadaan.get(kini);
+  }
+  return urut.reverse().join(" → ");
+};
+
 for (let i = 0; i < antreKeadaan.length; i += 1) {
-  const [id, nyawa] = antreKeadaan[i];
+  const { id, nyawa, barang } = antreKeadaan[i];
+  const kunciKeadaan = `${id}|${nyawa}|${kunciBarang(barang)}`;
   const pilihan = pilihanDari(id);
   if (nyawa > 0 && nyawa <= 2) simpulNyawaRendah.add(id);
   if (pilihan.length === 0) {
@@ -222,25 +263,41 @@ for (let i = 0; i < antreKeadaan.length; i += 1) {
     continue;
   }
   if (nyawa <= 0) {
-    simpulGagal.add(id);
+    if (!simpulGagal.has(id)) simpulGagal.set(id, { id, nyawa, barang });
     continue;
   }
+
+  let adaPilihanSah = false;
   for (const p of pilihan) {
     const next = p?.next;
     if (typeof next !== "string" || !nodes[next]) continue;
+    const kurang = kekuranganSyarat(barang, p);
+    if (kurang.length > 0) {
+      syaratTerkunci.add(`${id}|${p.id}`);
+      continue;
+    }
+    if (Array.isArray(p?.syarat) && p.syarat.length > 0) {
+      syaratTerpenuhi.add(`${id}|${p.id}`);
+    }
+    adaPilihanSah = true;
     const biaya = typeof p.nyawa === "number" ? p.nyawa : 0;
     const nyawaBaru = Math.max(0, Math.min(nyawa, nodes[next].status.nyawa) + biaya);
-    const kunci = `${next}|${nyawaBaru}`;
-    if (!keadaan.has(kunci)) {
-      keadaan.add(kunci);
-      antreKeadaan.push([next, nyawaBaru]);
+    const barangBaru = barangSesudah(barang, next);
+    const kunciBaru = `${next}|${nyawaBaru}|${kunciBarang(barangBaru)}`;
+    if (!keadaan.has(kunciBaru)) {
+      keadaan.add(kunciBaru);
+      indukKeadaan.set(kunciBaru, kunciKeadaan);
+      antreKeadaan.push({ id: next, nyawa: nyawaBaru, barang: barangBaru });
     }
+  }
+  if (!adaPilihanSah && !simpulBuntu.has(kunciKeadaan)) {
+    simpulBuntu.set(kunciKeadaan, { id, nyawa, barang });
   }
 }
 
 const akhirTanpaNyawa = akhir.filter((id) => !akhirDenganNyawa.has(id));
 if (akhirTanpaNyawa.length) {
-  galat.push(`akhir tidak tercapai dengan nyawa cukup: ${akhirTanpaNyawa.join(", ")}`);
+  galat.push(`akhir tidak tercapai dengan syarat bukti dan nyawa cukup: ${akhirTanpaNyawa.join(", ")}`);
 }
 for (const id of semua) {
   if (nodes[id]?.ceritaRendah !== undefined && !simpulNyawaRendah.has(id)) {
@@ -249,16 +306,37 @@ for (const id of semua) {
     );
   }
 }
+for (const [kunci, state] of simpulBuntu) {
+  galat.push(
+    `simpul "${state.id}" buntu karena syarat bukti pada keadaan barang [${state.barang.join(", ")}], ` +
+      `contoh jalur: ${contohJalurKeadaan(kunci)}`,
+  );
+}
+for (const { kunci, label } of pilihanBersyarat) {
+  if (!syaratTerpenuhi.has(kunci)) {
+    galat.push(`pilihan bersyarat tidak pernah bisa diambil: ${label}`);
+  } else if (!syaratTerkunci.has(kunci)) {
+    catatan.push(`syarat selalu terpenuhi di semua jalur: ${label}`);
+  }
+}
 
 console.log(`Simpul: ${semua.length} | akhir: ${akhir.length} | tercapai: ${tercapai.size}`);
 console.log(`Akhir tercapai: ${akhir.length - akhirTidakTercapai.length} dari ${akhir.length}`);
 console.log(
   totalJalur === null
     ? "Jumlah jalur: tidak dihitung karena ada putaran"
-    : `Jalur dari "${mulai}" ke akhir: ${totalJalur}`,
+    : `Jalur struktural dari "${mulai}" ke akhir (tanpa syarat bukti): ${totalJalur}`,
 );
+console.log(`Keadaan (simpul, nyawa, barang): ${keadaan.size}`);
+if (pilihanBersyarat.length) {
+  console.log(
+    `Pilihan bersyarat: ${pilihanBersyarat.length} | terpenuhi: ${syaratTerpenuhi.size} | pernah terkunci: ${syaratTerkunci.size}`,
+  );
+}
 if (simpulGagal.size) {
-  console.log(`Simpul yang bisa berakhir karena nyawa habis: ${[...simpulGagal].sort().join(", ")}`);
+  console.log(
+    `Simpul yang bisa berakhir karena nyawa habis: ${[...simpulGagal.keys()].sort().join(", ")}`,
+  );
 }
 for (const c of catatan) console.warn(`PERINGATAN: ${c}`);
 
@@ -267,4 +345,6 @@ if (galat.length) {
   for (const g of galat) console.error(`- ${g}`);
   process.exit(1);
 }
-console.log("LULUS: semua akhir tercapai, tidak ada nyawa negatif, tidak ada putaran tanpa akhir.");
+console.log(
+  "LULUS: semua akhir tercapai, tidak ada nyawa negatif, tidak ada putaran tanpa akhir, tidak ada simpul buntu karena syarat bukti.",
+);
