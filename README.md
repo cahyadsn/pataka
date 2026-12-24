@@ -39,7 +39,7 @@ npm run cek-naskah
 ## Isi app
 
 - Halaman pembuka: judul, latar, tombol Mulai.
-- 87 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 4 simpul bab 14, 4 simpul bab 15, dan 8 simpul akhir di bab 15.
+- 86 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 4 simpul bab 14, 3 simpul bab 15, dan 8 simpul akhir di bab 15.
 - Panel status: nyawa, lokasi, petunjuk, barang & bukti. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
 - Barang & bukti dibawa lintas bab. Semua bukti yang dikumpulkan membuka pilihan bersyarat di bab 9–15. Tombol pilihan menampilkan **Butuh bukti: ...** beserta petunjuk bab asal bukti, lalu nonaktif sampai barang itu ada. Teks cerita di beberapa simpul menyesuaikan diri dengan bukti yang benar-benar dibawa. Beberapa simpul melepas barang, misalnya pelita saat jatuh ke sungai, surat saat dikembalikan atau dibakar, atau pataka saat diserahkan.
 - Pilihan di bab 3 dan bab 7 punya akibat nyata: tiap pilihan dalam satu simpul menuju simpul berikut yang berbeda. Pilihan bab 3 membawa pemain ke salah satu dari tiga jalur bab 4. Pilihan bab 7 membawa pemain langsung ke salah satu jalan bab 9, atau menunggu fajar lewat bab 8. `cek-naskah` menolak bila pilihan di bab 3 atau bab 7 menuju simpul yang sama.
