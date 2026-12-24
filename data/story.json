@@ -2188,7 +2188,8 @@
         "lokasi": "Gudang pusaka"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: serahkan pataka dan pelaku ke pembesar, atau tunggu di bawah bale catatan dengan obor."
+      "petunjuk": "Coba bab 11: serahkan pataka dan pelaku ke pembesar, atau tunggu di bawah bale catatan dengan obor.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Pataka di Tangan\" (misalnya pilih \"Rebut buntalan di pelukannya\" di Tangan yang Gemetar, \"Buka peti di gudang kain\" di Buntalan Berisi Dua Benda, atau \"Sergap perahu sebelum berputar\" di Tanjung Ditutup), lalu pilih \"Serahkan pataka dan pelaku ke pembesar\". Atau masuk ke \"Atap Bale Catatan\" (misalnya pilih \"Periksa atap bale catatan yang bergeser\" di Kunci yang Tidak Pernah Kembali), lalu pilih \"Tunggu di bawah dengan obor\"."
     },
     "b12b": {
       "bab": 12,
@@ -2211,7 +2212,8 @@
         "lokasi": "Paseban"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: tolak uang Ni Larasati dan tahan dia."
+      "petunjuk": "Coba bab 11: tolak uang Ni Larasati dan tahan dia.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Tawaran Terakhir\": pilih \"Dengarkan sampai habis\" di Tawaran di Bawah Pelita atau \"Suruh Arya Wira menahan Ni Larasati\" di Kunci yang Tidak Pernah Kembali. Di Tawaran Terakhir pilih \"Tolak uangnya dan tahan dia\"."
     },
     "b12c": {
       "bab": 12,
@@ -2233,7 +2235,8 @@
         "lokasi": "Tepi muara"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: terus kejar perahu sampai kapal pedagang."
+      "petunjuk": "Coba bab 11: terus kejar perahu sampai kapal pedagang.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Perahu di Hilir\": pilih \"Biarkan ia lari ke perahu, lalu ikuti\" di Tangan yang Gemetar atau Tawaran di Bawah Pelita, \"Susul perahu dengan bhayangkara\" di Perintah ke Gapura Selatan, atau \"Kejar sampai kapal pedagang\" di Dua Perahu di Arus. Di Perahu di Hilir pilih \"Terus kejar sampai kapal pedagang\"."
     },
     "b12d": {
       "bab": 12,
@@ -2256,7 +2259,8 @@
         "lokasi": "Sungai utara"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: tabrak perahu, pegang tali tambatan, atau tarik peti dari air."
+      "petunjuk": "Coba bab 11: tabrak perahu, pegang tali tambatan, atau tarik peti dari air.",
+      "petunjukRinci": "Di bab 11, masuk ke \"Perahu di Hilir\", \"Arus Dingin\", atau \"Rantai di Muara\". Lalu pilih \"Tabrak perahu itu\" di Perahu di Hilir, \"Pegang tali tambatan\" di Arus Dingin, atau \"Coba tarik peti dari air\" di Rantai di Muara."
     },
     "b12e": {
       "bab": 12,
@@ -2279,7 +2283,8 @@
         "lokasi": "Paseban"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: minta satu malam lagi di paseban."
+      "petunjuk": "Coba bab 11: minta satu malam lagi di paseban.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Paseban Sebelum Fajar\": pilih \"Bawa catatan ke paseban\" di Buntalan Berisi Dua Benda, \"Minta pemeriksaan, lalu laporkan ke paseban\" di Peti di Bawah Kain Upacara, atau \"Bawa surat itu ke paseban\" di Perintah ke Gapura Selatan. Di Paseban Sebelum Fajar pilih \"Minta satu malam lagi\"."
     },
     "b12f": {
       "bab": 12,
@@ -2346,7 +2351,8 @@
         "lokasi": "Paseban"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar. Syarat bukti: bawa lontar pengeluaran dari bab 6 (Uang Tembaga Baru), atau surat pedagang dari bab 10 (Perintah ke Gapura Selatan)."
+      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar. Syarat bukti: bawa lontar pengeluaran dari bab 6 (Uang Tembaga Baru), atau surat pedagang dari bab 10 (Perintah ke Gapura Selatan).",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Paseban Sebelum Fajar\" (\"Bawa catatan ke paseban\" di Buntalan Berisi Dua Benda, \"Minta pemeriksaan, lalu laporkan ke paseban\" di Peti di Bawah Kain Upacara, atau \"Bawa surat itu ke paseban\" di Perintah ke Gapura Selatan). Di Paseban Sebelum Fajar pilih \"Bongkar semuanya sekarang\" dengan lontar pengeluaran dari bab 6 (Uang Tembaga Baru), atau pilih \"Serahkan surat pedagang dan minta gudang kain diperiksa\" dengan surat pedagang dari bab 10 (Perintah ke Gapura Selatan)."
     },
     "b12g": {
       "bab": 12,
@@ -2370,7 +2376,8 @@
         "lokasi": "Tepi sungai utara"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: dengarkan alasan utang Ni Larasati lalu lepaskan, atau lepaskan ketiganya dengan satu syarat."
+      "petunjuk": "Coba bab 11: dengarkan alasan utang Ni Larasati lalu lepaskan, atau lepaskan ketiganya dengan satu syarat.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Tawaran Terakhir\" dengan \"Dengarkan tawarannya\" di Tangan yang Gemetar, \"Dengarkan sampai habis\" di Tawaran di Bawah Pelita, atau \"Suruh Arya Wira menahan Ni Larasati\" di Kunci yang Tidak Pernah Kembali, lalu pilih \"Dengarkan alasan utangnya, lalu lepaskan\". Atau masuk ke \"Dua Nama di Satu Batu\" dengan \"Ikuti Ki Rangga yang memanggil namamu\" di Tangan yang Gemetar atau \"Dengar tawaran Ki Rangga di luar\" di Tawaran di Bawah Pelita, lalu pilih \"Lepaskan ketiganya dengan satu syarat\"."
     },
     "b12h": {
       "bab": 12,
@@ -2394,7 +2401,8 @@
         "lokasi": "Gudang pusaka"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: kembalikan pataka diam-diam dan bakar catatan."
+      "petunjuk": "Coba bab 11: kembalikan pataka diam-diam dan bakar catatan.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Pataka di Tangan\" (misalnya \"Rebut buntalan di pelukannya\" di Tangan yang Gemetar, \"Tolak tawarannya dan ambil buntalan\" di Tawaran di Bawah Pelita, atau \"Buka peti di gudang kain\" di Buntalan Berisi Dua Benda). Di Pataka di Tangan pilih \"Kembalikan pataka diam-diam dan bakar catatan\"."
     },
     "b12i": {
       "bab": 12,
@@ -2418,7 +2426,8 @@
         "lokasi": "Gudang pusaka"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: biarkan perahu lolos dan selamatkan pataka."
+      "petunjuk": "Coba bab 11: biarkan perahu lolos dan selamatkan pataka.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Rantai di Muara\": pilih \"Putar haluan dan tutup tanjung\" di Dua Perahu di Arus atau \"Tarik peti dari buritan\" di Tanjung Ditutup. Di Rantai di Muara pilih \"Biarkan perahu lolos, selamatkan pataka\"."
     },
     "b12j": {
       "bab": 12,
@@ -2441,7 +2450,8 @@
         "lokasi": "Gudang tepi sungai"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: ikuti kaki tangan diam-diam ke gudang."
+      "petunjuk": "Coba bab 11: ikuti kaki tangan diam-diam ke gudang.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Gang di Belakang Pasar\": pilih \"Kejar kaki tangan ke pasar\" di Buntalan Berisi Dua Benda, \"Periksa siapa yang memindahkan peti\" di Peti di Bawah Kain Upacara, atau \"Ikuti bayangan di balik pohon\" di Kunci yang Tidak Pernah Kembali. Di Gang di Belakang Pasar pilih \"Ikuti diam-diam ke gudang\"."
     },
     "b12k": {
       "bab": 12,
@@ -2467,7 +2477,8 @@
       "petunjuk": "Coba bab 10: lompat ke air di Dua Perahu di Arus, lalu di bab 11 berenang melawan arus.",
       "lepas": [
         "pelita"
-      ]
+      ],
+      "petunjukRinci": "Di bab 10, di Dua Perahu di Arus pilih \"Lompat ke air dan tarik perahu itu\". Di bab 11, di Arus Dingin pilih \"Berenang melawan arus\"."
     },
     "b12l": {
       "bab": 12,
@@ -2490,7 +2501,8 @@
         "lokasi": "Halaman bale catatan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: panjat atap bale catatan lewat talang."
+      "petunjuk": "Coba bab 11: panjat atap bale catatan lewat talang.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Atap Bale Catatan\": pilih \"Periksa atap bale catatan yang bergeser\" di Kunci yang Tidak Pernah Kembali, \"Tunggu di atap bale catatan\" di Perintah ke Gapura Selatan, atau \"Tinggalkan perahu yang tertahan, periksa atap bale catatan\" di Tanjung Ditutup. Di Atap Bale Catatan pilih \"Panjat atap lewat talang\"."
     },
     "b12m": {
       "bab": 12,
@@ -2516,7 +2528,8 @@
       "petunjuk": "Coba bab 11: hadang kaki tangan di gang sempit.",
       "lepas": [
         "pelita"
-      ]
+      ],
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Gang di Belakang Pasar\": pilih \"Kejar kaki tangan ke pasar\" di Buntalan Berisi Dua Benda, \"Periksa siapa yang memindahkan peti\" di Peti di Bawah Kain Upacara, atau \"Ikuti bayangan di balik pohon\" di Kunci yang Tidak Pernah Kembali. Di Gang di Belakang Pasar pilih \"Hadang kaki tangan di gang sempit\"."
     },
     "b12n": {
       "bab": 12,
@@ -2565,7 +2578,8 @@
         "lokasi": "Paseban, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu tolak semua pengakuan dan tahan Ni Larasati. Syarat bukti: bawa dua surat dari bab 6 (Surat yang Tidak Pernah Dikirim)."
+      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu tolak semua pengakuan dan tahan Ni Larasati. Syarat bukti: bawa dua surat dari bab 6 (Surat yang Tidak Pernah Dikirim).",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Dua Nama di Satu Batu\": pilih \"Ikuti Ki Rangga yang memanggil namamu\" di Tangan yang Gemetar atau \"Dengar tawaran Ki Rangga di luar\" di Tawaran di Bawah Pelita. Bawa dua surat dari bab 6 (Surat yang Tidak Pernah Dikirim), lalu di Dua Nama di Satu Batu pilih \"Tolak semua pengakuan dan tahan Ni Larasati\"."
     },
     "b12o": {
       "bab": 12,
@@ -2588,7 +2602,8 @@
         "lokasi": "Gudang pusaka"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu biarkan dia mengaku."
+      "petunjuk": "Coba bab 10 lalu bab 11: ikuti Ki Rangga, lalu biarkan dia mengaku.",
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Dua Nama di Satu Batu\": pilih \"Ikuti Ki Rangga yang memanggil namamu\" di Tangan yang Gemetar atau \"Dengar tawaran Ki Rangga di luar\" di Tawaran di Bawah Pelita. Di Dua Nama di Satu Batu pilih \"Biarkan Ki Rangga mengaku\"."
     },
     "b13a": {
       "bab": 13,
@@ -2994,7 +3009,8 @@
         "lokasi": "Paseban agung, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja. Syarat bukti: bawa lontar pembayaran dari bab 14 (Pendapa Rumah Pembesar), atau surat meterai dari bab 14 (Asrama Bhayangkara Sebelum Terang)."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja. Syarat bukti: bawa lontar pembayaran dari bab 14 (Pendapa Rumah Pembesar), atau surat meterai dari bab 14 (Asrama Bhayangkara Sebelum Terang).",
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 13, pilih pilihan A untuk masuk ke Pendapa Rumah Pembesar (di Cincin di Paseban Agung pilihan ini butuh lontar pengeluaran), atau pilih pilihan C untuk masuk ke Asrama Bhayangkara Sebelum Terang. Di bab 14, di Pendapa Rumah Pembesar pilih \"Bawa Arya Wira dan lontar pembayaran ke paseban\", atau di Asrama Bhayangkara Sebelum Terang pilih \"Minta ia melanggar perintah dan ikut ke paseban\". Di bab 15, di Paseban Agung Sebelum Upacara pilih \"Buka catatan itu di depan raja\" dengan lontar pembayaran, atau \"Tunjukkan surat bermeterai naga di depan raja\" dengan surat meterai."
     },
     "b15e2": {
       "bab": 15,
@@ -3017,7 +3033,8 @@
         "lokasi": "Paseban agung, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 serahkan catatan lewat tangan Ni Larasati."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 serahkan catatan lewat tangan Ni Larasati.",
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Paseban Agung Sebelum Upacara lewat pilihan A: \"Bawa Arya Wira dan lontar pembayaran ke paseban\" di Pendapa Rumah Pembesar, \"Bawa salinan lembar itu dan kunci cadangan ke paseban\" di Lembar Lontar yang Dipotong, atau \"Minta ia melanggar perintah dan ikut ke paseban\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Paseban Agung Sebelum Upacara pilih \"Serahkan catatan itu lewat tangan Ni Larasati\"."
     },
     "b15e3": {
       "bab": 15,
@@ -3042,7 +3059,8 @@
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 pegang lontar lalu berteriak.",
       "lepas": [
         "lontar kuning"
-      ]
+      ],
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Tirai di Balik Singgasana lewat pilihan B: \"Ikuti juru tulis pembesar ke balik tirai singgasana\" di Pendapa Rumah Pembesar, \"Periksa meja juru tulis pembesar di balik tirai paseban\" di Lembar Lontar yang Dipotong, atau \"Suruh Arya Wira mengawalmu ke balik tirai singgasana\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Tirai di Balik Singgasana pilih \"Pegang lontar dan berteriak memanggil raja\"."
     },
     "b15e4": {
       "bab": 15,
@@ -3067,7 +3085,8 @@
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 ikuti juru tulis ke balik tirai dan di bab 15 tukar lontar dengan kebebasan Ni Larasati.",
       "lepas": [
         "lontar kuning"
-      ]
+      ],
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Tirai di Balik Singgasana lewat pilihan B: \"Ikuti juru tulis pembesar ke balik tirai singgasana\" di Pendapa Rumah Pembesar, \"Periksa meja juru tulis pembesar di balik tirai paseban\" di Lembar Lontar yang Dipotong, atau \"Suruh Arya Wira mengawalmu ke balik tirai singgasana\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Tirai di Balik Singgasana pilih \"Tukar lontar dengan kebebasan Ni Larasati\"."
     },
     "b15e5": {
       "bab": 15,
@@ -3089,7 +3108,8 @@
         "lokasi": "Halaman paseban agung"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 berdiri di antara keris dan Ni Larasati."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 berdiri di antara keris dan Ni Larasati.",
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Halaman Paseban yang Basah lewat pilihan C: \"Bawa lontar pembayaran itu ke halaman paseban\" di Pendapa Rumah Pembesar, \"Bawa lembar bertanda itu ke halaman paseban\" di Lembar Lontar yang Dipotong, atau \"Tinggalkan dia dan kejar Ni Larasati\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Halaman Paseban yang Basah pilih \"Berdiri di antara keris dan Ni Larasati\"."
     },
     "b15e6": {
       "bab": 15,
@@ -3114,7 +3134,8 @@
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 tarik Ni Larasati lalu bakar salinan.",
       "lepas": [
         "catatan"
-      ]
+      ],
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Halaman Paseban yang Basah lewat pilihan C: \"Bawa lontar pembayaran itu ke halaman paseban\" di Pendapa Rumah Pembesar, \"Bawa lembar bertanda itu ke halaman paseban\" di Lembar Lontar yang Dipotong, atau \"Tinggalkan dia dan kejar Ni Larasati\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Halaman Paseban yang Basah pilih \"Tarik Ni Larasati dan bakar semua salinan di bale catatan\"."
     },
     "b14d": {
       "bab": 14,
@@ -3170,7 +3191,8 @@
         "lokasi": "Paseban agung, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 13 terima cincin dari Adipati, dan di bab 14 serahkan laporan bersih kepada raja."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 13 terima cincin dari Adipati, dan di bab 14 serahkan laporan bersih kepada raja.",
+      "petunjukRinci": "Di bab 11, di Pataka di Tangan pilih \"Dengar dulu utusan Adipati Raka Praba\" untuk masuk ke bab 13. Di Cincin di Paseban Agung pilih \"Terima cincin dan tulis laporan yang bersih\". Di bab 14, di Laporan yang Bersih pilih \"Serahkan laporan bersih kepada raja\"."
     },
     "b15e8": {
       "bab": 15,
@@ -3195,7 +3217,8 @@
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 13 terima cincin dari Adipati, dan di bab 14 letakkan cincin di atas laporan di depan raja.",
       "lepas": [
         "cincin adipati"
-      ]
+      ],
+      "petunjukRinci": "Di bab 11, di Pataka di Tangan pilih \"Dengar dulu utusan Adipati Raka Praba\" untuk masuk ke bab 13. Di Cincin di Paseban Agung pilih \"Terima cincin dan tulis laporan yang bersih\". Di bab 14, di Laporan yang Bersih pilih \"Letakkan cincin di atas laporan di depan raja\"."
     }
   }
 }

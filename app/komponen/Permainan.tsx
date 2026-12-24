@@ -7,6 +7,7 @@ import Galeri from "@/app/komponen/Galeri";
 import {
   DAFTAR_AKHIR,
   LATAR,
+  NASKAH,
   NODE_AWAL,
   NYAWA_MAKS,
   ambilNode,
@@ -49,8 +50,10 @@ type Simpanan = {
 
 const KUNCI_SIMPAN = "pataka-naga-amawabhumi-v1";
 const KUNCI_GALERI = "pataka-naga-amawabhumi-akhir-v1";
+const KUNCI_KUNJUNGAN = "pataka-naga-amawabhumi-kunjungan-v1";
 
 const ID_AKHIR = new Set(DAFTAR_AKHIR.map((a) => a.id));
+const ID_SIMPUL = new Set(Object.keys(NASKAH.nodes));
 
 const kosong = (daftar: string[]) => daftar.length === 0;
 
@@ -72,6 +75,27 @@ function simpanGaleri(daftar: string[]) {
     window.localStorage.setItem(KUNCI_GALERI, JSON.stringify(daftar));
   } catch {
     // localStorage penuh atau diblokir: galeri tetap jalan di sesi ini
+  }
+}
+
+/** Daftar simpul yang pernah dikunjungi, disaring agar hanya id yang sah. */
+function bacaKunjungan(): string[] {
+  try {
+    const mentah = window.localStorage.getItem(KUNCI_KUNJUNGAN);
+    if (!mentah) return [];
+    const isi = JSON.parse(mentah);
+    if (!Array.isArray(isi)) return [];
+    return isi.filter((id): id is string => typeof id === "string" && ID_SIMPUL.has(id));
+  } catch {
+    return [];
+  }
+}
+
+function simpanKunjungan(daftar: string[]) {
+  try {
+    window.localStorage.setItem(KUNCI_KUNJUNGAN, JSON.stringify(daftar));
+  } catch {
+    // localStorage penuh atau diblokir: peta tetap jalan di sesi ini
   }
 }
 
@@ -155,6 +179,7 @@ export default function Permainan() {
   const [akhir, setAkhir] = useState<Akhir | null>(null);
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
   const [ditemukan, setDitemukan] = useState<string[]>([]);
+  const [dikunjungi, setDikunjungi] = useState<string[]>([]);
   const [bukaGaleri, setBukaGaleri] = useState(false);
   const [bukaFakta, setBukaFakta] = useState(false);
   const [statusSalin, setStatusSalin] = useState<"siap" | "tersalin" | "gagal">("siap");
@@ -167,6 +192,7 @@ export default function Permainan() {
   /* ---------- simpan & pulihkan ---------- */
 
   useEffect(() => {
+    let kunjunganAwal = bacaKunjungan();
     try {
       const galeri = bacaGaleri();
       if (galeri.length) setDitemukan(galeri);
@@ -175,6 +201,9 @@ export default function Permainan() {
       if (!mentah) return;
       const simpan = JSON.parse(mentah) as Simpanan;
       if (!simpan || simpan.versi !== 1 || !simpan.node) return;
+      if (simpan.nodeId && ID_SIMPUL.has(simpan.nodeId) && !kunjunganAwal.includes(simpan.nodeId)) {
+        kunjunganAwal = [...kunjunganAwal, simpan.nodeId];
+      }
 
       const simpul = gabungBarangTersimpan(
         gabungNyawa(salinNode(ambilNode(simpan.nodeId) ?? simpan.node), simpan.node),
@@ -202,6 +231,7 @@ export default function Permainan() {
     } catch {
       // simpanan rusak: mulai dari pembuka
     } finally {
+      setDikunjungi(kunjunganAwal);
       setSiap(true);
     }
   }, []);
@@ -219,6 +249,11 @@ export default function Permainan() {
     if (!siap) return;
     simpanGaleri(ditemukan);
   }, [siap, ditemukan]);
+
+  useEffect(() => {
+    if (!siap) return;
+    simpanKunjungan(dikunjungi);
+  }, [siap, dikunjungi]);
 
   useEffect(() => {
     if (!siap || tahap === "pembuka" || !node) return;
@@ -251,9 +286,15 @@ export default function Permainan() {
 
   /* ---------- alur ---------- */
 
+  const tandaiKunjungan = useCallback((id: string | null | undefined) => {
+    if (!id || !ID_SIMPUL.has(id)) return;
+    setDikunjungi((lama) => (lama.includes(id) ? lama : [...lama, id]));
+  }, []);
+
   const mulai = () => {
     const awal = ambilNode(NODE_AWAL);
     if (!awal) return;
+    tandaiKunjungan(NODE_AWAL);
     simpan(null);
     setNode(salinNode(awal));
     setNodeId(NODE_AWAL);
@@ -283,6 +324,7 @@ export default function Permainan() {
     setSebelum((lama) => [...lama, { nodeId, node: salinNode(node), riwayat }]);
     setNode(salinanBerikut);
     setNodeId(p.next);
+    tandaiKunjungan(p.next);
     setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
 
     if (salinanBerikut.pilihan.length === 0 && p.next) {
@@ -322,6 +364,11 @@ export default function Permainan() {
 
   const jumlahAkhir = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
   const belumDitemukan = DAFTAR_AKHIR.filter((a) => !ditemukan.includes(a.id));
+  const babDikunjungi = new Set(
+    dikunjungi
+      .map((id) => ambilNode(id)?.bab)
+      .filter((bab): bab is number => typeof bab === "number"),
+  );
   const hapusGaleri = () => {
     setDitemukan([]);
     simpanGaleri([]);
@@ -367,7 +414,12 @@ export default function Permainan() {
     timerSalin.current = window.setTimeout(() => setStatusSalin("siap"), 2400);
   };
   const galeri = bukaGaleri ? (
-    <Galeri ditemukan={ditemukan} onTutup={tutupGaleri} onHapus={hapusGaleri} />
+    <Galeri
+      ditemukan={ditemukan}
+      dikunjungi={dikunjungi}
+      onTutup={tutupGaleri}
+      onHapus={hapusGaleri}
+    />
   ) : null;
   const fakta = bukaFakta ? <FaktaSejarah onTutup={tutupFakta} /> : null;
 
@@ -470,6 +522,11 @@ export default function Permainan() {
                   <li key={a.id}>
                     <span className="langkah-bab">Akhir bab {a.bab}</span>
                     <span className="langkah-pilih">{a.petunjuk}</span>
+                    {babDikunjungi.has(a.bab) ? (
+                      <span className="petunjuk-rinci">
+                        <strong>Petunjuk rinci:</strong> {a.petunjukRinci}
+                      </span>
+                    ) : null}
                   </li>
                 ))}
               </ul>
