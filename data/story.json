@@ -890,7 +890,7 @@
       "kedatangan": [
         {
           "dari": "b4a",
-          "teks": "Peti kecil kedua itu kosong kecuali serbuk kayu, dan baunya menuntun ke luar tembok."
+          "teks": "Peti kecil kedua berisi tumpukan lontar dan dua surat, tetapi serpihan kayu ukiran di dasarnya menuntunmu ke luar tembok utara."
         },
         {
           "dari": "b4b",
@@ -1042,7 +1042,7 @@
         },
         {
           "dari": "b5d",
-          "teks": "Ni Larasati berkata Arya Wira tahu sejak awal, dan Arya Wira tak lama kemudian datang."
+          "teks": "Ni Larasati berkata Arya Wira sudah tahu tentang pertemuan di gapura, lalu kamu pergi menemuinya."
         }
       ]
     },
@@ -1092,7 +1092,7 @@
     "b6a": {
       "bab": 6,
       "judul": "Lembar yang Disalin Dua Kali",
-      "cerita": "Tiga lembar salinan di ruang rahasia itu bukan tulisan tangan juru tulis. Aksaranya lebih tegak, dan tintanya hitam pekat. Tetapi di satu lembar ada tanda kecil di sudut: tanda tangan pendek yang sama dengan catatan pusaka resmi. Kamu membandingkannya dengan lontar di bale catatan. Lembar yang hilang dari lontar itu persis berisi daftar barang dan jadwal jaga. Salinan itu dibuat lebih dulu, lalu lembar aslinya dipotong agar tidak ada yang bisa membandingkan. Di baris terakhir salinan ada catatan: \"pintu samping, pasak baru, petang\".",
+      "cerita": "Tiga lembar salinan itu bukan tulisan tangan juru tulis. Aksaranya lebih tegak, dan tintanya hitam pekat. Tetapi di satu lembar ada tanda kecil di sudut: tanda tangan pendek yang sama dengan catatan pusaka resmi. Kamu membandingkannya dengan lontar di bale catatan. Lembar yang hilang dari lontar itu persis berisi daftar barang dan jadwal jaga. Salinan itu dibuat lebih dulu, lalu lembar aslinya dipotong agar tidak ada yang bisa membandingkan. Di baris terakhir salinan ada catatan: \"pintu samping, pasak baru, petang\".",
       "status": {
         "nyawa": 5,
         "petunjuk": [
@@ -1131,15 +1131,15 @@
       "kedatangan": [
         {
           "dari": "b5a",
-          "teks": "Salinan catatan itu kamu bawa, dan aksaranya bukan tulisan juru tulis."
+          "teks": "Salinan catatan dari ruang rahasia itu kamu bawa serta."
         },
         {
           "dari": "b5b",
-          "teks": "Sisa kayu dan ukiran di bengkel itu menunjukkan pola yang sama."
+          "teks": "Di bengkel tukang ukir, kamu menemukan salinan yang terselip di bawah sisa kayu."
         },
         {
           "dari": "b5c",
-          "teks": "Perjalanan ke hilir tidak sia-sia; sebuah salinan basah menuntunmu kembali ke bale catatan."
+          "teks": "Di tempat penyeberangan lain di hilir, kamu menemukan salinan basah yang tergeletak di tepi air."
         }
       ]
     },
@@ -1189,11 +1189,11 @@
         },
         {
           "dari": "b5b",
-          "teks": "Tukang ukir itu mengikuti langkahmu sampai ke Trowulan."
+          "teks": "Tukang ukir itu ikut ke Trowulan dan membawa ukiran naga yang dipesan perempuan itu."
         },
         {
           "dari": "b5c",
-          "teks": "Perahu kosong itu kamu periksa sampai ke dasar papan."
+          "teks": "Di balik batu tepi sungai dekat perahu kosong itu, kamu menemukan ukiran naga yang dibungkus kain."
         }
       ]
     },
@@ -1299,7 +1299,7 @@
         },
         {
           "dari": "b5f",
-          "teks": "Kamu membawa Ni Larasati ke paseban, dan di sana ia meminta satu hal lagi."
+          "teks": "Di paseban, Ni Larasati memohon agar nama ayahnya tidak ikut tercatat."
         }
       ]
     },

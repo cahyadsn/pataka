@@ -217,9 +217,20 @@ export default function Permainan() {
       );
       setNode(simpul);
       setNodeId(simpan.nodeId);
+      const langkah = rapikanLangkah(simpan.sebelum);
       setRiwayat(Array.isArray(simpan.riwayat) ? simpan.riwayat : []);
-      setSebelum(rapikanLangkah(simpan.sebelum));
-      setAsalId(typeof simpan.asal === "string" && ID_SIMPUL.has(simpan.asal) ? simpan.asal : null);
+      setSebelum(langkah);
+
+      // Simpanan lama belum punya kolom `asal`. Pakai simpul teratas riwayat
+      // langkah sebagai asal agar kalimat pembuka tetap tampil.
+      let asalAwal: string | null = null;
+      if (typeof simpan.asal === "string" && ID_SIMPUL.has(simpan.asal)) {
+        asalAwal = simpan.asal;
+      } else if (simpan.asal === undefined) {
+        const teratas = langkah[langkah.length - 1]?.nodeId;
+        if (typeof teratas === "string" && ID_SIMPUL.has(teratas)) asalAwal = teratas;
+      }
+      setAsalId(asalAwal);
 
       // Node akhir (pilihan kosong) selalu membuka layar penutup.
       if (simpul.pilihan.length === 0) {
