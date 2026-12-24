@@ -87,6 +87,64 @@ for (const id of semua) {
   }
 }
 
+// Bab 4-6: tiap simpul tahu dari mana pemain datang. Setiap pilihan yang
+// menuju simpul bab 4, 5, atau 6 wajib punya kalimat `kedatangan` sendiri.
+const BAB_KEDATANGAN = [4, 5, 6];
+const asalKe = new Map();
+for (const id of semua) {
+  for (const p of pilihanDari(id)) {
+    if (typeof p?.next === "string" && nodes[p.next]) {
+      if (!asalKe.has(p.next)) asalKe.set(p.next, new Set());
+      asalKe.get(p.next).add(id);
+    }
+  }
+}
+for (const id of semua) {
+  const node = nodes[id];
+  const asal = asalKe.get(id) ?? new Set();
+  const wajib = BAB_KEDATANGAN.includes(node?.bab);
+  if (node?.kedatangan === undefined) {
+    if (wajib) gagal(`simpul "${id}" (bab ${node?.bab}): wajib punya \`kedatangan\``);
+    continue;
+  }
+  if (!Array.isArray(node.kedatangan) || node.kedatangan.length === 0) {
+    gagal(`simpul "${id}": \`kedatangan\` harus array yang tidak kosong`);
+    continue;
+  }
+  const sudah = new Set();
+  const teksUnik = new Set();
+  node.kedatangan.forEach((k, i) => {
+    const label = `simpul "${id}": \`kedatangan\` ke-${i + 1}`;
+    if (!k || typeof k !== "object") {
+      gagal(`${label}: harus objek berisi \`dari\` dan \`teks\``);
+      return;
+    }
+    if (typeof k.dari !== "string" || !k.dari.trim()) {
+      gagal(`${label}: \`dari\` harus teks yang tidak kosong`);
+    } else if (!nodes[k.dari]) {
+      gagal(`${label}: \`dari\` = "${k.dari}" tidak ada di \`nodes\``);
+    } else if (!asal.has(k.dari)) {
+      gagal(`${label}: simpul "${k.dari}" tidak punya pilihan yang menuju "${id}"`);
+    } else if (sudah.has(k.dari)) {
+      gagal(`${label}: \`dari\` = "${k.dari}" dipakai lebih dari sekali`);
+    } else {
+      sudah.add(k.dari);
+    }
+    if (typeof k.teks !== "string" || !k.teks.trim()) {
+      gagal(`${label}: \`teks\` harus teks yang tidak kosong`);
+    } else if (teksUnik.has(k.teks.trim())) {
+      gagal(`${label}: \`teks\` sama dengan butir lain di simpul ini`);
+    } else {
+      teksUnik.add(k.teks.trim());
+    }
+  });
+  for (const dari of asal) {
+    if (!sudah.has(dari)) {
+      gagal(`simpul "${id}": tidak punya \`kedatangan\` dari simpul "${dari}"`);
+    }
+  }
+}
+
 // Biaya nyawa, syarat bukti, teks pengganti, dan barang yang lepas.
 for (const id of semua) {
   const node = nodes[id];
@@ -324,8 +382,12 @@ const jumlahBersyarat = semua.reduce(
 const jumlahLepas = semua.filter(
   (id) => Array.isArray(nodes[id]?.lepas) && nodes[id].lepas.length > 0,
 ).length;
+const jumlahKedatangan = semua.reduce(
+  (n, id) => n + (Array.isArray(nodes[id]?.kedatangan) ? nodes[id].kedatangan.length : 0),
+  0,
+);
 console.log(
-  `Simpul: ${semua.length} | tercapai: ${tercapai.size} | akhir: ${akhir.join(", ") || "tidak ada"} | pilihan bersyarat: ${jumlahBersyarat} | simpul melepas barang: ${jumlahLepas} | bukti terpakai: ${semuaBukti.length - buktiMenganggur.length}/${semuaBukti.length}`,
+  `Simpul: ${semua.length} | tercapai: ${tercapai.size} | akhir: ${akhir.join(", ") || "tidak ada"} | pilihan bersyarat: ${jumlahBersyarat} | simpul melepas barang: ${jumlahLepas} | kalimat kedatangan: ${jumlahKedatangan} | bukti terpakai: ${semuaBukti.length - buktiMenganggur.length}/${semuaBukti.length}`,
 );
 if (galat.length) {
   console.error(`\nGAGAL: ${galat.length} masalah`);
