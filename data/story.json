@@ -545,6 +545,44 @@
           "teks": "Ikuti Ki Rangga ke gapura utara",
           "next": "b4d"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b3aa",
+          "teks": "Kain putih masih di tanganmu, dan belum ada yang bisa menjelaskannya."
+        },
+        {
+          "dari": "b3ab",
+          "teks": "Kayu ukiran itu kamu simpan, meski belum tahu siapa pemiliknya."
+        },
+        {
+          "dari": "b3ac",
+          "teks": "Kunci yang dipinjamkan itu masih menyisakan pertanyaan."
+        },
+        {
+          "dari": "b3ba",
+          "teks": "Nama lembar yang hilang sudah kamu catat di kepala."
+        },
+        {
+          "dari": "b3bb",
+          "teks": "Abdi tadi menyebut perempuan itu, tetapi belum menyebut namanya."
+        },
+        {
+          "dari": "b3bc",
+          "teks": "Bara dupa di tempat itu masih terasa hangat di ujung jarimu."
+        },
+        {
+          "dari": "b3ca",
+          "teks": "Kendi minyak melati kamu bawa serta, wanginya menempel di kain."
+        },
+        {
+          "dari": "b3cb",
+          "teks": "Kain di bawah kursi sudah kamu periksa, dan nodanya belum kering."
+        },
+        {
+          "dari": "b3cc",
+          "teks": "Ukiran naga itu kamu bawa, tersembunyi di balik kain."
+        }
       ]
     },
     "b4b": {
@@ -585,6 +623,44 @@
           "id": "C",
           "teks": "Suruh Arya Wira menjaga ujung gang",
           "next": "b5a"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b3aa",
+          "teks": "Bekas sandal kecil itu membawamu menjauh dari paseban."
+        },
+        {
+          "dari": "b3ab",
+          "teks": "Orang di tikungan lolos, tetapi arah larinya tertinggal jelas."
+        },
+        {
+          "dari": "b3ac",
+          "teks": "Nama perempuan itu belum keluar dari mulut Ki Rangga."
+        },
+        {
+          "dari": "b3ba",
+          "teks": "Kain putih dari peti itu kamu bawa untuk dicari asalnya."
+        },
+        {
+          "dari": "b3bb",
+          "teks": "Arya Wira menunduk setelah kamu desak, lalu berjalan di belakangmu."
+        },
+        {
+          "dari": "b3bc",
+          "teks": "Uang tembaga baru itu membawamu ke arah pasar."
+        },
+        {
+          "dari": "b3ca",
+          "teks": "Kendi minyak melati menuntunmu ke penjualnya."
+        },
+        {
+          "dari": "b3cb",
+          "teks": "Pemakai pelita kedua masih gelap, tetapi minyaknya punya penjual."
+        },
+        {
+          "dari": "b3cc",
+          "teks": "Kain itu kamu sembunyikan, dan langkahmu susul lewat pasar."
         }
       ]
     },
@@ -630,6 +706,44 @@
           "teks": "Kejar Ni Larasati ke gapura utara",
           "next": "b4d"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b3aa",
+          "teks": "Kain putih itu membawamu langsung kepada Ni Larasati."
+        },
+        {
+          "dari": "b3ab",
+          "teks": "Lilin merah itu meninggalkan bekas, dan jawabannya ada pada Ni Larasati."
+        },
+        {
+          "dari": "b3ac",
+          "teks": "Ki Rangga berdiri di pintu, sementara kamu mengikuti Ni Larasati."
+        },
+        {
+          "dari": "b3ba",
+          "teks": "Arya Wira keluar tanpa bertanya, dan kotak kayu itu terbuka di depanmu."
+        },
+        {
+          "dari": "b3bb",
+          "teks": "Pertanyaanmu soal Ni Larasati membuat Arya Wira terdiam."
+        },
+        {
+          "dari": "b3bc",
+          "teks": "Abdi tadi menyebut minyak melati, dan nama itu membawamu kepada Ni Larasati."
+        },
+        {
+          "dari": "b3ca",
+          "teks": "Isi kotak kayu itu ternyata lebih banyak dari yang ia sebut."
+        },
+        {
+          "dari": "b3cb",
+          "teks": "Gambar pataka kamu bawa, dan Ni Larasati tidak menyangka."
+        },
+        {
+          "dari": "b3cc",
+          "teks": "Kamu menjawab tuduhannya dengan tenang, dan ia tidak menyangka."
+        }
       ]
     },
     "b4d": {
@@ -666,6 +780,16 @@
           "id": "C",
           "teks": "Ikuti Ni Larasati setelah Ki Rangga pergi",
           "next": "b5f"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4a",
+          "teks": "Langkah Ki Rangga cepat, dan kamu mengikutinya dari belakang."
+        },
+        {
+          "dari": "b4c",
+          "teks": "Ni Larasati berjalan cepat ke utara, dan kamu tidak melepaskannya."
         }
       ]
     },
@@ -708,6 +832,20 @@
           "teks": "Cari siapa yang memesan ukiran",
           "next": "b6c"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4a",
+          "teks": "Dari atap, kamu turun lagi ke bale catatan dengan petunjuk baru."
+        },
+        {
+          "dari": "b4b",
+          "teks": "Arya Wira tetap di ujung gang, dan kamu kembali ke bale catatan sendirian."
+        },
+        {
+          "dari": "b4c",
+          "teks": "Kotak itu dibuka lagi, dan isinya menuntunmu kembali ke bale catatan."
+        }
       ]
     },
     "b5b": {
@@ -747,6 +885,20 @@
           "id": "C",
           "teks": "Minta tukang itu ikut ke Trowulan",
           "next": "b6b"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4a",
+          "teks": "Peti kecil kedua itu kosong kecuali serbuk kayu, dan baunya menuntun ke luar tembok."
+        },
+        {
+          "dari": "b4b",
+          "teks": "Penjual kain putih di pasar menyebut seorang tukang ukir di luar tembok."
+        },
+        {
+          "dari": "b4c",
+          "teks": "Lumpur merah di tangga itu ternyata lumpur dari jalan ke tembok utara."
         }
       ]
     },
@@ -788,6 +940,20 @@
           "teks": "Cari tempat penyeberangan lain di hilir",
           "next": "b6a"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4a",
+          "teks": "Ki Rangga menjawab ragu, dan jawabannya membawamu ke tepi sungai utara."
+        },
+        {
+          "dari": "b4b",
+          "teks": "Ceper dupa di tanah masih hangat, dan abunya mengarah ke sungai."
+        },
+        {
+          "dari": "b4c",
+          "teks": "Ni Larasati masuk ke bale catatan, tetapi jejak lumpurnya berbelok ke sungai utara."
+        }
       ]
     },
     "b5d": {
@@ -824,6 +990,12 @@
           "id": "C",
           "teks": "Minta dia berhenti melindungi ayahnya",
           "next": "b6e"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4d",
+          "teks": "Kamu menahan napas di balik tembok, dan kata ayah itu masih tergantung."
         }
       ]
     },
@@ -862,6 +1034,16 @@
           "teks": "Diamkan dan awasi keduanya",
           "next": "b6f"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4d",
+          "teks": "Kamu melangkah keluar dari balik tembok, dan keduanya terdiam."
+        },
+        {
+          "dari": "b5d",
+          "teks": "Ni Larasati berkata Arya Wira tahu sejak awal, dan Arya Wira tak lama kemudian datang."
+        }
       ]
     },
     "b5f": {
@@ -898,6 +1080,12 @@
           "id": "C",
           "teks": "Bawa dia ke paseban sekarang",
           "next": "b6d"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b4d",
+          "teks": "Ki Rangga pergi dengan langkah pendek, dan kamu mengikuti Ni Larasati."
         }
       ]
     },
@@ -939,6 +1127,20 @@
           "teks": "Bawa salinan itu ke paseban sekarang",
           "next": "b7c"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b5a",
+          "teks": "Salinan catatan itu kamu bawa, dan aksaranya bukan tulisan juru tulis."
+        },
+        {
+          "dari": "b5b",
+          "teks": "Sisa kayu dan ukiran di bengkel itu menunjukkan pola yang sama."
+        },
+        {
+          "dari": "b5c",
+          "teks": "Perjalanan ke hilir tidak sia-sia; sebuah salinan basah menuntunmu kembali ke bale catatan."
+        }
       ]
     },
     "b6b": {
@@ -978,6 +1180,20 @@
           "id": "C",
           "teks": "Pasang penjagaan diam-diam di gudang",
           "next": "b7c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b5a",
+          "teks": "Ukiran dari ruang rahasia itu kamu bawa untuk dibandingkan."
+        },
+        {
+          "dari": "b5b",
+          "teks": "Tukang ukir itu mengikuti langkahmu sampai ke Trowulan."
+        },
+        {
+          "dari": "b5c",
+          "teks": "Perahu kosong itu kamu periksa sampai ke dasar papan."
         }
       ]
     },
@@ -1019,6 +1235,20 @@
           "teks": "Ikuti siapa yang memadamkan pelita",
           "next": "b7b"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b5a",
+          "teks": "Pesanan ukiran itu tercatat, dan jejaknya berujung pada uang bale catatan."
+        },
+        {
+          "dari": "b5b",
+          "teks": "Ciri-ciri perempuan itu cocok dengan seorang pegawai bale catatan."
+        },
+        {
+          "dari": "b5c",
+          "teks": "Juru tambang menyebut arah hilir, tetapi jejak uangnya balik ke Trowulan."
+        }
       ]
     },
     "b6d": {
@@ -1056,6 +1286,20 @@
           "id": "C",
           "teks": "Susul Arya Wira ke gapura",
           "next": "b7c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b5d",
+          "teks": "Janji itu terucap pelan, dan sejak saat itu kamu membawa beban baru."
+        },
+        {
+          "dari": "b5e",
+          "teks": "Arya Wira memilih diam, dan janji yang baru kamu ucapkan terasa lebih berat."
+        },
+        {
+          "dari": "b5f",
+          "teks": "Kamu membawa Ni Larasati ke paseban, dan di sana ia meminta satu hal lagi."
         }
       ]
     },
@@ -1096,6 +1340,20 @@
           "next": "b7c",
           "nyawa": -1
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b5d",
+          "teks": "Ni Larasati tidak mau berhenti melindungi ayahnya, lalu menyebut peti kecil kedua."
+        },
+        {
+          "dari": "b5e",
+          "teks": "Arya Wira akhirnya mengaku apa yang ia lihat, lalu menyebut nama peti."
+        },
+        {
+          "dari": "b5f",
+          "teks": "Kamu menolak syaratnya, dan ia menuntunmu ke peti kecil yang terkunci."
+        }
       ]
     },
     "b6f": {
@@ -1132,6 +1390,16 @@
           "id": "C",
           "teks": "Kejar Ni Larasati ke bale catatan",
           "next": "b7c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b5e",
+          "teks": "Kamu memilih diam, dan Arya Wira mengira urusan sudah selesai."
+        },
+        {
+          "dari": "b5f",
+          "teks": "Kamu menerima syarat Ni Larasati, dan ia menutup lontarnya terlalu cepat."
         }
       ]
     },

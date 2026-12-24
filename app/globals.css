@@ -464,6 +464,15 @@ button {
   outline-offset: 6px;
 }
 
+.kedatangan {
+  margin-top: 14px;
+  padding-left: 12px;
+  border-left: 2px solid rgba(182, 145, 63, 0.7);
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--tinta-lembut);
+}
+
 .cerita {
   margin-top: 18px;
   font-size: 1.03rem;

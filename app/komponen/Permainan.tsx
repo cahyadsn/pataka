@@ -13,6 +13,7 @@ import {
   ambilNode,
   gabungBarang,
   hitungNyawa,
+  kalimatKedatangan,
   kekuranganSyarat,
   penuhiSyarat,
   salinStatus,
@@ -37,6 +38,7 @@ type Langkah = {
   nodeId: string | null;
   node: BabNode;
   riwayat: RiwayatButir[];
+  asal?: string | null;
 };
 
 type Simpanan = {
@@ -46,6 +48,7 @@ type Simpanan = {
   riwayat: RiwayatButir[];
   akhir: Akhir | null;
   sebelum?: Langkah[];
+  asal?: string | null;
 };
 
 const KUNCI_SIMPAN = "pataka-naga-amawabhumi-v1";
@@ -106,6 +109,7 @@ function salinNode(node: BabNode): BabNode {
     cerita: node.cerita,
     ceritaRendah: node.ceritaRendah,
     kalimatBukti: node.kalimatBukti?.map((k) => ({ barang: [...k.barang], teks: k.teks })),
+    kedatangan: node.kedatangan?.map((k) => ({ dari: k.dari, teks: k.teks })),
     status: salinStatus(node.status),
     pilihan: node.pilihan.map((p) => ({
       ...p,
@@ -162,6 +166,7 @@ function rapikanLangkah(mentah: unknown): Langkah[] {
         nodeId,
         node: salinan,
         riwayat: Array.isArray(x.riwayat) ? x.riwayat : [],
+        asal: typeof x.asal === "string" && ID_SIMPUL.has(x.asal) ? x.asal : null,
       });
     } catch {
       // butir rusak: lewati
@@ -175,6 +180,7 @@ export default function Permainan() {
   const [node, setNode] = useState<BabNode | null>(null);
   const [nodeId, setNodeId] = useState<string | null>(null);
   const [riwayat, setRiwayat] = useState<RiwayatButir[]>([]);
+  const [asalId, setAsalId] = useState<string | null>(null);
   const [sebelum, setSebelum] = useState<Langkah[]>([]);
   const [akhir, setAkhir] = useState<Akhir | null>(null);
   const [bukaRiwayat, setBukaRiwayat] = useState(false);
@@ -213,6 +219,7 @@ export default function Permainan() {
       setNodeId(simpan.nodeId);
       setRiwayat(Array.isArray(simpan.riwayat) ? simpan.riwayat : []);
       setSebelum(rapikanLangkah(simpan.sebelum));
+      setAsalId(typeof simpan.asal === "string" && ID_SIMPUL.has(simpan.asal) ? simpan.asal : null);
 
       // Node akhir (pilihan kosong) selalu membuka layar penutup.
       if (simpul.pilihan.length === 0) {
@@ -264,8 +271,9 @@ export default function Permainan() {
       riwayat,
       akhir: tahap === "akhir" ? akhir : null,
       sebelum,
+      asal: asalId,
     });
-  }, [siap, tahap, node, nodeId, riwayat, akhir, sebelum, simpan]);
+  }, [siap, tahap, node, nodeId, riwayat, akhir, sebelum, simpan, asalId]);
 
   useEffect(() => {
     return () => {
@@ -298,6 +306,7 @@ export default function Permainan() {
     simpan(null);
     setNode(salinNode(awal));
     setNodeId(NODE_AWAL);
+    setAsalId(null);
     setRiwayat([]);
     setSebelum([]);
     setAkhir(null);
@@ -321,9 +330,10 @@ export default function Permainan() {
     salinanBerikut.status.nyawa = hitungNyawa(node.status.nyawa, berikut, p);
     salinanBerikut.status.barang = gabungBarang(node.status.barang, berikut);
 
-    setSebelum((lama) => [...lama, { nodeId, node: salinNode(node), riwayat }]);
+    setSebelum((lama) => [...lama, { nodeId, node: salinNode(node), riwayat, asal: asalId ?? null }]);
     setNode(salinanBerikut);
     setNodeId(p.next);
+    setAsalId(nodeId);
     tandaiKunjungan(p.next);
     setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
 
@@ -344,6 +354,7 @@ export default function Permainan() {
     setSebelum(sebelum.slice(0, -1));
     setNode(salinNode(terakhir.node));
     setNodeId(terakhir.nodeId);
+    setAsalId(terakhir.asal ?? null);
     setRiwayat(terakhir.riwayat);
     setAkhir(null);
     setTahap("cerita");
@@ -468,6 +479,7 @@ export default function Permainan() {
   }
 
   const { status } = node;
+  const pembukaAsal = kalimatKedatangan(node, asalId);
 
   if (tahap === "gagal") {
     return (
@@ -743,6 +755,7 @@ export default function Permainan() {
           <h2 className="judul-bab" ref={judulRef} tabIndex={-1}>
             {node.judul}
           </h2>
+          {pembukaAsal ? <p className="kedatangan">{pembukaAsal}</p> : null}
           <p className="cerita">
             {susunCerita(node, status.barang, status.nyawa <= 2)}
           </p>

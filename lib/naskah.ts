@@ -24,6 +24,13 @@ export type KalimatBukti = {
   teks: string;
 };
 
+export type Kedatangan = {
+  /** Id simpul asal pemain. */
+  dari: string;
+  /** Kalimat pembuka yang tampil saat pemain datang dari simpul itu. */
+  teks: string;
+};
+
 export type BabNode = {
   bab: number;
   judul: string;
@@ -32,6 +39,8 @@ export type BabNode = {
   ceritaRendah?: string;
   /** Kalimat tambahan yang mengisi penanda {bukti} sesuai barang yang dibawa. */
   kalimatBukti?: KalimatBukti[];
+  /** Kalimat pembuka berbeda menurut simpul asal pemain. */
+  kedatangan?: Kedatangan[];
   status: Status;
   pilihan: Pilihan[];
   /** Petunjuk bab dan pilihan untuk simpul akhir yang belum ditemukan. */
@@ -111,6 +120,15 @@ export function penuhiSyarat(barang: string[], syarat?: string[]): boolean {
 
 export function kekuranganSyarat(barang: string[], syarat?: string[]): string[] {
   return (syarat ?? []).filter((s) => !barang.includes(s));
+}
+
+/** Kalimat pembuka untuk simpul ini bila pemain datang dari simpul `dari`. */
+export function kalimatKedatangan(
+  node: BabNode,
+  dari: string | null | undefined,
+): string | null {
+  if (!dari) return null;
+  return node.kedatangan?.find((k) => k.dari === dari)?.teks ?? null;
 }
 
 /** Susun teks cerita: pakai versi nyawa rendah, lalu isi {bukti} dengan kalimat yang cocok. */
