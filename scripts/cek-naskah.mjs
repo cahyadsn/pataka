@@ -72,6 +72,21 @@ for (const id of semua) {
   });
 }
 
+// Bab 3 dan bab 7: tiap pilihan dalam satu simpul harus menuju simpul berbeda,
+// agar pilihan punya akibat dan tidak ada pilihan hiasan.
+const BAB_BERAKIBAT = [3, 7];
+for (const id of semua) {
+  if (!BAB_BERAKIBAT.includes(nodes[id]?.bab)) continue;
+  const pilihan = pilihanDari(id);
+  if (pilihan.length < 2) continue;
+  const tujuan = pilihan.map((p) => p?.next);
+  if (new Set(tujuan).size < pilihan.length) {
+    gagal(
+      `simpul "${id}" (bab ${nodes[id].bab}): semua pilihan harus menuju simpul yang berbeda`,
+    );
+  }
+}
+
 // Biaya nyawa, syarat bukti, teks pengganti, dan barang yang lepas.
 for (const id of semua) {
   const node = nodes[id];

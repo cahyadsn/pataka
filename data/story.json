@@ -173,18 +173,18 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Ambil kain putih dari air",
+          "teks": "Ambil kain putih, lalu periksa tangga bale catatan",
           "next": "b4a"
         },
         {
           "id": "B",
-          "teks": "Ikuti jalan utara ke bale catatan",
-          "next": "b4a"
+          "teks": "Ikuti bekas sandal kecil ke gang di belakang pasar",
+          "next": "b4b"
         },
         {
           "id": "C",
-          "teks": "Tanya anak itu soal wajah perempuan",
-          "next": "b4a"
+          "teks": "Bawa kain putih itu kepada Ni Larasati",
+          "next": "b4c"
         }
       ]
     },
@@ -211,19 +211,19 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Hadang orang di tikungan dinding",
-          "next": "b4a",
+          "teks": "Hadang orang di tikungan, lalu kejar ke gang pasar",
+          "next": "b4b",
           "nyawa": -1
         },
         {
           "id": "B",
-          "teks": "Simpan kayu ukiran sebagai bukti",
+          "teks": "Simpan kayu ukiran, lalu periksa tangga bale catatan",
           "next": "b4a"
         },
         {
           "id": "C",
-          "teks": "Cari siapa yang memakai lilin merah",
-          "next": "b4a"
+          "teks": "Cari siapa yang memakai lilin merah, lalu temui Ni Larasati",
+          "next": "b4c"
         }
       ]
     },
@@ -251,18 +251,18 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Minta Ki Rangga menyebut namanya",
-          "next": "b4a"
-        },
-        {
-          "id": "B",
           "teks": "Periksa meja paseban tempat kunci ditinggal",
           "next": "b4a"
         },
         {
+          "id": "B",
+          "teks": "Minta Ki Rangga menyebut nama perempuan itu, lalu cari jejaknya di pasar",
+          "next": "b4b"
+        },
+        {
           "id": "C",
-          "teks": "Suruh Ki Rangga diam dan jaga pintu",
-          "next": "b4a"
+          "teks": "Suruh Ki Rangga jaga pintu, lalu ikuti Ni Larasati",
+          "next": "b4c"
         }
       ]
     },
@@ -290,18 +290,18 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Tanya lembar mana yang hilang",
-          "next": "b4b"
+          "teks": "Tanya lembar mana yang hilang, lalu periksa tangga bale",
+          "next": "b4a"
         },
         {
           "id": "B",
-          "teks": "Periksa sandal Ni Larasati",
+          "teks": "Bawa kain putih dari peti, lalu cari asalnya di pasar",
           "next": "b4b"
         },
         {
           "id": "C",
-          "teks": "Minta Arya Wira keluar dulu",
-          "next": "b4b"
+          "teks": "Minta Arya Wira keluar, lalu periksa kotak kayu Ni Larasati",
+          "next": "b4c"
         }
       ]
     },
@@ -329,18 +329,18 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Desak Arya Wira menyebut namanya",
-          "next": "b4b"
+          "teks": "Cari abdi yang melihat perempuan itu di tangga bale",
+          "next": "b4a"
         },
         {
           "id": "B",
-          "teks": "Cari abdi yang melihat perempuan itu",
+          "teks": "Desak Arya Wira, lalu telusuri gang di belakang pasar",
           "next": "b4b"
         },
         {
           "id": "C",
-          "teks": "Tanya Arya Wira di mana kuncinya disimpan",
-          "next": "b4b"
+          "teks": "Tanya Arya Wira soal Ni Larasati, lalu temui dia",
+          "next": "b4c"
         }
       ]
     },
@@ -368,17 +368,17 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Cari abdi yang tahu pemakai minyak melati",
-          "next": "b4b"
+          "teks": "Cari abdi yang tahu pemakai minyak melati, lalu temui Ni Larasati",
+          "next": "b4c"
         },
         {
           "id": "B",
-          "teks": "Periksa tempat bara dupa itu",
-          "next": "b4b"
+          "teks": "Periksa tempat bara dupa, lalu ke tangga bale catatan",
+          "next": "b4a"
         },
         {
           "id": "C",
-          "teks": "Kembali ke gudang dengan catatan ini",
+          "teks": "Ikuti jejak uang tembaga baru ke gang di belakang pasar",
           "next": "b4b"
         }
       ]
@@ -412,13 +412,13 @@
         },
         {
           "id": "B",
-          "teks": "Minta abdi tua menunjukkan kendinya",
-          "next": "b4c"
+          "teks": "Minta abdi tua menunjukkan kendi, lalu bawa ke bale catatan",
+          "next": "b4a"
         },
         {
           "id": "C",
-          "teks": "Periksa noda tinta di jarinya",
-          "next": "b4c"
+          "teks": "Cari penjual minyak melati di gang belakang pasar",
+          "next": "b4b"
         }
       ]
     },
@@ -447,18 +447,18 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Ambil gambar pataka itu",
+          "teks": "Ambil gambar pataka itu, lalu tanya Ni Larasati",
           "next": "b4c"
         },
         {
           "id": "B",
-          "teks": "Tanya siapa yang memakai pelita kedua",
-          "next": "b4c"
+          "teks": "Tanya siapa pemakai pelita kedua, lalu cari minyaknya di pasar",
+          "next": "b4b"
         },
         {
           "id": "C",
-          "teks": "Periksa kain di bawah kursi",
-          "next": "b4c"
+          "teks": "Periksa kain di bawah kursi, lalu ke tangga bale",
+          "next": "b4a"
         }
       ]
     },
@@ -491,13 +491,13 @@
         },
         {
           "id": "B",
-          "teks": "Diam dan sembunyikan kain",
-          "next": "b4c"
+          "teks": "Diam dan sembunyikan kain, lalu susul lewat pasar",
+          "next": "b4b"
         },
         {
           "id": "C",
-          "teks": "Ambil ukiran naga sebagai bukti",
-          "next": "b4c"
+          "teks": "Ambil ukiran naga sebagai bukti, lalu ke tangga bale",
+          "next": "b4a"
         }
       ]
     },
@@ -550,7 +550,7 @@
     "b4b": {
       "bab": 4,
       "judul": "Gang di Belakang Pasar",
-      "cerita": "Arya Wira membawamu ke gang di belakang pasar. Penjual minyak melati masih membuka lapaknya. Ia ingat seorang perempuan bertangan halus yang membeli minyak melati, garam kasar, dan serbuk cendana. Katanya, perempuan itu membayar dengan uang tembaga yang masih baru dan bilang barangnya dipakai untuk menutup bau. Di pagar bambu tersangkut sobekan kain putih. Di tanah, ceper tembaga bekas membakar dupa masih hangat. Arya Wira berdiri di ujung gang, dan untuk pertama kali ia tidak mau menatapmu. Katanya, ia menjaga ujung gang, bukan menjaga nama seseorang.",
+      "cerita": "Kamu menyusuri gang di belakang pasar, dan Arya Wira menyusul di sampingmu. Penjual minyak melati masih membuka lapaknya. Ia ingat seorang perempuan bertangan halus yang membeli minyak melati, garam kasar, dan serbuk cendana. Katanya, perempuan itu membayar dengan uang tembaga yang masih baru dan bilang barangnya dipakai untuk menutup bau. Di pagar bambu tersangkut sobekan kain putih. Di tanah, ceper tembaga bekas membakar dupa masih hangat. Arya Wira berdiri di ujung gang, dan untuk pertama kali ia tidak mau menatapmu. Katanya, ia menjaga ujung gang, bukan menjaga nama seseorang.",
       "status": {
         "nyawa": 5,
         "petunjuk": [
@@ -1195,17 +1195,17 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Periksa gudang kain di belakang bale catatan",
-          "next": "b8"
+          "teks": "Siapkan jebakan di gudang pusaka malam ini",
+          "next": "b9a"
         },
         {
           "id": "B",
-          "teks": "Pasang penjagaan di bale catatan malam ini",
-          "next": "b8"
+          "teks": "Bongkar temuan di depan para pembesar malam ini",
+          "next": "b9b"
         },
         {
           "id": "C",
-          "teks": "Minta Arya Wira mengawasi rumah juru tulis",
+          "teks": "Tunggu fajar, lalu pilih jalanmu",
           "next": "b8"
         }
       ]
@@ -1237,17 +1237,17 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Buka peti sekarang juga",
-          "next": "b8"
+          "teks": "Bawa peti itu ke paseban dan buka di depan pembesar",
+          "next": "b9b"
         },
         {
           "id": "B",
-          "teks": "Keluar dan kejar yang menjauh",
-          "next": "b8"
+          "teks": "Keluar dan kejar yang menjauh ke tepi sungai",
+          "next": "b9c"
         },
         {
           "id": "C",
-          "teks": "Tinggalkan peti, jaga dari jauh",
+          "teks": "Tinggalkan peti, jaga dari jauh sampai fajar",
           "next": "b8"
         }
       ]
@@ -1280,17 +1280,17 @@
         {
           "id": "A",
           "teks": "Siapkan jebakan di gudang pusaka",
-          "next": "b8"
+          "next": "b9a"
         },
         {
           "id": "B",
           "teks": "Bongkar semuanya di depan pembesar",
-          "next": "b8"
+          "next": "b9b"
         },
         {
           "id": "C",
           "teks": "Susul ke tepi sungai sebelum fajar",
-          "next": "b8"
+          "next": "b9c"
         }
       ]
     },
