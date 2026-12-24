@@ -48,7 +48,7 @@ npm run cek-naskah
 - Panel **Fakta sejarah & istilah**: dibuka dari halaman pembuka, kepala permainan, dan layar penutup. Isinya fakta sejarah Trowulan dan Majapahit, arti istilah yang dipakai dalam cerita, serta tautan referensi dan data. Fokus papan ketik terkunci di dalam panel, tombol Escape menutup panel, dan fokus kembali ke tombol yang membuka panel.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
-- Tombol **Kembali satu langkah** di layar permainan untuk membatalkan pilihan terakhir. Tombol nonaktif saat belum ada pilihan.
+- Tombol **Kembali satu langkah** di layar permainan dan layar akhir untuk membatalkan pilihan terakhir. Tombol nonaktif saat belum ada pilihan.
 - Tombol **Ulangi dari awal**.
 - 21 akhir berbeda. Di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**. Di bab 15: **Meterai di Depan Raja**, **Saksi di Balik Tirai**, **Naga di Rumah Pembesar**, **Lontar untuk Sebuah Kebebasan**, **Darah di Halaman Paseban**, dan **Api di Bale Catatan**.
 - Bab 13 sampai 15 adalah lanjutan perkara: persekutuan Adipati Raka Praba, surat bermeterai naga untuk Arya Wira, dan pengkhianatan yang mengikat sumpah, cinta, dan jabatan. Pintu masuknya ada di tiga simpul bab 11. Jalur lama ke bab 12 tetap utuh.
