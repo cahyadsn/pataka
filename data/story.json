@@ -178,7 +178,7 @@
         },
         {
           "id": "B",
-          "teks": "Tanya anak itu, lalu susuri gang di belakang pasar",
+          "teks": "Ikuti bekas sandal kecil ke gang di belakang pasar",
           "next": "b4b"
         },
         {
@@ -256,7 +256,7 @@
         },
         {
           "id": "B",
-          "teks": "Minta Ki Rangga menyebut nama perempuan itu, lalu susuri pasar",
+          "teks": "Minta Ki Rangga menyebut nama perempuan itu, lalu cari jejaknya di pasar",
           "next": "b4b"
         },
         {
@@ -295,7 +295,7 @@
         },
         {
           "id": "B",
-          "teks": "Periksa sandal Ni Larasati, lalu telusuri lumpur ke pasar",
+          "teks": "Bawa kain putih dari peti, lalu cari asalnya di pasar",
           "next": "b4b"
         },
         {
@@ -339,7 +339,7 @@
         },
         {
           "id": "C",
-          "teks": "Tanya Arya Wira soal kotak kayu Ni Larasati",
+          "teks": "Tanya Arya Wira soal Ni Larasati, lalu temui dia",
           "next": "b4c"
         }
       ]
@@ -378,7 +378,7 @@
         },
         {
           "id": "C",
-          "teks": "Ikuti jejak pembeli dupa ke gang di belakang pasar",
+          "teks": "Ikuti jejak uang tembaga baru ke gang di belakang pasar",
           "next": "b4b"
         }
       ]
@@ -452,7 +452,7 @@
         },
         {
           "id": "B",
-          "teks": "Tanya siapa yang memakai pelita kedua, lalu susuri pasar",
+          "teks": "Tanya siapa pemakai pelita kedua, lalu cari minyaknya di pasar",
           "next": "b4b"
         },
         {
@@ -1167,12 +1167,12 @@
         },
         {
           "id": "B",
-          "teks": "Bongkar temuan di depan para pembesar pagi ini",
+          "teks": "Bongkar temuan di depan para pembesar malam ini",
           "next": "b9b"
         },
         {
           "id": "C",
-          "teks": "Minta Arya Wira mengawasi rumah juru tulis, lalu tunggu fajar",
+          "teks": "Tunggu fajar, lalu pilih jalanmu",
           "next": "b8"
         }
       ]
@@ -1202,14 +1202,13 @@
       "pilihan": [
         {
           "id": "A",
-          "teks": "Buka peti itu dan bawa isinya ke paseban",
+          "teks": "Bawa peti itu ke paseban dan buka di depan pembesar",
           "next": "b9b"
         },
         {
           "id": "B",
           "teks": "Keluar dan kejar yang menjauh ke tepi sungai",
-          "next": "b9c",
-          "nyawa": -1
+          "next": "b9c"
         },
         {
           "id": "C",
