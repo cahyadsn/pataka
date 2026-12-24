@@ -1038,7 +1038,7 @@
       "kedatangan": [
         {
           "dari": "b4d",
-          "teks": "Kamu melangkah keluar dari balik tembok, dan keduanya terdiam."
+          "teks": "Kamu melangkah keluar dari balik tembok, dan Ki Rangga serta Ni Larasati terdiam. Kamu lalu mencari Arya Wira."
         },
         {
           "dari": "b5d",
@@ -1295,7 +1295,7 @@
         },
         {
           "dari": "b5e",
-          "teks": "Arya Wira memilih diam, dan janji yang baru kamu ucapkan terasa lebih berat."
+          "teks": "Arya Wira memilih tugasnya. Kamu menemui Ni Larasati, dan janji pun terucap: nama Ki Rangga tidak akan ditulis."
         },
         {
           "dari": "b5f",
@@ -1476,6 +1476,32 @@
           "teks": "Tunggu fajar, lalu pilih jalanmu",
           "next": "b8"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b6a",
+          "teks": "Tanda pada salinan cocok dengan lontar pengeluaran, dan kamu membawanya ke paseban."
+        },
+        {
+          "dari": "b6b",
+          "teks": "Ukuran dan berat tiruan sudah kamu catat sebagai bukti."
+        },
+        {
+          "dari": "b6c",
+          "teks": "Empat baris yang dihapus sudah kamu salin rapi."
+        },
+        {
+          "dari": "b6d",
+          "teks": "Jawaban soal gembok sudah kamu kantongi."
+        },
+        {
+          "dari": "b6e",
+          "teks": "Dua surat itu kamu simpan, dan isinya siap kamu bacakan."
+        },
+        {
+          "dari": "b6f",
+          "teks": "Ki Rangga akhirnya bicara setelah kamu desak."
+        }
       ]
     },
     "b7b": {
@@ -1517,6 +1543,32 @@
           "id": "C",
           "teks": "Tinggalkan peti, jaga dari jauh sampai fajar",
           "next": "b8"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b6a",
+          "teks": "Nama peminjam lontar itu membawamu ke gudang kain."
+        },
+        {
+          "dari": "b6b",
+          "teks": "Kamu datang ke gudang kain saat malam mulai dingin."
+        },
+        {
+          "dari": "b6c",
+          "teks": "Orang yang memadamkan pelita itu berjalan ke gudang kain."
+        },
+        {
+          "dari": "b6d",
+          "teks": "Sebelum fajar, kamu menyelinap ke gudang kain."
+        },
+        {
+          "dari": "b6e",
+          "teks": "Surat sudah kamu kembalikan ke peti, lalu bau dupa membawamu pergi."
+        },
+        {
+          "dari": "b6f",
+          "teks": "Arya Wira berjalan cepat, dan kamu mengikutinya sampai gudang kain."
         }
       ]
     },
@@ -1560,6 +1612,32 @@
           "teks": "Susul ke tepi sungai sebelum fajar",
           "next": "b9c"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b6a",
+          "teks": "Salinan catatan itu kamu bawa langsung ke paseban."
+        },
+        {
+          "dari": "b6b",
+          "teks": "Penjagaan di gudang sudah kamu pasang, lalu kamu dipanggil ke paseban."
+        },
+        {
+          "dari": "b6c",
+          "teks": "Bendahara menyebut satu nama, dan kabarnya sampai ke paseban."
+        },
+        {
+          "dari": "b6d",
+          "teks": "Arya Wira meninggalkan gapura menuju paseban, dan kamu menyusulnya."
+        },
+        {
+          "dari": "b6e",
+          "teks": "Surat itu habis menjadi abu, dan keputusanmu menunggu di paseban."
+        },
+        {
+          "dari": "b6f",
+          "teks": "Ni Larasati masuk ke bale catatan, lalu paseban memanggilmu."
+        }
       ]
     },
     "b8": {
@@ -1597,6 +1675,16 @@
           "id": "C",
           "teks": "Susur sungai utara",
           "next": "b9c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b7a",
+          "teks": "Kamu memilih menunggu fajar di paseban."
+        },
+        {
+          "dari": "b7b",
+          "teks": "Peti itu kamu tinggalkan, dan kamu menjaga dari kejauhan sampai fajar."
         }
       ]
     },
@@ -1636,6 +1724,20 @@
           "id": "C",
           "teks": "Periksa buntalan kain yang ia bawa",
           "next": "b10c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b7a",
+          "teks": "Jebakan di gudang pusaka sudah terpasang sebelum tengah malam."
+        },
+        {
+          "dari": "b7c",
+          "teks": "Dengan dua malam tersisa, kamu memasang jebakan di gudang pusaka."
+        },
+        {
+          "dari": "b8",
+          "teks": "Pilihanmu jatuh pada jebakan di ceruk penyimpanan."
         }
       ]
     },
@@ -1732,6 +1834,24 @@
           ],
           "petunjukSyarat": "Ukiran tiruan didapat di bab 6 (Timbangan yang Terlalu Ringan atau Janji di Bawah Pohon Beringin); kain putih berminyak di bab 5 (Ruang di Balik Rak)."
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b7a",
+          "teks": "Malam itu juga kamu membongkar temuan di depan para pembesar."
+        },
+        {
+          "dari": "b7b",
+          "teks": "Peti kayu dari gudang kain itu kamu bawa ke paseban."
+        },
+        {
+          "dari": "b7c",
+          "teks": "Dengan dua malam tersisa, kamu memilih membongkar semuanya sekarang."
+        },
+        {
+          "dari": "b8",
+          "teks": "Sebelum fajar, kamu berdiri di paseban untuk membongkar temuan."
+        }
       ]
     },
     "b9c": {
@@ -1771,6 +1891,20 @@
           "id": "C",
           "teks": "Ikuti tepian dan potong jalan di tanjung",
           "next": "b10h"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b7b",
+          "teks": "Orang yang menjauh dari gudang itu lari ke tepi sungai."
+        },
+        {
+          "dari": "b7c",
+          "teks": "Suara Arya Wira soal perahu membawamu ke tepi sungai."
+        },
+        {
+          "dari": "b8",
+          "teks": "Kamu menyusuri sungai utara mengikuti perahu kecil itu."
         }
       ]
     },
@@ -2129,6 +2263,28 @@
           "teks": "Dengar dulu utusan Adipati Raka Praba",
           "next": "b13a"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b10a",
+          "teks": "Buntalan di pelukan Ni Larasati berhasil kamu rebut."
+        },
+        {
+          "dari": "b10b",
+          "teks": "Tawaran itu kamu tolak, lalu buntalan di meja kamu ambil."
+        },
+        {
+          "dari": "b10c",
+          "teks": "Peti di gudang kain kamu buka, dan pataka asli ada di dalamnya."
+        },
+        {
+          "dari": "b10d",
+          "teks": "Peti panjang itu kamu bawa ke paseban tanpa membukanya di jalan."
+        },
+        {
+          "dari": "b10h",
+          "teks": "Perahu itu kamu sergap di mulut tanjung, dan buntalannya kamu bawa ke paseban."
+        }
       ]
     },
     "b11b": {
@@ -2170,6 +2326,20 @@
           ],
           "petunjukSyarat": "Didapat di bab 6 (Uang Tembaga Baru)."
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b10a",
+          "teks": "Tawaran Ni Larasati kamu dengarkan tanpa memotong."
+        },
+        {
+          "dari": "b10b",
+          "teks": "Kamu membiarkan Ni Larasati menjelaskan sampai habis."
+        },
+        {
+          "dari": "b10e",
+          "teks": "Arya Wira menahan Ni Larasati, lalu membawanya menghadapmu."
+        }
       ]
     },
     "b11c": {
@@ -2204,7 +2374,25 @@
           "next": "b12d"
         }
       ],
-      "ceritaRendah": "Perahu di depan hampir mencapai kapal pedagang. Layar kapal sudah setengah terbuka, dan tali tambatannya dilepas satu per satu. Perahumu menghantam tonggak, dan air masuk ke lambung. Arya Wira menimba air dengan tangan kosong. Buntalan panjang itu masih di buritan perahu depan, dan air di antara dua perahu sangat gelap. Kamu menggigil, dan jari-jarimu hampir tidak bisa memegang dayung. Satu benturan lagi bisa menenggelamkan perahumu."
+      "ceritaRendah": "Perahu di depan hampir mencapai kapal pedagang. Layar kapal sudah setengah terbuka, dan tali tambatannya dilepas satu per satu. Perahumu menghantam tonggak, dan air masuk ke lambung. Arya Wira menimba air dengan tangan kosong. Buntalan panjang itu masih di buritan perahu depan, dan air di antara dua perahu sangat gelap. Kamu menggigil, dan jari-jarimu hampir tidak bisa memegang dayung. Satu benturan lagi bisa menenggelamkan perahumu.",
+      "kedatangan": [
+        {
+          "dari": "b10a",
+          "teks": "Ni Larasati lari ke perahu, dan kamu mengikutinya dari belakang."
+        },
+        {
+          "dari": "b10b",
+          "teks": "Kamu membiarkan Ni Larasati naik perahu, lalu membuntutinya."
+        },
+        {
+          "dari": "b10f",
+          "teks": "Arya Wira dan para bhayangkara menyusul perahu itu bersamamu."
+        },
+        {
+          "dari": "b10g",
+          "teks": "Perahu kecil itu kamu kejar sampai hampir menyentuh kapal pedagang."
+        }
+      ]
     },
     "b11d": {
       "bab": 11,
@@ -2236,6 +2424,20 @@
           "id": "B",
           "teks": "Ikuti diam-diam ke gudang",
           "next": "b12j"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b10c",
+          "teks": "Kaki tangan yang terdengar di tangga itu lari ke pasar."
+        },
+        {
+          "dari": "b10d",
+          "teks": "Jejak pemindah peti membawamu ke gang belakang pasar."
+        },
+        {
+          "dari": "b10e",
+          "teks": "Bayangan di balik pohon itu masuk ke gang belakang pasar."
         }
       ]
     },
@@ -2292,6 +2494,20 @@
           ],
           "petunjukSyarat": "Didapat di bab 10 (Perintah ke Gapura Selatan)."
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b10c",
+          "teks": "Catatan dari buntalan itu kamu bawa ke paseban."
+        },
+        {
+          "dari": "b10d",
+          "teks": "Laporan pemeriksaan gudang kain kamu sampaikan di paseban."
+        },
+        {
+          "dari": "b10f",
+          "teks": "Surat setengah jadi dari meja Ni Larasati kamu bawa ke paseban."
+        }
       ]
     },
     "b11f": {
@@ -2335,7 +2551,21 @@
           "petunjukSyarat": "Didapat di bab 10 (Perintah ke Gapura Selatan)."
         }
       ],
-      "ceritaRendah": "Di atas atap bale catatan, seseorang menurunkan buntalan kain lewat talang. Buntalan itu terlalu ringan untuk pataka asli; isinya catatan yang akan dibakar. Sebelum turun, orang itu menyebut tempat peti ditahan. Kamu terpeleset di anak tangga, dan bahumu terbentur. Hujan membuat talang licin. Arya Wira menahan lenganmu, lalu melepaskannya. Darah menetes dari pelipismu, dan lututmu sulit menahan berat badan. Satu langkah salah di atap basah ini bisa menjadi akhir."
+      "ceritaRendah": "Di atas atap bale catatan, seseorang menurunkan buntalan kain lewat talang. Buntalan itu terlalu ringan untuk pataka asli; isinya catatan yang akan dibakar. Sebelum turun, orang itu menyebut tempat peti ditahan. Kamu terpeleset di anak tangga, dan bahumu terbentur. Hujan membuat talang licin. Arya Wira menahan lenganmu, lalu melepaskannya. Darah menetes dari pelipismu, dan lututmu sulit menahan berat badan. Satu langkah salah di atap basah ini bisa menjadi akhir.",
+      "kedatangan": [
+        {
+          "dari": "b10e",
+          "teks": "Atap bale catatan yang bergeser membawamu naik ke talang."
+        },
+        {
+          "dari": "b10f",
+          "teks": "Kamu menunggu di atap bale catatan dengan sabar."
+        },
+        {
+          "dari": "b10h",
+          "teks": "Perahu yang tertahan di rantai kamu tinggalkan, lalu kamu naik ke atap."
+        }
+      ]
     },
     "b11g": {
       "bab": 11,
@@ -2414,6 +2644,16 @@
           ],
           "petunjukSyarat": "Didapat di bab 6 (Surat yang Tidak Pernah Dikirim)."
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b10g",
+          "teks": "Haluan kamu putar, dan rantai penjaga menutup mulut tanjung."
+        },
+        {
+          "dari": "b10h",
+          "teks": "Kamu menarik peti panjang dari buritan sebelum perahu berputar."
+        }
       ]
     },
     "b11i": {
@@ -2460,6 +2700,16 @@
           "teks": "Tunda pengakuan, periksa surat bermeterai naga",
           "next": "b13c"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b10a",
+          "teks": "Ki Rangga memanggil namamu, dan kamu mengikutinya ke paseban."
+        },
+        {
+          "dari": "b10b",
+          "teks": "Tawaran Ki Rangga di luar pintu membawamu kembali ke paseban."
+        }
       ]
     },
     "b12a": {
@@ -2484,7 +2734,17 @@
       },
       "pilihan": [],
       "petunjuk": "Coba bab 11: serahkan pataka dan pelaku ke pembesar, atau tunggu di bawah bale catatan dengan obor.",
-      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Pataka di Tangan\" (misalnya pilih \"Rebut buntalan di pelukannya\" di Tangan yang Gemetar, \"Buka peti di gudang kain\" di Buntalan Berisi Dua Benda, atau \"Sergap perahu sebelum berputar\" di Tanjung Ditutup), lalu pilih \"Serahkan pataka dan pelaku ke pembesar\". Atau masuk ke \"Atap Bale Catatan\" (misalnya pilih \"Periksa atap bale catatan yang bergeser\" di Kunci yang Tidak Pernah Kembali), lalu pilih \"Tunggu di bawah dengan obor\"."
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Pataka di Tangan\" (misalnya pilih \"Rebut buntalan di pelukannya\" di Tangan yang Gemetar, \"Buka peti di gudang kain\" di Buntalan Berisi Dua Benda, atau \"Sergap perahu sebelum berputar\" di Tanjung Ditutup), lalu pilih \"Serahkan pataka dan pelaku ke pembesar\". Atau masuk ke \"Atap Bale Catatan\" (misalnya pilih \"Periksa atap bale catatan yang bergeser\" di Kunci yang Tidak Pernah Kembali), lalu pilih \"Tunggu di bawah dengan obor\".",
+      "kedatangan": [
+        {
+          "dari": "b11a",
+          "teks": "Pataka asli dan pelakunya kamu serahkan di paseban."
+        },
+        {
+          "dari": "b11f",
+          "teks": "Dari atap kamu menunggu dengan obor, lalu turun membawa bukti."
+        }
+      ]
     },
     "b12b": {
       "bab": 12,
@@ -2555,7 +2815,21 @@
       },
       "pilihan": [],
       "petunjuk": "Coba bab 11: tabrak perahu, pegang tali tambatan, atau tarik peti dari air.",
-      "petunjukRinci": "Di bab 11, masuk ke \"Perahu di Hilir\", \"Arus Dingin\", atau \"Rantai di Muara\". Lalu pilih \"Tabrak perahu itu\" di Perahu di Hilir, \"Pegang tali tambatan\" di Arus Dingin, atau \"Coba tarik peti dari air\" di Rantai di Muara."
+      "petunjukRinci": "Di bab 11, masuk ke \"Perahu di Hilir\", \"Arus Dingin\", atau \"Rantai di Muara\". Lalu pilih \"Tabrak perahu itu\" di Perahu di Hilir, \"Pegang tali tambatan\" di Arus Dingin, atau \"Coba tarik peti dari air\" di Rantai di Muara.",
+      "kedatangan": [
+        {
+          "dari": "b11c",
+          "teks": "Perahu di depan kamu tabrak di tengah arus."
+        },
+        {
+          "dari": "b11g",
+          "teks": "Kamu memegang tali tambatan saat arus menarik perahu ke batu."
+        },
+        {
+          "dari": "b11h",
+          "teks": "Kamu mencoba menarik peti panjang dari air, tetapi tanganmu licin."
+        }
+      ]
     },
     "b12e": {
       "bab": 12,
@@ -2652,7 +2926,7 @@
     "b12g": {
       "bab": 12,
       "judul": "Tamat: Utang yang Terbayar",
-      "cerita": "Kamu mendengarkan alasan Ni Larasati sampai habis, lalu melepaskannya di tepi sungai. Ia menyerahkan pataka asli dari perahu dan pergi sebelum fajar. Utang keluarganya lunas dengan cara lain: pedagang di muara menerima salinan catatan pusaka sebagai jaminan. Keraton mendapat patakanya kembali, dan tidak ada yang bertanya siapa yang membawa salinan itu. Kamu tahu harga yang kamu bayar, dan kamu memilih tidak menghitungnya.",
+      "cerita": "Kamu mendengarkan alasan Ni Larasati sampai habis, lalu melepaskannya. Ia menyerahkan pataka asli dan pergi sebelum fajar. Utang keluarganya lunas dengan cara lain: pedagang di muara menerima salinan catatan pusaka sebagai jaminan. Keraton mendapat patakanya kembali, dan tidak ada yang bertanya siapa yang membawa salinan itu. Kamu tahu harga yang kamu bayar, dan kamu memilih tidak menghitungnya.",
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -2672,7 +2946,17 @@
       },
       "pilihan": [],
       "petunjuk": "Coba bab 11: dengarkan alasan utang Ni Larasati lalu lepaskan, atau lepaskan ketiganya dengan satu syarat.",
-      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Tawaran Terakhir\" dengan \"Dengarkan tawarannya\" di Tangan yang Gemetar, \"Dengarkan sampai habis\" di Tawaran di Bawah Pelita, atau \"Suruh Arya Wira menahan Ni Larasati\" di Kunci yang Tidak Pernah Kembali, lalu pilih \"Dengarkan alasan utangnya, lalu lepaskan\". Atau masuk ke \"Dua Nama di Satu Batu\" dengan \"Ikuti Ki Rangga yang memanggil namamu\" di Tangan yang Gemetar atau \"Dengar tawaran Ki Rangga di luar\" di Tawaran di Bawah Pelita, lalu pilih \"Lepaskan ketiganya dengan satu syarat\"."
+      "petunjukRinci": "Di bab 10, masuk ke bab 11 lewat \"Tawaran Terakhir\" dengan \"Dengarkan tawarannya\" di Tangan yang Gemetar, \"Dengarkan sampai habis\" di Tawaran di Bawah Pelita, atau \"Suruh Arya Wira menahan Ni Larasati\" di Kunci yang Tidak Pernah Kembali, lalu pilih \"Dengarkan alasan utangnya, lalu lepaskan\". Atau masuk ke \"Dua Nama di Satu Batu\" dengan \"Ikuti Ki Rangga yang memanggil namamu\" di Tangan yang Gemetar atau \"Dengar tawaran Ki Rangga di luar\" di Tawaran di Bawah Pelita, lalu pilih \"Lepaskan ketiganya dengan satu syarat\".",
+      "kedatangan": [
+        {
+          "dari": "b11b",
+          "teks": "Alasan utang Ni Larasati kamu dengarkan, lalu kamu melepaskannya."
+        },
+        {
+          "dari": "b11i",
+          "teks": "Satu syarat kamu ucapkan, lalu ketiganya bebas."
+        }
+      ]
     },
     "b12h": {
       "bab": 12,
@@ -2987,6 +3271,16 @@
           "teks": "Cari Arya Wira dan tanyakan sumpahnya",
           "next": "b14c"
         }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b11b",
+          "teks": "Uang itu kamu tolak, lalu jejak pembesar membawamu ke bale catatan."
+        },
+        {
+          "dari": "b11f",
+          "teks": "Kamu turun dari atap dan langsung memeriksa meja Ni Larasati."
+        }
       ]
     },
     "b13c": {
@@ -3023,6 +3317,20 @@
           "id": "C",
           "teks": "Biarkan dia pergi, lalu susul Arya Wira ke asrama",
           "next": "b14c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b11e",
+          "teks": "Surat pedagang itu kamu tunjukkan, lalu kamu mengikuti Ni Larasati ke gapura utara."
+        },
+        {
+          "dari": "b11h",
+          "teks": "Dua surat itu kamu tunjukkan, lalu kamu mengikuti Ni Larasati ke gapura utara."
+        },
+        {
+          "dari": "b11i",
+          "teks": "Pengakuan itu kamu tunda, lalu kamu menyusul Ni Larasati ke gapura utara."
         }
       ]
     },
@@ -3065,7 +3373,21 @@
           "next": "b15c"
         }
       ],
-      "ceritaRendah": "Rumah Adipati Raka Praba punya pendapa batu dan penjaga tanpa tombak. Ni Larasati masuk lewat pintu depan, dan kamu menyusul lewat pintu dapur. Di meja juru tulisnya ada lontar pembayaran. Tiga baris ditulis dengan tinta yang sama: uang untuk bhayangkara, uang untuk perahu, dan uang untuk mulut yang diam. Nama Arya Wira ada di baris pertama. Di ujung lorong, sebuah pintu ditutup dari luar, dan Ni Larasati memanggil namamu dari baliknya. Arya Wira berdiri di ambang pendapa. Ia melihat lontar di tanganmu, lalu melihat lantai. Ia tidak bertanya bagaimana kamu masuk. Kamu bersandar di kusen untuk menahan tubuhmu tetap tegak. Luka di bahumu terbuka lagi, dan darah menyerap ke kain."
+      "ceritaRendah": "Rumah Adipati Raka Praba punya pendapa batu dan penjaga tanpa tombak. Ni Larasati masuk lewat pintu depan, dan kamu menyusul lewat pintu dapur. Di meja juru tulisnya ada lontar pembayaran. Tiga baris ditulis dengan tinta yang sama: uang untuk bhayangkara, uang untuk perahu, dan uang untuk mulut yang diam. Nama Arya Wira ada di baris pertama. Di ujung lorong, sebuah pintu ditutup dari luar, dan Ni Larasati memanggil namamu dari baliknya. Arya Wira berdiri di ambang pendapa. Ia melihat lontar di tanganmu, lalu melihat lantai. Ia tidak bertanya bagaimana kamu masuk. Kamu bersandar di kusen untuk menahan tubuhmu tetap tegak. Luka di bahumu terbuka lagi, dan darah menyerap ke kain.",
+      "kedatangan": [
+        {
+          "dari": "b13a",
+          "teks": "Utusan pembesar membawamu ke pendapa rumahnya."
+        },
+        {
+          "dari": "b13b",
+          "teks": "Surat itu habis dibakar, lalu kamu menyusup ke rumah pembesar."
+        },
+        {
+          "dari": "b13c",
+          "teks": "Ni Larasati berjalan ke rumah pembesar, dan kamu mengikutinya."
+        }
+      ]
     },
     "b14b": {
       "bab": 14,
@@ -3103,6 +3425,20 @@
           "id": "C",
           "teks": "Bawa lembar bertanda itu ke halaman paseban",
           "next": "b15c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b13a",
+          "teks": "Cincin itu kamu tolak, lalu kamu memeriksa lontar tamu di bale catatan."
+        },
+        {
+          "dari": "b13b",
+          "teks": "Surat bermeterai naga itu kamu bawa ke bale catatan."
+        },
+        {
+          "dari": "b13c",
+          "teks": "Uang tembaga itu kamu kembalikan, lalu Ni Larasati kamu bawa ke bale catatan."
         }
       ]
     },
@@ -3143,6 +3479,20 @@
           "id": "C",
           "teks": "Tinggalkan dia dan kejar Ni Larasati",
           "next": "b15c"
+        }
+      ],
+      "kedatangan": [
+        {
+          "dari": "b13a",
+          "teks": "Cincin itu kamu tolak, lalu kamu mencari Arya Wira di asrama."
+        },
+        {
+          "dari": "b13b",
+          "teks": "Kamu mencari Arya Wira untuk menanyakan sumpahnya."
+        },
+        {
+          "dari": "b13c",
+          "teks": "Ni Larasati kamu biarkan pergi, lalu kamu menyusul Arya Wira ke asrama."
         }
       ]
     },
@@ -3191,7 +3541,21 @@
           "petunjukSyarat": "Didapat di bab 14 (Asrama Bhayangkara Sebelum Terang)."
         }
       ],
-      "ceritaRendah": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Di luar pintu, kamu menyatukan semua lontar yang kamu bawa menjadi satu ikat, dan sejak itu kamu menyebutnya catatan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang, tanpa ikat, karena penjaga rumah pembesar melepasnya sebelum upacara. Genderang terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara. Kakimu hampir tidak kuat menopangmu. Setiap kali kamu menelan, tenggorokanmu kering, dan suara raja terdengar seperti dari balik air."
+      "ceritaRendah": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Di luar pintu, kamu menyatukan semua lontar yang kamu bawa menjadi satu ikat, dan sejak itu kamu menyebutnya catatan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang, tanpa ikat, karena penjaga rumah pembesar melepasnya sebelum upacara. Genderang terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara. Kakimu hampir tidak kuat menopangmu. Setiap kali kamu menelan, tenggorokanmu kering, dan suara raja terdengar seperti dari balik air.",
+      "kedatangan": [
+        {
+          "dari": "b14a",
+          "teks": "Arya Wira dan lontar pembayaran kamu bawa ke paseban agung."
+        },
+        {
+          "dari": "b14b",
+          "teks": "Salinan lembar dan kunci cadangan kamu bawa ke paseban agung."
+        },
+        {
+          "dari": "b14c",
+          "teks": "Arya Wira melanggar perintahnya dan ikut bersamamu ke paseban agung."
+        }
+      ]
     },
     "b15b": {
       "bab": 15,
@@ -3226,7 +3590,21 @@
           "next": "b15e4"
         }
       ],
-      "ceritaRendah": "Kamu kembali ke paseban agung lewat pintu samping, sebelum genderang terakhir. Di balik tirai, meja juru tulis pembesar masih hangat. Lontar lain ada di sana, bersampul kain kuning, dan di dalamnya utang rumah Adipati Raka Praba kepada pedagang di muara. Kamu baru membuka lembar ketiga ketika tirai digeser. Pembesar itu berdiri tanpa pengawal. Katanya, lontar itu miliknya, dan orang yang membacanya harus memilih: keluar sebagai saksi, atau keluar sebagai abu. Di halaman, kuda berhenti. Ni Larasati dipanggil namanya oleh seorang penjaga. Kamu memegang lontar itu dengan kedua tangan karena tanganmu tidak lagi kuat. Napasmu berat, dan bajumu basah oleh keringat dingin."
+      "ceritaRendah": "Kamu kembali ke paseban agung lewat pintu samping, sebelum genderang terakhir. Di balik tirai, meja juru tulis pembesar masih hangat. Lontar lain ada di sana, bersampul kain kuning, dan di dalamnya utang rumah Adipati Raka Praba kepada pedagang di muara. Kamu baru membuka lembar ketiga ketika tirai digeser. Pembesar itu berdiri tanpa pengawal. Katanya, lontar itu miliknya, dan orang yang membacanya harus memilih: keluar sebagai saksi, atau keluar sebagai abu. Di halaman, kuda berhenti. Ni Larasati dipanggil namanya oleh seorang penjaga. Kamu memegang lontar itu dengan kedua tangan karena tanganmu tidak lagi kuat. Napasmu berat, dan bajumu basah oleh keringat dingin.",
+      "kedatangan": [
+        {
+          "dari": "b14a",
+          "teks": "Juru tulis pembesar membawamu ke balik tirai singgasana."
+        },
+        {
+          "dari": "b14b",
+          "teks": "Kamu menyelinap ke balik tirai dan memeriksa meja juru tulis."
+        },
+        {
+          "dari": "b14c",
+          "teks": "Arya Wira mengawalmu sampai ke balik tirai singgasana."
+        }
+      ]
     },
     "b15c": {
       "bab": 15,
@@ -3261,7 +3639,21 @@
           "nyawa": -1
         }
       ],
-      "ceritaRendah": "Hujan turun di halaman paseban agung. Semua lontar yang kamu bawa sudah kamu satukan jadi satu ikat, dan kamu menyebutnya catatan. Ni Larasati dibawa keluar oleh dua penjaga rumah pembesar, dan Arya Wira berdiri di antara mereka dan gapura. Ia masih memakai ikat kepala bhayangkara rumah itu. Salah satu penjaga mencabut keris, bukan untuk membunuh, hanya untuk menakut-nakuti perempuan yang berjalan terlalu lambat. Arya Wira tidak bergerak. Kamu memegang catatan di tangan, dan lontar itu basah. Di depan, upacara dimulai tanpa menunggu siapa pun. Lututmu gemetar, dan penglihatanmu kabur oleh hujan. Kamu tahu satu langkah maju sekarang bisa menjadi langkah terakhir."
+      "ceritaRendah": "Hujan turun di halaman paseban agung. Semua lontar yang kamu bawa sudah kamu satukan jadi satu ikat, dan kamu menyebutnya catatan. Ni Larasati dibawa keluar oleh dua penjaga rumah pembesar, dan Arya Wira berdiri di antara mereka dan gapura. Ia masih memakai ikat kepala bhayangkara rumah itu. Salah satu penjaga mencabut keris, bukan untuk membunuh, hanya untuk menakut-nakuti perempuan yang berjalan terlalu lambat. Arya Wira tidak bergerak. Kamu memegang catatan di tangan, dan lontar itu basah. Di depan, upacara dimulai tanpa menunggu siapa pun. Lututmu gemetar, dan penglihatanmu kabur oleh hujan. Kamu tahu satu langkah maju sekarang bisa menjadi langkah terakhir.",
+      "kedatangan": [
+        {
+          "dari": "b14a",
+          "teks": "Lontar pembayaran itu kamu bawa ke halaman paseban."
+        },
+        {
+          "dari": "b14b",
+          "teks": "Lembar bertanda itu kamu bawa ke halaman paseban."
+        },
+        {
+          "dari": "b14c",
+          "teks": "Arya Wira kamu tinggalkan, lalu kamu mengejar Ni Larasati ke halaman."
+        }
+      ]
     },
     "b15e1": {
       "bab": 15,

@@ -530,6 +530,7 @@ export default function Permainan() {
         <div className="penutup-kartu">
           <p className="songket">Lembaran Terakhir</p>
           <h2>Perkara Ditutup</h2>
+          {pembukaAsal ? <p className="kedatangan">{pembukaAsal}</p> : null}
           <p className="cerita" style={{ marginTop: 14 }}>
             {akhir.cerita}
           </p>
