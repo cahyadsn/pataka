@@ -41,7 +41,7 @@ npm run cek-naskah
 - Halaman pembuka: judul, latar, tombol Mulai.
 - 83 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 3 simpul bab 14, 3 simpul bab 15, dan 6 simpul akhir di bab 15.
 - Panel status: nyawa, lokasi, petunjuk, barang & bukti. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
-- Barang & bukti dibawa lintas bab. Sebagian pilihan di bab 9–15 punya syarat bukti; tombol menampilkan **Butuh bukti: ...** beserta petunjuk bab asal bukti, lalu nonaktif sampai barang itu ada. Beberapa simpul melepas barang, misalnya pelita saat jatuh ke sungai atau pataka saat diserahkan.
+- Barang & bukti dibawa lintas bab. Semua bukti yang dikumpulkan membuka pilihan bersyarat di bab 9–15. Tombol pilihan menampilkan **Butuh bukti: ...** beserta petunjuk bab asal bukti, lalu nonaktif sampai barang itu ada. Teks cerita di beberapa simpul menyesuaikan diri dengan bukti yang benar-benar dibawa. Beberapa simpul melepas barang, misalnya pelita saat jatuh ke sungai, surat saat dikembalikan atau dibakar, atau pataka saat diserahkan.
 - Pilihan di bab 3 dan bab 7 punya akibat nyata: tiap pilihan dalam satu simpul menuju simpul berikut yang berbeda. Pilihan bab 3 membawa pemain ke salah satu dari tiga jalur bab 4. Pilihan bab 7 membawa pemain langsung ke salah satu jalan bab 9, atau menunggu fajar lewat bab 8. `cek-naskah` menolak bila pilihan di bab 3 atau bab 7 menuju simpul yang sama.
 - Pilihan berisiko ditandai **Nyawa −1** dan mengurangi nyawa saat dipilih. Saat nyawa tinggal 2 atau kurang, beberapa simpul memakai teks cerita berbeda dan muncul peringatan. Bila nyawa habis sebelum simpul akhir, muncul layar **Nyawa Habis** dengan tombol **Kembali satu langkah** dan **Ulangi dari awal**.
 - Bab sela di tengah cerita: pertemuan rahasia Ki Rangga dan Ni Larasati, surat yang tidak pernah dikirim, dan pilihan untuk melindungi salah satu dari mereka. Jalurnya bergabung kembali ke bab 7.
@@ -49,7 +49,7 @@ npm run cek-naskah
 - Panel **Fakta sejarah & istilah**: dibuka dari halaman pembuka, kepala permainan, dan layar penutup. Isinya fakta sejarah Trowulan dan Majapahit, arti istilah yang dipakai dalam cerita, serta tautan referensi dan data. Fokus papan ketik terkunci di dalam panel, tombol Escape menutup panel, dan fokus kembali ke tombol yang membuka panel.
 - Riwayat pilihan yang bisa dibuka dan ditutup.
 - Progres disimpan di `localStorage` (kunci `pataka-naga-amawabhumi-v1`), jadi tidak hilang saat refresh.
-- Tombol **Kembali satu langkah** di layar permainan untuk membatalkan pilihan terakhir. Tombol nonaktif saat belum ada pilihan.
+- Tombol **Kembali satu langkah** di layar permainan dan layar akhir untuk membatalkan pilihan terakhir. Tombol nonaktif saat belum ada pilihan.
 - Tombol **Ulangi dari awal**.
 - 21 akhir berbeda. Di bab 12: **Pataka Pulang**, **Benar Tanpa Bukti**, **Naga di Seberang Air**, **Naga di Dasar Sungai**, **Sumpah Penjaga**, **Upacara Tanpa Naga**, **Utang yang Terbayar**, **Nama yang Dibersihkan**, **Perahu Terakhir**, **Naga Kembali ke Lumpur**, **Arus Malam**, **Atap yang Retak**, **Keris di Gang Sempit**, **Dua Nama di Batu**, dan **Ayah yang Terlambat**. Di bab 15: **Meterai di Depan Raja**, **Saksi di Balik Tirai**, **Naga di Rumah Pembesar**, **Lontar untuk Sebuah Kebebasan**, **Darah di Halaman Paseban**, dan **Api di Bale Catatan**.
 - Bab 13 sampai 15 adalah lanjutan perkara: persekutuan Adipati Raka Praba, surat bermeterai naga untuk Arya Wira, dan pengkhianatan yang mengikat sumpah, cinta, dan jabatan. Pintu masuknya ada di tiga simpul bab 11. Jalur lama ke bab 12 tetap utuh.
@@ -58,9 +58,9 @@ npm run cek-naskah
 
 ## Berkas penting
 
-- `data/story.json` — naskah lengkap bab 1-15, termasuk `petunjuk` pada simpul akhir, `syarat` dan `petunjukSyarat` pada pilihan, dan `lepas` barang pada simpul.
+- `data/story.json` — naskah lengkap bab 1-15, termasuk `petunjuk` pada simpul akhir, `syarat` dan `petunjukSyarat` pada pilihan, `kalimatBukti` untuk teks adaptif, dan `lepas` barang pada simpul.
 - `data/fakta-sejarah.json` — fakta sejarah, istilah cerita, dan daftar referensi.
-- `lib/naskah.ts` — tipe data, pemuat naskah, dan penggabung status.
+- `lib/naskah.ts` — tipe data, pemuat naskah, penggabung status, dan penyusun teks adaptif (`susunCerita`).
 - `lib/fakta-sejarah.ts` — tipe data dan pemuat panel fakta sejarah.
 - `app/komponen/Permainan.tsx` — layar permainan, status, riwayat, simpanan.
 - `app/komponen/Galeri.tsx` — galeri akhir dan hitungan akhir yang ditemukan.

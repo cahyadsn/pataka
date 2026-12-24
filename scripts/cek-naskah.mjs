@@ -40,6 +40,7 @@ const pilihanDari = (id) => {
 
 // Semua barang yang dikenal, dari status.barang semua simpul.
 const semuaBarang = new Set();
+const semuaSyarat = new Set();
 for (const id of semua) {
   const barang = nodes[id]?.status?.barang;
   if (!Array.isArray(barang)) {
@@ -89,12 +90,53 @@ for (const id of semua) {
 // Biaya nyawa, syarat bukti, teks pengganti, dan barang yang lepas.
 for (const id of semua) {
   const node = nodes[id];
-  if (
+    if (
     node?.ceritaRendah !== undefined &&
     (typeof node.ceritaRendah !== "string" || !node.ceritaRendah.trim())
   ) {
     gagal(`simpul "${id}": \`ceritaRendah\` harus teks yang tidak kosong`);
   }
+
+  const adaPenandaBukti =
+    typeof node?.cerita === "string" &&
+    (node.cerita.includes("{bukti}") || node?.ceritaRendah?.includes("{bukti}"));
+  if (adaPenandaBukti && !Array.isArray(node?.kalimatBukti)) {
+    gagal(`simpul "${id}": penanda {bukti} butuh \`kalimatBukti\``);
+  }
+  if (node?.kalimatBukti !== undefined) {
+    if (!Array.isArray(node.kalimatBukti) || node.kalimatBukti.length === 0) {
+      gagal(`simpul "${id}": \`kalimatBukti\` harus array yang tidak kosong`);
+    } else {
+      if (
+        !(typeof node.cerita === "string" && node.cerita.includes("{bukti}")) &&
+        !(typeof node.ceritaRendah === "string" && node.ceritaRendah.includes("{bukti}"))
+      ) {
+        gagal(`simpul "${id}": \`kalimatBukti\` butuh penanda {bukti} di \`cerita\``);
+      }
+      node.kalimatBukti.forEach((k, i) => {
+        const label = `simpul "${id}": \`kalimatBukti\` ke-${i + 1}`;
+        if (typeof k?.teks !== "string" || !k.teks.trim()) {
+          gagal(`${label}: \`teks\` harus teks yang tidak kosong`);
+        }
+        if (!Array.isArray(k?.barang) || k.barang.length === 0) {
+          gagal(`${label}: \`barang\` harus array teks yang tidak kosong`);
+          return;
+        }
+        const unik = new Set();
+        for (const b of k.barang) {
+          if (typeof b !== "string" || !b.trim()) {
+            gagal(`${label}: setiap \`barang\` harus teks yang tidak kosong`);
+          } else if (!semuaBarang.has(b)) {
+            gagal(`${label}: barang "${b}" bukan barang yang dikenal`);
+          } else if (unik.has(b)) {
+            gagal(`${label}: barang "${b}" dipakai lebih dari sekali`);
+          }
+          unik.add(b);
+        }
+      });
+    }
+  }
+
 
   if (node?.lepas !== undefined) {
     if (!Array.isArray(node.lepas)) {
@@ -149,6 +191,11 @@ for (const id of semua) {
         }
       }
     }
+    if (Array.isArray(p?.syarat)) {
+      for (const b of p.syarat) {
+        if (typeof b === "string" && b.trim()) semuaSyarat.add(b);
+      }
+    }
     if (p?.syarat === undefined) return;
     if (!Array.isArray(p.syarat) || p.syarat.length === 0) {
       gagal(
@@ -179,6 +226,21 @@ for (const id of semua) {
       unik.add(b);
     }
   });
+}
+
+// Barang bukti wajib membuka minimal satu pilihan. Alat dan benda akhir dikecualikan.
+const BUKAN_BUKTI = new Set([
+  "pelita",
+  "piagem",
+  "pataka asli",
+  "catatan",
+  "lontar kuning",
+  "satu lembar lontar",
+]);
+const semuaBukti = [...semuaBarang].filter((b) => !BUKAN_BUKTI.has(b));
+const buktiMenganggur = semuaBukti.filter((b) => !semuaSyarat.has(b));
+for (const b of buktiMenganggur) {
+  gagal(`barang bukti "${b}" tidak dipakai sebagai syarat pilihan`);
 }
 
 // Semua simpul harus bisa dicapai dari simpul awal.
@@ -243,7 +305,7 @@ const jumlahLepas = semua.filter(
   (id) => Array.isArray(nodes[id]?.lepas) && nodes[id].lepas.length > 0,
 ).length;
 console.log(
-  `Simpul: ${semua.length} | tercapai: ${tercapai.size} | akhir: ${akhir.join(", ") || "tidak ada"} | pilihan bersyarat: ${jumlahBersyarat} | simpul melepas barang: ${jumlahLepas}`,
+  `Simpul: ${semua.length} | tercapai: ${tercapai.size} | akhir: ${akhir.join(", ") || "tidak ada"} | pilihan bersyarat: ${jumlahBersyarat} | simpul melepas barang: ${jumlahLepas} | bukti terpakai: ${semuaBukti.length - buktiMenganggur.length}/${semuaBukti.length}`,
 );
 if (galat.length) {
   console.error(`\nGAGAL: ${galat.length} masalah`);

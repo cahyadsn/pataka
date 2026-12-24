@@ -18,12 +18,20 @@ export type Status = {
   lokasi: string;
 };
 
+export type KalimatBukti = {
+  /** Barang yang harus dibawa agar kalimat ini tampil. */
+  barang: string[];
+  teks: string;
+};
+
 export type BabNode = {
   bab: number;
   judul: string;
   cerita: string;
   /** Teks pengganti saat nyawa tinggal 2 atau kurang. */
   ceritaRendah?: string;
+  /** Kalimat tambahan yang mengisi penanda {bukti} sesuai barang yang dibawa. */
+  kalimatBukti?: KalimatBukti[];
   status: Status;
   pilihan: Pilihan[];
   /** Petunjuk bab dan pilihan untuk simpul akhir yang belum ditemukan. */
@@ -98,6 +106,16 @@ export function penuhiSyarat(barang: string[], syarat?: string[]): boolean {
 
 export function kekuranganSyarat(barang: string[], syarat?: string[]): string[] {
   return (syarat ?? []).filter((s) => !barang.includes(s));
+}
+
+/** Susun teks cerita: pakai versi nyawa rendah, lalu isi {bukti} dengan kalimat yang cocok. */
+export function susunCerita(node: BabNode, barang: string[], nyawaRendah: boolean): string {
+  const dasar = nyawaRendah && node.ceritaRendah ? node.ceritaRendah : node.cerita;
+  if (!dasar.includes("{bukti}")) return dasar;
+  const kalimat = (node.kalimatBukti ?? [])
+    .filter((k) => penuhiSyarat(barang, k.barang))
+    .map((k) => k.teks);
+  return dasar.replace("{bukti}", kalimat.join(" ")).replace(/\s{2,}/g, " ").trim();
 }
 
 export function salinStatus(s: Status): Status {
