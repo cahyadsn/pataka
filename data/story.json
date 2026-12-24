@@ -2282,6 +2282,15 @@
             "surat pedagang"
           ],
           "petunjukSyarat": "Didapat di bab 10 (Perintah ke Gapura Selatan)."
+        },
+        {
+          "id": "D",
+          "teks": "Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara",
+          "next": "b13c",
+          "syarat": [
+            "surat pedagang"
+          ],
+          "petunjukSyarat": "Didapat di bab 10 (Perintah ke Gapura Selatan)."
         }
       ]
     },
@@ -2315,6 +2324,15 @@
           "id": "B",
           "teks": "Tunggu di bawah dengan obor",
           "next": "b12a"
+        },
+        {
+          "id": "C",
+          "teks": "Turun dan periksa meja Ni Larasati di bale catatan",
+          "next": "b13b",
+          "syarat": [
+            "surat pedagang"
+          ],
+          "petunjukSyarat": "Didapat di bab 10 (Perintah ke Gapura Selatan)."
         }
       ],
       "ceritaRendah": "Di atas atap bale catatan, seseorang menurunkan buntalan kain lewat talang. Buntalan itu terlalu ringan untuk pataka asli; isinya catatan yang akan dibakar. Sebelum turun, orang itu menyebut tempat peti ditahan. Kamu terpeleset di anak tangga, dan bahumu terbentur. Hujan membuat talang licin. Arya Wira menahan lenganmu, lalu melepaskannya. Darah menetes dari pelipismu, dan lututmu sulit menahan berat badan. Satu langkah salah di atap basah ini bisa menjadi akhir."
@@ -2386,6 +2404,15 @@
           "id": "B",
           "teks": "Coba tarik peti dari air",
           "next": "b12d"
+        },
+        {
+          "id": "C",
+          "teks": "Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara",
+          "next": "b13c",
+          "syarat": [
+            "dua surat"
+          ],
+          "petunjukSyarat": "Didapat di bab 6 (Surat yang Tidak Pernah Dikirim)."
         }
       ]
     },
@@ -3278,7 +3305,7 @@
       },
       "pilihan": [],
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja. Syarat bukti: bawa lontar pembayaran dari bab 14 (Pendapa Rumah Pembesar), atau surat meterai dari bab 14 (Asrama Bhayangkara Sebelum Terang).",
-      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 13, pilih pilihan A untuk masuk ke Pendapa Rumah Pembesar (di Cincin di Paseban Agung pilihan ini butuh lontar pengeluaran), atau pilih pilihan C untuk masuk ke Asrama Bhayangkara Sebelum Terang. Di bab 14, di Pendapa Rumah Pembesar pilih \"Bawa Arya Wira dan lontar pembayaran ke paseban\", atau di Asrama Bhayangkara Sebelum Terang pilih \"Minta ia melanggar perintah dan ikut ke paseban\". Di bab 15, di Paseban Agung Sebelum Upacara pilih \"Buka catatan itu di depan raja\" dengan lontar pembayaran, atau \"Tunjukkan surat bermeterai naga di depan raja\" dengan surat meterai."
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), \"Paseban Sebelum Fajar\" (pilih \"Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Atap Bale Catatan\" (pilih \"Turun dan periksa meja Ni Larasati di bale catatan\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Rantai di Muara\" (pilih \"Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh dua surat dari bab 6, Surat yang Tidak Pernah Dikirim), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 13, pilih pilihan A untuk masuk ke Pendapa Rumah Pembesar (di Cincin di Paseban Agung pilihan ini butuh lontar pengeluaran), atau pilih pilihan C untuk masuk ke Asrama Bhayangkara Sebelum Terang. Di bab 14, di Pendapa Rumah Pembesar pilih \"Bawa Arya Wira dan lontar pembayaran ke paseban\", atau di Asrama Bhayangkara Sebelum Terang pilih \"Minta ia melanggar perintah dan ikut ke paseban\". Di bab 15, di Paseban Agung Sebelum Upacara pilih \"Buka catatan itu di depan raja\" dengan lontar pembayaran, atau \"Tunjukkan surat bermeterai naga di depan raja\" dengan surat meterai."
     },
     "b15e2": {
       "bab": 15,
@@ -3302,7 +3329,7 @@
       },
       "pilihan": [],
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 serahkan catatan lewat tangan Ni Larasati.",
-      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Paseban Agung Sebelum Upacara lewat pilihan A: \"Bawa Arya Wira dan lontar pembayaran ke paseban\" di Pendapa Rumah Pembesar, \"Bawa salinan lembar itu dan kunci cadangan ke paseban\" di Lembar Lontar yang Dipotong, atau \"Minta ia melanggar perintah dan ikut ke paseban\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Paseban Agung Sebelum Upacara pilih \"Serahkan catatan itu lewat tangan Ni Larasati\"."
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), \"Paseban Sebelum Fajar\" (pilih \"Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Atap Bale Catatan\" (pilih \"Turun dan periksa meja Ni Larasati di bale catatan\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Rantai di Muara\" (pilih \"Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh dua surat dari bab 6, Surat yang Tidak Pernah Dikirim), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Paseban Agung Sebelum Upacara lewat pilihan A: \"Bawa Arya Wira dan lontar pembayaran ke paseban\" di Pendapa Rumah Pembesar, \"Bawa salinan lembar itu dan kunci cadangan ke paseban\" di Lembar Lontar yang Dipotong, atau \"Minta ia melanggar perintah dan ikut ke paseban\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Paseban Agung Sebelum Upacara pilih \"Serahkan catatan itu lewat tangan Ni Larasati\"."
     },
     "b15e3": {
       "bab": 15,
@@ -3328,7 +3355,7 @@
       "lepas": [
         "lontar kuning"
       ],
-      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Tirai di Balik Singgasana lewat pilihan B: \"Ikuti juru tulis pembesar ke balik tirai singgasana\" di Pendapa Rumah Pembesar, \"Periksa meja juru tulis pembesar di balik tirai paseban\" di Lembar Lontar yang Dipotong, atau \"Suruh Arya Wira mengawalmu ke balik tirai singgasana\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Tirai di Balik Singgasana pilih \"Pegang lontar dan berteriak memanggil raja\"."
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), \"Paseban Sebelum Fajar\" (pilih \"Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Atap Bale Catatan\" (pilih \"Turun dan periksa meja Ni Larasati di bale catatan\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Rantai di Muara\" (pilih \"Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh dua surat dari bab 6, Surat yang Tidak Pernah Dikirim), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Tirai di Balik Singgasana lewat pilihan B: \"Ikuti juru tulis pembesar ke balik tirai singgasana\" di Pendapa Rumah Pembesar, \"Periksa meja juru tulis pembesar di balik tirai paseban\" di Lembar Lontar yang Dipotong, atau \"Suruh Arya Wira mengawalmu ke balik tirai singgasana\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Tirai di Balik Singgasana pilih \"Pegang lontar dan berteriak memanggil raja\"."
     },
     "b15e4": {
       "bab": 15,
@@ -3354,7 +3381,7 @@
       "lepas": [
         "lontar kuning"
       ],
-      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Tirai di Balik Singgasana lewat pilihan B: \"Ikuti juru tulis pembesar ke balik tirai singgasana\" di Pendapa Rumah Pembesar, \"Periksa meja juru tulis pembesar di balik tirai paseban\" di Lembar Lontar yang Dipotong, atau \"Suruh Arya Wira mengawalmu ke balik tirai singgasana\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Tirai di Balik Singgasana pilih \"Tukar lontar dengan kebebasan Ni Larasati\"."
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), \"Paseban Sebelum Fajar\" (pilih \"Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Atap Bale Catatan\" (pilih \"Turun dan periksa meja Ni Larasati di bale catatan\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Rantai di Muara\" (pilih \"Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh dua surat dari bab 6, Surat yang Tidak Pernah Dikirim), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Tirai di Balik Singgasana lewat pilihan B: \"Ikuti juru tulis pembesar ke balik tirai singgasana\" di Pendapa Rumah Pembesar, \"Periksa meja juru tulis pembesar di balik tirai paseban\" di Lembar Lontar yang Dipotong, atau \"Suruh Arya Wira mengawalmu ke balik tirai singgasana\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Tirai di Balik Singgasana pilih \"Tukar lontar dengan kebebasan Ni Larasati\"."
     },
     "b15e5": {
       "bab": 15,
@@ -3377,7 +3404,7 @@
       },
       "pilihan": [],
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 berdiri di antara keris dan Ni Larasati.",
-      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Halaman Paseban yang Basah lewat pilihan C: \"Bawa lontar pembayaran itu ke halaman paseban\" di Pendapa Rumah Pembesar, \"Bawa lembar bertanda itu ke halaman paseban\" di Lembar Lontar yang Dipotong, atau \"Tinggalkan dia dan kejar Ni Larasati\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Halaman Paseban yang Basah pilih \"Berdiri di antara keris dan Ni Larasati\"."
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), \"Paseban Sebelum Fajar\" (pilih \"Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Atap Bale Catatan\" (pilih \"Turun dan periksa meja Ni Larasati di bale catatan\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Rantai di Muara\" (pilih \"Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh dua surat dari bab 6, Surat yang Tidak Pernah Dikirim), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Halaman Paseban yang Basah lewat pilihan C: \"Bawa lontar pembayaran itu ke halaman paseban\" di Pendapa Rumah Pembesar, \"Bawa lembar bertanda itu ke halaman paseban\" di Lembar Lontar yang Dipotong, atau \"Tinggalkan dia dan kejar Ni Larasati\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Halaman Paseban yang Basah pilih \"Berdiri di antara keris dan Ni Larasati\"."
     },
     "b15e6": {
       "bab": 15,
@@ -3403,7 +3430,7 @@
       "lepas": [
         "catatan"
       ],
-      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Halaman Paseban yang Basah lewat pilihan C: \"Bawa lontar pembayaran itu ke halaman paseban\" di Pendapa Rumah Pembesar, \"Bawa lembar bertanda itu ke halaman paseban\" di Lembar Lontar yang Dipotong, atau \"Tinggalkan dia dan kejar Ni Larasati\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Halaman Paseban yang Basah pilih \"Tarik Ni Larasati dan bakar semua salinan di bale catatan\"."
+      "petunjukRinci": "Di bab 11, masuk ke bab 13 lewat \"Pataka di Tangan\" (pilih \"Dengar dulu utusan Adipati Raka Praba\"), \"Tawaran Terakhir\" (pilih \"Tolak uang dan ikuti jejak pembesar\", butuh lontar pengeluaran dari bab 6, Uang Tembaga Baru), \"Paseban Sebelum Fajar\" (pilih \"Tunjukkan surat pedagang kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Atap Bale Catatan\" (pilih \"Turun dan periksa meja Ni Larasati di bale catatan\", butuh surat pedagang dari bab 10, Perintah ke Gapura Selatan), \"Rantai di Muara\" (pilih \"Tunjukkan dua surat itu kepada Ni Larasati, lalu ikuti dia ke gapura utara\", butuh dua surat dari bab 6, Surat yang Tidak Pernah Dikirim), atau \"Dua Nama di Satu Batu\" (pilih \"Tunda pengakuan, periksa surat bermeterai naga\"). Di bab 14, masuk ke Halaman Paseban yang Basah lewat pilihan C: \"Bawa lontar pembayaran itu ke halaman paseban\" di Pendapa Rumah Pembesar, \"Bawa lembar bertanda itu ke halaman paseban\" di Lembar Lontar yang Dipotong, atau \"Tinggalkan dia dan kejar Ni Larasati\" di Asrama Bhayangkara Sebelum Terang. Di bab 15, di Halaman Paseban yang Basah pilih \"Tarik Ni Larasati dan bakar semua salinan di bale catatan\"."
     },
     "b14d": {
       "bab": 14,
