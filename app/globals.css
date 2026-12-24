@@ -748,6 +748,17 @@ button {
   color: var(--tanah);
 }
 
+.tautan-galeri:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.tautan-galeri:disabled:hover {
+  border-color: var(--garis);
+  background: none;
+  color: #6b4f2c;
+}
+
 .pembuka-tautan {
   margin-top: 20px;
   display: flex;

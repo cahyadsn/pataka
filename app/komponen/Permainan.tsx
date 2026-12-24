@@ -543,6 +543,14 @@ export default function Permainan() {
             <button className="tombol-utama" type="button" onClick={mulai} style={{ marginTop: 0 }}>
               Main Lagi
             </button>
+            <button
+              className="tautan-galeri"
+              type="button"
+              onClick={kembali}
+              disabled={sebelum.length === 0}
+            >
+              Kembali satu langkah
+            </button>
             <button className="tautan-galeri" type="button" onClick={salinRingkasan}>
               Salin ringkasan
             </button>
