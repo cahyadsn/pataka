@@ -36,6 +36,8 @@ export type BabNode = {
   pilihan: Pilihan[];
   /** Petunjuk bab dan pilihan untuk simpul akhir yang belum ditemukan. */
   petunjuk?: string;
+  /** Petunjuk kedua yang lebih rinci untuk akhir yang belum ditemukan. */
+  petunjukRinci?: string;
   /** Barang & bukti yang lepas saat memasuki simpul ini. */
   lepas?: string[];
 };
@@ -64,6 +66,8 @@ export type AkhirDaftar = {
   judul: string;
   /** Petunjuk singkat bab dan pilihan yang membuka akhir ini. */
   petunjuk: string;
+  /** Petunjuk rinci yang tampil setelah bab akhir itu pernah dicapai. */
+  petunjukRinci: string;
 };
 
 /** Semua simpul akhir, urut menurut id, untuk galeri akhir. */
@@ -74,6 +78,7 @@ export const DAFTAR_AKHIR: AkhirDaftar[] = Object.entries(NASKAH.nodes)
     bab: n.bab,
     judul: n.judul.replace(/^Tamat:\s*/, ""),
     petunjuk: n.petunjuk ?? "",
+    petunjukRinci: n.petunjukRinci ?? "",
   }))
   .sort((a, b) => a.id.localeCompare(b.id));
 

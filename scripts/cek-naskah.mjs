@@ -282,10 +282,29 @@ for (const id of akhir) {
   for (const b of babDisebut) {
     if (!daftarBab.has(b)) gagal(`petunjuk akhir "${id}" menyebut bab ${b} yang tidak ada`);
   }
+
+  const rinci = nodes[id]?.petunjukRinci;
+  if (typeof rinci !== "string" || !rinci.trim()) {
+    gagal(`akhir "${id}" tidak punya \`petunjukRinci\` yang tidak kosong`);
+  } else {
+    if (rinci.trim() === teks.trim()) {
+      gagal(`petunjuk rinci akhir "${id}" harus berbeda dari \`petunjuk\``);
+    }
+    const babRinci = [...rinci.matchAll(/\bbab\s+(\d+)\b/gi)].map((m) => Number(m[1]));
+    if (babRinci.length === 0) {
+      gagal(`petunjuk rinci akhir "${id}" tidak menyebut bab yang perlu dicoba`);
+    }
+    for (const b of babRinci) {
+      if (!daftarBab.has(b)) gagal(`petunjuk rinci akhir "${id}" menyebut bab ${b} yang tidak ada`);
+    }
+  }
 }
 for (const id of semua) {
   if (!akhir.includes(id) && nodes[id]?.petunjuk !== undefined) {
     gagal(`simpul "${id}" bukan akhir tetapi punya \`petunjuk\``);
+  }
+  if (!akhir.includes(id) && nodes[id]?.petunjukRinci !== undefined) {
+    gagal(`simpul "${id}" bukan akhir tetapi punya \`petunjukRinci\``);
   }
 }
 

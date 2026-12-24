@@ -2,10 +2,11 @@
 
 import { useEffect, useRef } from "react";
 
-import { DAFTAR_AKHIR } from "@/lib/naskah";
+import { DAFTAR_AKHIR, NASKAH } from "@/lib/naskah";
 
 type Props = {
   ditemukan: string[];
+  dikunjungi: string[];
   onTutup: () => void;
   onHapus: () => void;
 };
@@ -19,7 +20,18 @@ const FOKUS_BISA = [
   '[tabindex]:not([tabindex="-1"])',
 ].join(", ");
 
-export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
+const SEMUA_SIMPUL = Object.entries(NASKAH.nodes)
+  .map(([id, n]) => ({ id, bab: n.bab, judul: n.judul }))
+  .sort((a, b) => a.bab - b.bab || a.id.localeCompare(b.id));
+
+const BAB_PETA = [...new Set(SEMUA_SIMPUL.map((s) => s.bab))]
+  .sort((a, b) => a - b)
+  .map((bab) => ({
+    bab,
+    simpul: SEMUA_SIMPUL.filter((s) => s.bab === bab),
+  }));
+
+export default function Galeri({ ditemukan, dikunjungi, onTutup, onHapus }: Props) {
   const tombolRef = useRef<HTMLButtonElement | null>(null);
   const kartuRef = useRef<HTMLDivElement | null>(null);
   const onTutupRef = useRef(onTutup);
@@ -70,6 +82,11 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
   }, []);
 
   const jumlah = DAFTAR_AKHIR.filter((a) => ditemukan.includes(a.id)).length;
+  const dikunjungiSet = new Set(dikunjungi);
+  const babDikunjungi = new Set(
+    SEMUA_SIMPUL.filter((s) => dikunjungiSet.has(s.id)).map((s) => s.bab),
+  );
+  const jumlahKunjungan = SEMUA_SIMPUL.filter((s) => dikunjungiSet.has(s.id)).length;
 
   const hapus = () => {
     if (jumlah === 0) return;
@@ -101,6 +118,10 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
             <p className="galeri-hitungan">
               {jumlah} dari {DAFTAR_AKHIR.length} akhir ditemukan
             </p>
+            <p className="galeri-petunjuk-atas">
+              Petunjuk rinci untuk akhir di bab yang sudah pernah kamu masuki muncul di
+              bawah petunjuk pertama.
+            </p>
           </div>
           <button className="galeri-tutup" type="button" onClick={onTutup} ref={tombolRef}>
             Tutup
@@ -117,7 +138,16 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
                 </span>
                 <span className="galeri-isi">
                   <span className="galeri-nama">{terbuka ? a.judul : "Belum ditemukan"}</span>
-                  {!terbuka && <span className="galeri-petunjuk">{a.petunjuk}</span>}
+                  {!terbuka && (
+                    <>
+                      <span className="galeri-petunjuk">{a.petunjuk}</span>
+                      {babDikunjungi.has(a.bab) && a.petunjukRinci ? (
+                        <span className="galeri-petunjuk galeri-petunjuk-rinci">
+                          <strong>Petunjuk rinci:</strong> {a.petunjukRinci}
+                        </span>
+                      ) : null}
+                    </>
+                  )}
                 </span>
                 <span className="galeri-bab">Bab {a.bab}</span>
               </li>
@@ -125,10 +155,55 @@ export default function Galeri({ ditemukan, onTutup, onHapus }: Props) {
           })}
         </ol>
 
+        <section className="peta-capaian" aria-labelledby="peta-capaian-judul">
+          <div className="peta-capaian-kepala">
+            <div>
+              <p className="songket">Jejak Langkah</p>
+              <h3 id="peta-capaian-judul">Peta Capaian Simpul</h3>
+            </div>
+            <p className="peta-capaian-hitungan">
+              {jumlahKunjungan} dari {SEMUA_SIMPUL.length} simpul pernah dikunjungi
+            </p>
+          </div>
+          <p className="galeri-petunjuk peta-capaian-catatan">
+            Simpul yang sudah pernah kamu kunjungi ditandai judulnya. Simpul lain tetap
+            tanpa judul agar cabang yang belum dicoba tidak terbuka.
+          </p>
+          <div className="peta-bab-daftar">
+            {BAB_PETA.map(({ bab, simpul }) => {
+              const jumlahBab = simpul.filter((s) => dikunjungiSet.has(s.id)).length;
+              return (
+                <div className="peta-bab" key={bab}>
+                  <p className="peta-bab-kepala">
+                    <span>Bab {bab}</span>
+                    <span>
+                      {jumlahBab}/{simpul.length} simpul
+                    </span>
+                  </p>
+                  <ul className="peta-simpul">
+                    {simpul.map((s) => {
+                      const sudah = dikunjungiSet.has(s.id);
+                      return (
+                        <li key={s.id} className={`peta-butir${sudah ? " sudah" : ""}`}>
+                          <span className="peta-tanda" aria-hidden="true">
+                            {sudah ? "✓" : "○"}
+                          </span>
+                          <span>{sudah ? s.judul : "Belum dikunjungi"}</span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
         <div className="galeri-kaki">
           <p className="catatan-kecil">
-            Akhir yang sudah kamu capai tercatat di peramban ini. Tiap akhir yang belum
-            ditemukan memuat petunjuk bab dan pilihan yang perlu dicoba.
+            Akhir yang sudah kamu capai dan simpul yang pernah dikunjungi tercatat di peramban
+            ini. Tiap akhir yang belum ditemukan memuat petunjuk bab dan pilihan yang perlu
+            dicoba.
           </p>
           <button
             className="galeri-hapus"
