@@ -15,6 +15,7 @@ import {
   kekuranganSyarat,
   penuhiSyarat,
   salinStatus,
+  susunCerita,
   type BabNode,
   type Pilihan,
 } from "@/lib/naskah";
@@ -80,6 +81,7 @@ function salinNode(node: BabNode): BabNode {
     judul: node.judul,
     cerita: node.cerita,
     ceritaRendah: node.ceritaRendah,
+    kalimatBukti: node.kalimatBukti?.map((k) => ({ barang: [...k.barang], teks: k.teks })),
     status: salinStatus(node.status),
     pilihan: node.pilihan.map((p) => ({
       ...p,
@@ -677,7 +679,7 @@ export default function Permainan() {
             {node.judul}
           </h2>
           <p className="cerita">
-            {node.ceritaRendah && status.nyawa <= 2 ? node.ceritaRendah : node.cerita}
+            {susunCerita(node, status.barang, status.nyawa <= 2)}
           </p>
 
           {status.nyawa <= 2 && (

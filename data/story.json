@@ -768,8 +768,7 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "kain putih"
+          "piagem"
         ],
         "lokasi": "Tepi sungai utara"
       },
@@ -1025,7 +1024,7 @@
     "b6d": {
       "bab": 6,
       "judul": "Janji di Bawah Pohon Beringin",
-      "cerita": "Kamu berjanji menyembunyikan nama Ki Rangga. Ni Larasati mengangguk, lalu meminta satu hal lagi: jangan sampai Arya Wira tahu janji itu. Kamu setuju, dan sejak saat itu tiga orang berbicara dengan hati-hati di ruangan yang sama. Salinan catatan yang kamu temukan tetap memuat jadwal jaga. Ukiran tiruan tetap kasar. Kamu punya bukti, tetapi bukti itu sekarang menyentuh orang-orang yang kamu lindungi. Menjelang fajar, Ki Rangga memanggilmu ke paseban. Ia meletakkan kuncinya di meja tanpa bicara.",
+      "cerita": "Kamu berjanji menyembunyikan nama Ki Rangga. Ni Larasati mengangguk, lalu meminta satu hal lagi: jangan sampai Arya Wira tahu janji itu. Kamu setuju, dan sejak saat itu tiga orang berbicara dengan hati-hati di ruangan yang sama. Menjelang fajar, Ki Rangga memanggilmu ke paseban. Ia meletakkan kuncinya di meja tanpa bicara, lalu menyerahkan ukiran tiruan yang ia simpan di lemari. Ukirannya kasar. Kamu punya bukti, tetapi bukti itu sekarang menyentuh orang-orang yang kamu lindungi.",
       "status": {
         "nyawa": 4,
         "petunjuk": [
@@ -1033,7 +1032,7 @@
           "Pelita baru dinyalakan",
           "Bau dupa yang tidak biasa",
           "Kamu berjanji menyembunyikan nama Ki Rangga",
-          "Ki Rangga menyerahkan kuncinya tanpa bicara"
+          "Ki Rangga menyerahkan kunci dan ukiran tiruan"
         ],
         "barang": [
           "pelita",
@@ -1063,7 +1062,7 @@
     "b6e": {
       "bab": 6,
       "judul": "Surat yang Tidak Pernah Dikirim",
-      "cerita": "Di peti kecil kedua, di bawah lontar pengeluaran, kamu menemukan dua surat. Yang pertama ditulis Arya Wira untuk Ni Larasati, berisi janji membawanya ke desa di hilir. Surat itu tidak pernah diikat dan tidak pernah dikirim. Yang kedua lebih tua, ditulis Ki Rangga: permintaan maaf kepada anaknya karena tidak bisa mengakuinya di depan orang. Keduanya memakai tinta yang sama. Kamu membaca sampai habis, lalu menyadari surat itu bisa menjadi bukti, atau bisa menjadi senjata. Di luar, sandal seseorang berhenti di depan pintu. Di bagian paling bawah surat itu ada satu baris lagi: utang Ki Rangga kepada rumah Adipati Raka Praba, dengan angka yang tidak selesai.",
+      "cerita": "Di peti kecil kedua, di bawah tumpukan lontar, kamu menemukan dua surat. Yang pertama ditulis Arya Wira untuk Ni Larasati, berisi janji membawanya ke desa di hilir. Surat itu tidak pernah diikat dan tidak pernah dikirim. Yang kedua lebih tua, ditulis Ki Rangga: permintaan maaf kepada anaknya karena tidak bisa mengakuinya di depan orang. Keduanya memakai tinta yang sama. Kamu membaca sampai habis, lalu menyadari surat itu bisa menjadi bukti, atau bisa menjadi senjata. Di luar, sandal seseorang berhenti di depan pintu. Di bagian paling bawah surat itu ada satu baris lagi: utang Ki Rangga kepada rumah Adipati Raka Praba, dengan angka yang tidak selesai.",
       "status": {
         "nyawa": 4,
         "petunjuk": [
@@ -1139,23 +1138,57 @@
     "b7a": {
       "bab": 7,
       "judul": "Kesimpulan di Paseban",
-      "cerita": "Kamu meletakkan semua temuan di meja paseban: ukiran kasar, salinan lembar, ceper dupa, kain putih. Ki Rangga menolak percaya. Ia bilang juru tulis itu bekerja di keraton sejak kecil. Arya Wira sudah memegang tali untuk mengikat, tetapi belum ada yang bisa menunjukkan di mana pataka asli berada. Bukti masih berupa bayangan. Di luar, genderang menandai tengah malam. Upacara besar digelar tiga hari lagi, dan pataka harus berdiri di ceruk penyimpanan sebelum pagi itu. Ki Rangga akhirnya berkata pelan: perempuan itu selalu pulang paling akhir. Tangannya gemetar saat menyebut kata perempuan, seperti kata ayah yang ditahan di gigi.",
+      "cerita": "Kamu melaporkan semua temuan di paseban. {bukti} Ki Rangga menolak percaya. Ia bilang juru tulis itu bekerja di keraton sejak kecil. Arya Wira sudah memegang tali untuk mengikat, tetapi belum ada yang bisa menunjukkan di mana pataka asli berada. Bukti masih berupa bayangan. Di luar, genderang menandai tengah malam. Upacara besar digelar tiga hari lagi, dan pataka harus berdiri di ceruk penyimpanan sebelum pagi itu. Ki Rangga akhirnya berkata pelan: perempuan itu selalu pulang paling akhir. Tangannya gemetar saat menyebut kata perempuan, seperti kata ayah yang ditahan di gigi.",
+      "kalimatBukti": [
+        {
+          "barang": [
+            "ukiran tiruan"
+          ],
+          "teks": "Ukiran tiruan itu kamu letakkan di meja, terlalu ringan untuk pataka asli."
+        },
+        {
+          "barang": [
+            "salinan catatan"
+          ],
+          "teks": "Salinan lembar catatan menunjukkan jadwal jaga yang dihapus dari lontar asli."
+        },
+        {
+          "barang": [
+            "kain putih"
+          ],
+          "teks": "Kain putih berbau dupa itu kamu bentangkan di sudut meja."
+        },
+        {
+          "barang": [
+            "kain putih berminyak"
+          ],
+          "teks": "Kain putih berminyak dari ruang balik rak menjadi bukti bahwa tiruan dibuat tergesa-gesa."
+        },
+        {
+          "barang": [
+            "lontar pengeluaran"
+          ],
+          "teks": "Empat baris yang dihapus dari lontar pengeluaran tidak cocok dengan biaya tinta."
+        },
+        {
+          "barang": [
+            "dua surat"
+          ],
+          "teks": "Dua surat yang tidak pernah dikirim masih kamu simpan rapat."
+        }
+      ],
       "status": {
         "nyawa": 4,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Pelita baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Ukiran naga tiruan dan salinan catatan",
-          "Uang persediaan bale catatan dihapus",
           "Batas waktu dua malam dari para pembesar",
           "Juru tulis selalu pulang paling akhir"
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan",
-          "salinan catatan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -1194,11 +1227,13 @@
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan"
+          "piagem"
         ],
         "lokasi": "Gudang kain"
       },
+      "lepas": [
+        "dua surat"
+      ],
       "pilihan": [
         {
           "id": "A",
@@ -1220,7 +1255,7 @@
     "b7c": {
       "bab": 7,
       "judul": "Tiga Hari Sebelum Upacara",
-      "cerita": "Kabar tentang pataka hilang sudah sampai ke para pembesar. Kamu dipanggil dan diberi batas waktu: dua malam. Setelah itu perkara ini ditutup, dan kesalahan akan jatuh pada penjaga gudang. Ki Rangga mendengar keputusan itu tanpa berkata apa-apa. Di halaman, Ni Larasati berjalan membawa kotak kayu, seperti tidak ada yang terjadi. Arya Wira berbisik: perempuan itu sudah dua kali ke tepi sungai hari ini. Kamu punya dua malam, tiga nama, dan simpanan tembaga yang dihapus dari lontar. Malam ini harus diputuskan.",
+      "cerita": "Kabar tentang pataka hilang sudah sampai ke para pembesar. Kamu dipanggil dan diberi batas waktu: dua malam. Setelah itu perkara ini ditutup, dan kesalahan akan jatuh pada penjaga gudang. Ki Rangga mendengar keputusan itu tanpa berkata apa-apa. Di halaman, Ni Larasati berjalan membawa kotak kayu, seperti tidak ada yang terjadi. Arya Wira berbisik: perempuan itu sudah dua kali ke tepi sungai hari ini. Kamu punya dua malam, tiga nama, dan bukti yang belum cukup untuk menutup perkara. Malam ini harus diputuskan.",
       "status": {
         "nyawa": 4,
         "petunjuk": [
@@ -1230,16 +1265,17 @@
           "Batas waktu dua malam dari para pembesar",
           "Kesalahan akan jatuh pada penjaga gudang",
           "Juru tulis dua kali ke tepi sungai hari ini",
-          "Uang persediaan bale catatan dihapus"
+          "Bukti masih perlu dilengkapi"
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan",
-          "salinan catatan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
+      "lepas": [
+        "dua surat"
+      ],
       "pilihan": [
         {
           "id": "A",
@@ -1261,23 +1297,20 @@
     "b8": {
       "bab": 8,
       "judul": "Tiga Jalan Menjelang Fajar",
-      "cerita": "Semua bukti sudah di tanganmu, tetapi pataka asli belum. Fajar masih jauh. Arya Wira menunggu perintah, Ki Rangga menunggu keyakinan. Ni Larasati ada di bale catatan, pelitanya menyala. Kamu bisa memasang jebakan di ceruk penyimpanan dan menunggu siapa yang datang menukar tiruan. Kamu bisa membongkar semuanya di paseban sekarang, di depan para pembesar, dan berharap bukti cukup. Atau kamu bisa menyusur sungai utara, karena perahu kecil itu sudah dua kali bergerak malam ini. Satu jalan harus dipilih sebelum genderang berbunyi. Sebelum fajar, seorang utusan dari paseban agung lewat dan bertanya apakah laporanmu sudah siap untuk Adipati Raka Praba.",
+      "cerita": "Pataka asli belum ditemukan, dan fajar masih jauh. Arya Wira menunggu perintah, Ki Rangga menunggu keyakinan. Ni Larasati ada di bale catatan, pelitanya menyala. Kamu bisa memasang jebakan di ceruk penyimpanan dan menunggu siapa yang datang menukar tiruan. Kamu bisa membongkar semuanya di paseban sekarang, di depan para pembesar, dan berharap bukti cukup. Atau kamu bisa menyusur sungai utara, karena perahu kecil itu sudah dua kali bergerak malam ini. Satu jalan harus dipilih sebelum genderang berbunyi. Sebelum fajar, seorang utusan dari paseban agung lewat dan bertanya apakah laporanmu sudah siap untuk Adipati Raka Praba.",
       "status": {
         "nyawa": 4,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Pelita baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Ukiran naga tiruan",
-          "Salinan catatan dan lontar pengeluaran",
+          "Bukti yang terkumpul belum menunjukkan pataka asli",
           "Peti panjang di gudang kain",
           "Perahu kecil bergerak dua kali malam ini"
         ],
         "barang": [
           "pelita",
-          "piagem",
-          "ukiran tiruan",
-          "salinan catatan"
+          "piagem"
         ],
         "lokasi": "Paseban"
       },
@@ -1341,15 +1374,52 @@
     "b9b": {
       "bab": 9,
       "judul": "Tuduh di Depan Pembesar",
-      "cerita": "Kamu berdiri di paseban dengan ukiran kasar, salinan lembar, dan lontar pengeluaran yang dihapus. Para pembesar mendengarkan tanpa suara. Ni Larasati menjawab dengan tenang: ukiran bisa dibuat siapa saja, salinan bisa disalin siapa saja, dan ia bekerja sampai malam karena diperintah. Ketika kamu menyebut kain putih dan lumpur merah, ia berkata lumpur ada di seluruh Trowulan. Suasana berubah. Ki Rangga membuka mulut, lalu menutupnya lagi. Di baris belakang, Arya Wira sudah menyiapkan tali. Satu hal kurang: pataka aslinya.",
+      "cerita": "Kamu berdiri di paseban dengan bukti yang berhasil kamu kumpulkan. {bukti} Para pembesar mendengarkan tanpa suara. Ni Larasati menjawab dengan tenang: benda bisa dibuat siapa saja, catatan bisa disalin siapa saja, dan ia bekerja sampai malam karena diperintah. Ketika kamu menyebut lumpur merah, ia berkata lumpur ada di seluruh Trowulan. Suasana berubah. Ki Rangga membuka mulut, lalu menutupnya lagi. Di baris belakang, Arya Wira sudah menyiapkan tali. Satu hal kurang: pataka aslinya.",
+      "kalimatBukti": [
+        {
+          "barang": [
+            "ukiran tiruan"
+          ],
+          "teks": "Ukiran tiruan itu kamu letakkan di depan mereka, terlalu ringan untuk pataka asli."
+        },
+        {
+          "barang": [
+            "salinan catatan"
+          ],
+          "teks": "Salinan lembar catatan menunjukkan jadwal jaga yang dihapus."
+        },
+        {
+          "barang": [
+            "kain putih"
+          ],
+          "teks": "Kain putih berbau dupa itu kamu tunjukkan sebagai bukti tirai asap."
+        },
+        {
+          "barang": [
+            "kain putih berminyak"
+          ],
+          "teks": "Kain putih berminyak dari ruang balik rak memperlihatkan tempat tiruan dibuat."
+        },
+        {
+          "barang": [
+            "lontar pengeluaran"
+          ],
+          "teks": "Empat baris yang dihapus pada lontar pengeluaran kamu bacakan dengan suara jelas."
+        },
+        {
+          "barang": [
+            "dua surat"
+          ],
+          "teks": "Dua surat yang tidak pernah dikirim kamu pegang, siap dibaca bila perlu."
+        }
+      ],
       "status": {
         "nyawa": 4,
         "petunjuk": [
           "Gembok utuh, tidak ada jejak masuk",
           "Pelita baru dinyalakan",
           "Bau dupa yang tidak biasa",
-          "Ukiran tiruan dan salinan catatan",
-          "Lontar pengeluaran dengan empat baris dihapus",
+          "Bukti yang dibawa belum cukup",
           "Juru tulis membantah tanpa goyah",
           "Pataka asli belum ditemukan"
         ],
@@ -1363,7 +1433,12 @@
         {
           "id": "A",
           "teks": "Minta bale catatan dan gudang kain diperiksa",
-          "next": "b10d"
+          "next": "b10d",
+          "syarat": [
+            "kain putih",
+            "salinan catatan"
+          ],
+          "petunjukSyarat": "Kain putih didapat di bab 2 (Jejak di Balik Dupa); salinan catatan di bab 6 (Lembar yang Disalin Dua Kali)."
         },
         {
           "id": "B",
@@ -1378,6 +1453,16 @@
           "id": "C",
           "teks": "Suruh Arya Wira menyusul ke sungai",
           "next": "b10f"
+        },
+        {
+          "id": "D",
+          "teks": "Tunjukkan ukiran tiruan dan kain putih berminyak, lalu minta peti di gudang kain dibuka",
+          "next": "b10d",
+          "syarat": [
+            "ukiran tiruan",
+            "kain putih berminyak"
+          ],
+          "petunjukSyarat": "Ukiran tiruan didapat di bab 6 (Timbangan yang Terlalu Ringan atau Janji di Bawah Pohon Beringin); kain putih berminyak di bab 5 (Ruang di Balik Rak)."
         }
       ]
     },
@@ -1625,7 +1710,7 @@
     "b10f": {
       "bab": 10,
       "judul": "Perintah ke Gapura Selatan",
-      "cerita": "Arya Wira mengumpulkan empat bhayangkara dan menutup jalan ke sungai. Dari atas tembok, kamu melihat perahu kecil bergerak ke hilir tanpa pelita. Ni Larasati tidak ada di bale catatan. Di mejanya ada surat setengah jadi yang menyebut nama pedagang dan jumlah uang. Angin malam membawa bau dupa dari arah air.",
+      "cerita": "Arya Wira mengumpulkan empat bhayangkara dan menutup jalan ke sungai. Dari atas tembok, kamu melihat perahu kecil bergerak ke hilir tanpa pelita. Ni Larasati tidak ada di bale catatan. Di mejanya ada surat setengah jadi yang menyebut nama pedagang dan jumlah uang. Kamu melipat surat itu dan menyimpannya. Angin malam membawa bau dupa dari arah air.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -1889,7 +1974,7 @@
     "b11e": {
       "bab": 11,
       "judul": "Paseban Sebelum Fajar",
-      "cerita": "Para pembesar duduk di paseban, dan pataka asli belum berdiri di ceruk penyimpanan. Bukti di meja cukup untuk menuduh, tetapi belum cukup untuk menutup perkara. Ni Larasati berdiri di baris belakang tanpa diikat. Genderang ketiga akan berbunyi sebentar lagi. Setelah itu, perkara ini ditutup apa pun hasilnya.",
+      "cerita": "Para pembesar duduk di paseban, dan pataka asli belum berdiri di ceruk penyimpanan. Bukti yang kamu bawa belum cukup untuk menutup perkara. Ni Larasati berdiri di baris belakang tanpa diikat. Genderang ketiga akan berbunyi sebentar lagi. Setelah itu, perkara ini ditutup apa pun hasilnya.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -1897,7 +1982,7 @@
           "Pelita baru dinyalakan",
           "Bau dupa yang tidak biasa",
           "Pataka asli belum berdiri di ceruk penyimpanan",
-          "Bukti cukup untuk menuduh",
+          "Bukti belum cukup untuk menutup perkara",
           "Batas waktu sampai genderang ketiga"
         ],
         "barang": [
@@ -1920,6 +2005,15 @@
           "id": "B",
           "teks": "Minta satu malam lagi",
           "next": "b12e"
+        },
+        {
+          "id": "C",
+          "teks": "Serahkan surat pedagang dan minta gudang kain diperiksa",
+          "next": "b12f",
+          "syarat": [
+            "surat pedagang"
+          ],
+          "petunjukSyarat": "Didapat di bab 10 (Perintah ke Gapura Selatan)."
         }
       ]
     },
@@ -2190,7 +2284,51 @@
     "b12f": {
       "bab": 12,
       "judul": "Tamat: Upacara Tanpa Naga",
-      "cerita": "Kamu membongkar semuanya di depan pembesar: tiruan, salinan, dan lontar pengeluaran. Ni Larasati membantah dengan tenang. Ketika gudang kain dibuka, peti sudah kosong dan lantainya berbekas seret. Seseorang memindahkan pataka asli saat semua mata tertuju ke paseban. Upacara tetap digelar dengan tiruan, dan raja menutup mata. Kamu menyebut nama yang benar, tetapi keraton memilih nama yang aman.",
+      "cerita": "Kamu membongkar semuanya di depan pembesar. {bukti} Ni Larasati membantah dengan tenang. Ketika gudang kain dibuka, peti sudah kosong dan lantainya berbekas seret. Seseorang memindahkan pataka asli saat semua mata tertuju ke paseban. Upacara tetap digelar dengan tiruan, dan raja menutup mata. Kamu menyebut nama yang benar, tetapi keraton memilih nama yang aman.",
+      "kalimatBukti": [
+        {
+          "barang": [
+            "lontar pengeluaran"
+          ],
+          "teks": "Lontar pengeluaran dengan empat baris yang dihapus kamu bacakan."
+        },
+        {
+          "barang": [
+            "surat pedagang"
+          ],
+          "teks": "Surat pedagang yang menyebut nama pedagang dan jumlah uang kamu serahkan."
+        },
+        {
+          "barang": [
+            "ukiran tiruan"
+          ],
+          "teks": "Ukiran tiruan kamu letakkan di depan mereka."
+        },
+        {
+          "barang": [
+            "salinan catatan"
+          ],
+          "teks": "Salinan catatan yang memuat jadwal jaga kamu tunjukkan."
+        },
+        {
+          "barang": [
+            "kain putih"
+          ],
+          "teks": "Kain putih berbau dupa menjadi bukti tirai asap."
+        },
+        {
+          "barang": [
+            "kain putih berminyak"
+          ],
+          "teks": "Kain putih berminyak dari ruang balik rak menjadi bukti bengkel tiruan."
+        },
+        {
+          "barang": [
+            "dua surat"
+          ],
+          "teks": "Dua surat yang tidak pernah dikirim kamu buka satu per satu."
+        }
+      ],
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -2208,7 +2346,7 @@
         "lokasi": "Paseban"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar. Syarat bukti: bawa lontar pengeluaran dari bab 6 (Uang Tembaga Baru)."
+      "petunjuk": "Coba bab 11: bongkar semuanya di paseban sebelum fajar. Syarat bukti: bawa lontar pengeluaran dari bab 6 (Uang Tembaga Baru), atau surat pedagang dari bab 10 (Perintah ke Gapura Selatan)."
     },
     "b12g": {
       "bab": 12,
@@ -2383,7 +2521,33 @@
     "b12n": {
       "bab": 12,
       "judul": "Tamat: Dua Nama di Batu",
-      "cerita": "Kamu menolak pengakuan itu dan menahan Ni Larasati dengan bukti yang cukup: salinan catatan, ukiran tiruan, dan surat yang tidak pernah dikirim. Ki Rangga tidak menoleh ketika perempuan itu dibawa keluar. Arya Wira meletakkan kuncinya di meja dan minta berhenti dari tugas. Dua nama dicatat di batu hukuman: Ni Larasati, dan Arya Wira yang dituduh membantu. Pataka asli kembali ke ceruk penyimpanan tiga hari kemudian, dan upacara berjalan seperti tidak ada yang hilang. Di Trowulan, orang hanya ingat bahwa naga itu sempat pergi.",
+      "cerita": "Kamu menolak pengakuan itu dan menahan Ni Larasati dengan bukti yang cukup. {bukti} Ki Rangga tidak menoleh ketika perempuan itu dibawa keluar. Arya Wira meletakkan kuncinya di meja dan minta berhenti dari tugas. Dua nama dicatat di batu hukuman: Ni Larasati, dan Arya Wira yang dituduh membantu. Pataka asli kembali ke ceruk penyimpanan tiga hari kemudian, dan upacara berjalan seperti tidak ada yang hilang. Di Trowulan, orang hanya ingat bahwa naga itu sempat pergi.",
+      "kalimatBukti": [
+        {
+          "barang": [
+            "dua surat"
+          ],
+          "teks": "Dua surat yang tidak pernah dikirim membuktikan janji dan utang yang saling mengikat."
+        },
+        {
+          "barang": [
+            "salinan catatan"
+          ],
+          "teks": "Salinan catatan menunjukkan jadwal jaga yang dihapus."
+        },
+        {
+          "barang": [
+            "ukiran tiruan"
+          ],
+          "teks": "Ukiran tiruan itu terlalu ringan untuk pataka asli."
+        },
+        {
+          "barang": [
+            "kain putih"
+          ],
+          "teks": "Kain putih berbau dupa menguatkan tuduhan."
+        }
+      ],
       "status": {
         "nyawa": 2,
         "petunjuk": [
@@ -2591,7 +2755,7 @@
     "b14b": {
       "bab": 14,
       "judul": "Lembar Lontar yang Dipotong",
-      "cerita": "Lontar tamu bale catatan kehilangan satu lembar, dan potongannya rapi. Salinan Ni Larasati masih menyimpan lembar itu: tiga malam sebelum pataka hilang, utusan rumah Adipati Raka Praba masuk dan keluar dua kali. Di bawah catatan itu ada tanda tangan Ki Rangga. Kamu memanggilnya. Penjaga tua itu tidak membantah. Katanya, ia membuka pintu samping karena diperintah, dan ia menutup gudang dari dalam karena takut. Uang yang ia terima datang dari rumah pembesar, bukan dari pencuri. Ia menyerahkan kunci cadangan, lalu bertanya apakah namanya harus ditulis.",
+      "cerita": "Lontar tamu bale catatan kehilangan satu lembar, dan potongannya rapi. Salinan Ni Larasati masih menyimpan lembar itu: tiga malam sebelum pataka hilang, utusan rumah Adipati Raka Praba masuk dan keluar dua kali. Di bawah catatan itu ada tanda tangan Ki Rangga. Ni Larasati menyerahkan salinan lembar itu kepadamu. Kamu memanggilnya. Penjaga tua itu tidak membantah. Katanya, ia membuka pintu samping karena diperintah, dan ia menutup gudang dari dalam karena takut. Uang yang ia terima datang dari rumah pembesar, bukan dari pencuri. Ia menyerahkan kunci cadangan, lalu bertanya apakah namanya harus ditulis.",
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -2701,6 +2865,15 @@
           "id": "B",
           "teks": "Serahkan catatan itu lewat tangan Ni Larasati",
           "next": "b15e2"
+        },
+        {
+          "id": "C",
+          "teks": "Tunjukkan surat bermeterai naga di depan raja",
+          "next": "b15e1",
+          "syarat": [
+            "surat meterai"
+          ],
+          "petunjukSyarat": "Didapat di bab 14 (Asrama Bhayangkara Sebelum Terang)."
         }
       ],
       "ceritaRendah": "Paseban agung penuh orang, dan kain putih baru sudah dipasang di ceruk penyimpanan. Di luar pintu, kamu menyatukan semua lontar yang kamu bawa menjadi satu ikat, dan sejak itu kamu menyebutnya catatan. Adipati Raka Praba bicara lebih dulu. Katanya, bhayangkaranya yang menemukan pataka, dan juru tulis keraton hanya menulis. Raja mendengarkan dengan tangan di lutut. Kamu berdiri di baris kedua dengan catatan di balik kain. Arya Wira ada di pintu, tanpa senjata. Ni Larasati berdiri di baris belakang, tanpa ikat, karena penjaga rumah pembesar melepasnya sebelum upacara. Genderang terakhir belum berbunyi, dan sesudah itu tidak ada yang boleh bicara. Kakimu hampir tidak kuat menopangmu. Setiap kali kamu menelan, tenggorokanmu kering, dan suara raja terdengar seperti dari balik air."
@@ -2778,7 +2951,27 @@
     "b15e1": {
       "bab": 15,
       "judul": "Tamat: Catatan di Depan Raja",
-      "cerita": "Kamu membuka catatan itu di depan raja, lalu menyebut satu nama: Adipati Raka Praba. Kamu tidak membawa semua lontar, tetapi yang kamu bawa cukup: satu catatan tertulis yang menghubungkan rumah Adipati Raka Praba dengan pataka yang hilang. Paseban agung diam. Pembesar itu tidak membantah. Ia hanya menoleh ke Arya Wira, dan Arya Wira menunduk. Raja mencabut tugas pembesar itu sebelum genderang berbunyi, lalu memindahkannya ke rumah tamu di luar tembok. Arya Wira dilepas dari sumpahnya dan dijatuhi tugas jaga di gapura utara selama satu tahun. Ni Larasati kembali ke bale catatan. Sebulan kemudian, Ni Larasati mengirim salinan catatan ke meja kerjamu, dan kali ini namanya tertulis di lembar pertama.",
+      "cerita": "Kamu membuka catatan itu di depan raja, lalu menyebut satu nama: Adipati Raka Praba. Kamu tidak membawa semua lontar, tetapi yang kamu bawa cukup: satu catatan tertulis yang menghubungkan rumah Adipati Raka Praba dengan pataka yang hilang. {bukti} Paseban agung diam. Pembesar itu tidak membantah. Ia hanya menoleh ke Arya Wira, dan Arya Wira menunduk. Raja mencabut tugas pembesar itu sebelum genderang berbunyi, lalu memindahkannya ke rumah tamu di luar tembok. Arya Wira dilepas dari sumpahnya dan dijatuhi tugas jaga di gapura utara selama satu tahun. Ni Larasati kembali ke bale catatan. Sebulan kemudian, Ni Larasati mengirim salinan catatan ke meja kerjamu, dan kali ini namanya tertulis di lembar pertama.",
+      "kalimatBukti": [
+        {
+          "barang": [
+            "lontar pembayaran"
+          ],
+          "teks": "Tiga baris lontar pembayaran menyebut uang untuk bhayangkara, perahu, dan mulut yang diam."
+        },
+        {
+          "barang": [
+            "surat meterai"
+          ],
+          "teks": "Surat bermeterai naga dari Adipati untuk Arya Wira membuktikan perintah yang sama."
+        },
+        {
+          "barang": [
+            "salinan catatan"
+          ],
+          "teks": "Salinan catatan dari bale catatan ikut menguatkan hubungan itu."
+        }
+      ],
       "status": {
         "nyawa": 3,
         "petunjuk": [
@@ -2796,7 +2989,7 @@
         "lokasi": "Paseban agung, Trowulan"
       },
       "pilihan": [],
-      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja. Syarat bukti: bawa lontar pembayaran dari bab 14 (Pendapa Rumah Pembesar)."
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa catatan ke paseban dan di bab 15 buka catatan itu di depan raja. Syarat bukti: bawa lontar pembayaran dari bab 14 (Pendapa Rumah Pembesar), atau surat meterai dari bab 14 (Asrama Bhayangkara Sebelum Terang)."
     },
     "b15e2": {
       "bab": 15,
