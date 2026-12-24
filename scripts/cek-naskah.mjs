@@ -87,9 +87,10 @@ for (const id of semua) {
   }
 }
 
-// Bab 4-6: tiap simpul tahu dari mana pemain datang. Setiap pilihan yang
-// menuju simpul bab 4, 5, atau 6 wajib punya kalimat `kedatangan` sendiri.
-const BAB_KEDATANGAN = [4, 5, 6];
+// Bab 4-15: tiap simpul tahu dari mana pemain datang. Simpul bab 4-6 dan
+// titik gabung (lebih dari satu asal) di bab 7-15 wajib punya kalimat
+// `kedatangan` sendiri untuk tiap pilihan yang masuk.
+const BAB_KEDATANGAN = [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
 const asalKe = new Map();
 for (const id of semua) {
   for (const p of pilihanDari(id)) {
@@ -102,7 +103,7 @@ for (const id of semua) {
 for (const id of semua) {
   const node = nodes[id];
   const asal = asalKe.get(id) ?? new Set();
-  const wajib = BAB_KEDATANGAN.includes(node?.bab);
+  const wajib = BAB_KEDATANGAN.includes(node?.bab) && asal.size > 1;
   if (node?.kedatangan === undefined) {
     if (wajib) gagal(`simpul "${id}" (bab ${node?.bab}): wajib punya \`kedatangan\``);
     continue;
