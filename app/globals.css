@@ -854,6 +854,12 @@ button {
   margin-top: 0;
 }
 
+.galeri-hapus-aksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .galeri-hapus {
   flex: 0 0 auto;
   background: none;

@@ -9,6 +9,7 @@ type Props = {
   dikunjungi: string[];
   onTutup: () => void;
   onHapus: () => void;
+  onHapusKunjungan: () => void;
 };
 
 const FOKUS_BISA = [
@@ -31,7 +32,13 @@ const BAB_PETA = [...new Set(SEMUA_SIMPUL.map((s) => s.bab))]
     simpul: SEMUA_SIMPUL.filter((s) => s.bab === bab),
   }));
 
-export default function Galeri({ ditemukan, dikunjungi, onTutup, onHapus }: Props) {
+export default function Galeri({
+  ditemukan,
+  dikunjungi,
+  onTutup,
+  onHapus,
+  onHapusKunjungan,
+}: Props) {
   const tombolRef = useRef<HTMLButtonElement | null>(null);
   const kartuRef = useRef<HTMLDivElement | null>(null);
   const onTutupRef = useRef(onTutup);
@@ -98,6 +105,18 @@ export default function Galeri({ ditemukan, dikunjungi, onTutup, onHapus }: Prop
       return;
     onHapus();
     // Tombol ini menjadi nonaktif setelah daftar kosong; pindahkan fokus ke Tutup.
+    tombolRef.current?.focus();
+  };
+
+  const hapusKunjungan = () => {
+    if (jumlahKunjungan === 0) return;
+    if (
+      !window.confirm(
+        "Hapus semua simpul yang pernah dikunjungi? Peta capaian dan petunjuk rinci akan hilang.",
+      )
+    )
+      return;
+    onHapusKunjungan();
     tombolRef.current?.focus();
   };
 
@@ -205,14 +224,24 @@ export default function Galeri({ ditemukan, dikunjungi, onTutup, onHapus }: Prop
             ini. Tiap akhir yang belum ditemukan memuat petunjuk bab dan pilihan yang perlu
             dicoba.
           </p>
-          <button
-            className="galeri-hapus"
-            type="button"
-            onClick={hapus}
-            disabled={jumlah === 0}
-          >
-            Hapus galeri
-          </button>
+          <div className="galeri-hapus-aksi">
+            <button
+              className="galeri-hapus"
+              type="button"
+              onClick={hapus}
+              disabled={jumlah === 0}
+            >
+              Hapus galeri
+            </button>
+            <button
+              className="galeri-hapus"
+              type="button"
+              onClick={hapusKunjungan}
+              disabled={jumlahKunjungan === 0}
+            >
+              Hapus peta kunjungan
+            </button>
+          </div>
         </div>
       </div>
     </div>
