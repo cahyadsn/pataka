@@ -398,7 +398,7 @@ export default function Permainan() {
             Mulai
           </button>
           <p className="catatan-kecil">
-            Cerita bercabang · 15 bab · 21 akhir yang berbeda
+            Cerita bercabang · 15 bab · {DAFTAR_AKHIR.length} akhir yang berbeda
           </p>
           <div className="pembuka-tautan">
             <button className="tautan-galeri" type="button" onClick={() => setBukaGaleri(true)}>

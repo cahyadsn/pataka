@@ -2630,6 +2630,11 @@
           "id": "C",
           "teks": "Tolak cincin dan cari Arya Wira di asrama",
           "next": "b14c"
+        },
+        {
+          "id": "D",
+          "teks": "Terima cincin dan tulis laporan yang bersih",
+          "next": "b14d"
         }
       ],
       "lepas": [
@@ -3109,6 +3114,87 @@
       "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 14 bawa lontar ke halaman paseban dan di bab 15 tarik Ni Larasati lalu bakar salinan.",
       "lepas": [
         "catatan"
+      ]
+    },
+    "b14d": {
+      "bab": 14,
+      "judul": "Laporan yang Bersih",
+      "cerita": "Kamu memasukkan cincin itu ke saku dan mengikuti juru tulis pembesar ke pendapa rumahnya. Di meja sudah tersedia lontar kosong, tinta, dan pelita. Juru tulis itu menyampaikan pesan Adipati Raka Praba: Ki Rangga harus ditulis sebagai penjaga lalai yang membuka pintu samping. Nama Ni Larasati tidak boleh muncul, dan Arya Wira harus tetap di barisan. Kamu menulis laporan yang bersih. Tinta mengering cepat di lontar. Di luar, hujan berhenti, dan cincin di sakumu terasa makin dingin.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Pelita baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Cincin naga diterima dari pembesar",
+          "Laporan bersih menyalahkan Ki Rangga"
+        ],
+        "barang": [
+          "pelita",
+          "piagem",
+          "cincin adipati"
+        ],
+        "lokasi": "Pendapa rumah Adipati Raka Praba"
+      },
+      "pilihan": [
+        {
+          "id": "A",
+          "teks": "Serahkan laporan bersih kepada raja",
+          "next": "b15e7"
+        },
+        {
+          "id": "B",
+          "teks": "Letakkan cincin di atas laporan di depan raja",
+          "next": "b15e8"
+        }
+      ]
+    },
+    "b15e7": {
+      "bab": 15,
+      "judul": "Tamat: Keadilan yang Dijual",
+      "cerita": "Laporan bersih itu kamu bacakan dengan suara jelas. Kamu menyebut Ki Rangga sebagai penjaga lalai yang membuka pintu samping, dan tidak menyebut nama lain. Raja mendengarkan sampai selesai. Ki Rangga dibawa keluar dari paseban, dan Ni Larasati dilepas tanpa tuduhan. Arya Wira tetap memakai ikat kepala bhayangkara rumah pembesar. Upacara berjalan tepat waktu, dan pataka kembali ke ceruk penyimpanan. Sebulan kemudian kamu naik jabatan di bale catatan. Cincin emas itu kamu simpan di peti kecil, dan tidak pernah kamu pakai di depan orang.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Pelita baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Laporan bersih dibacakan di depan raja",
+          "Ki Rangga menanggung kesalahan"
+        ],
+        "barang": [
+          "pelita",
+          "piagem",
+          "cincin adipati"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 13 terima cincin dari Adipati, dan di bab 14 serahkan laporan bersih kepada raja."
+    },
+    "b15e8": {
+      "bab": 15,
+      "judul": "Tamat: Cincin di Meja Raja",
+      "cerita": "Kamu meletakkan laporan bersih dan cincin bermata naga di depan raja. Raja membaca laporan itu, lalu mengambil cincin dan menimbangnya di telapak tangan. Ia bertanya, siapa yang memberi cincin ini. Adipati Raka Praba menjawab, cincin itu tanda jasa untuk juru tulis yang rajin. Raja mengangguk dan menyimpan cincin itu di mejanya. Ki Rangga dijatuhi hukuman karena kelalaian, Ni Larasati dilepas tanpa catatan, dan nama Adipati Raka Praba tidak pernah masuk ke laporan. Kamu menerima piagem baru dan tugas di bale catatan agung. Di meja kerjamu ada bekas lingkaran cincin, dan tidak pernah kamu hapus.",
+      "status": {
+        "nyawa": 3,
+        "petunjuk": [
+          "Gembok utuh, tidak ada jejak masuk",
+          "Pelita baru dinyalakan",
+          "Bau dupa yang tidak biasa",
+          "Cincin naga diletakkan di meja raja",
+          "Nama Adipati tidak disebut"
+        ],
+        "barang": [
+          "pelita",
+          "piagem"
+        ],
+        "lokasi": "Paseban agung, Trowulan"
+      },
+      "pilihan": [],
+      "petunjuk": "Coba bab 11 untuk masuk ke bab 13, lalu di bab 13 terima cincin dari Adipati, dan di bab 14 letakkan cincin di atas laporan di depan raja.",
+      "lepas": [
+        "cincin adipati"
       ]
     }
   }
