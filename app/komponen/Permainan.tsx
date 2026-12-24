@@ -395,6 +395,10 @@ export default function Permainan() {
     setDitemukan([]);
     simpanGaleri([]);
   };
+  const hapusKunjungan = () => {
+    setDikunjungi([]);
+    simpanKunjungan([]);
+  };
 
   const salinRingkasan = async () => {
     if (!akhir) return;
@@ -441,6 +445,7 @@ export default function Permainan() {
       dikunjungi={dikunjungi}
       onTutup={tutupGaleri}
       onHapus={hapusGaleri}
+      onHapusKunjungan={hapusKunjungan}
     />
   ) : null;
   const fakta = bukaFakta ? <FaktaSejarah onTutup={tutupFakta} /> : null;
