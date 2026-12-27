@@ -41,6 +41,7 @@ npm run cek-naskah
 - Halaman pembuka: judul, latar, tombol Mulai.
 - 86 simpul naskah: 1 pembuka, 3 cabang bab 2, 9 cabang bab 3, 4 simpul bab 4, 6 simpul bab 5, 6 simpul bab 6, 3 simpul bab 7, 1 simpul bab 8, 3 simpul bab 9, 8 simpul bab 10, 9 simpul bab 11, 15 simpul akhir di bab 12, 3 simpul bab 13, 4 simpul bab 14, 3 simpul bab 15, dan 8 simpul akhir di bab 15.
 - Panel status: nyawa, lokasi, petunjuk, barang & bukti. Nyawa awal 5. Di layar kecil panel pindah ke atas cerita.
+- Cukilan kayu di kartu: tiap kartu cerita dan kartu akhir memuat ilustrasi cukilan kayu di bagian atas. Gambar dipilih menurut lokasi simpul, lalu disesuaikan dengan suasananya: tenang, tegang, malam, atau darurat. Akhir **Api di Bale Catatan** dan **Keris di Gang Sempit** memakai cukilan khusus. Semua gambar ada di `public/cukilan/`.
 - Barang & bukti dibawa lintas bab. Semua bukti yang dikumpulkan membuka pilihan bersyarat di bab 9–15. Tombol pilihan menampilkan **Butuh bukti: ...** beserta petunjuk bab asal bukti, lalu nonaktif sampai barang itu ada. Teks cerita di beberapa simpul menyesuaikan diri dengan bukti yang benar-benar dibawa. Beberapa simpul melepas barang, misalnya pelita saat jatuh ke sungai, surat saat dikembalikan atau dibakar, atau pataka saat diserahkan.
 - Pilihan di bab 3 dan bab 7 punya akibat nyata: tiap pilihan dalam satu simpul menuju simpul berikut yang berbeda. Pilihan bab 3 membawa pemain ke salah satu dari tiga jalur bab 4. Pilihan bab 7 membawa pemain langsung ke salah satu jalan bab 9, atau menunggu fajar lewat bab 8. `cek-naskah` menolak bila pilihan di bab 3 atau bab 7 menuju simpul yang sama.
 - Bab 4–15 menampilkan kalimat pembuka yang berbeda menurut simpul asal pemain. Tiap simpul di bab 4–6 dan tiap titik gabung (lebih dari satu asal) di bab 7–15 punya daftar `kedatangan` berisi `dari` dan `teks` di `data/story.json`. Kalimat itu tampil di atas cerita sebagai akibat kecil dari pilihan sebelumnya. `cek-naskah` menolak bila ada pilihan yang menuju simpul bab 4–6 atau titik gabung bab 7–15 tanpa kalimat `kedatangan`.
@@ -68,6 +69,7 @@ npm run cek-naskah
 - `app/komponen/FaktaSejarah.tsx` — panel fakta sejarah, istilah, dan referensi.
 - `app/globals.css` — tema tanah, emas tua, dan cokelat.
 - `public/latar-cerita.webp` — ilustrasi latar panggung cerita.
+- `public/cukilan/` — 13 ilustrasi cukilan kayu untuk kartu cerita dan kartu akhir, masing-masing menurut lokasi simpul.
 - `app/page.tsx`, `app/layout.tsx`, `app/icon.svg` — halaman, metadata, favicon.
 - `shots/pembuka.webp`, `shots/hp-bab4.webp`, `shots/penutup.webp` — tangkapan layar halaman pembuka, layar permainan di ponsel, dan layar penutup.
 

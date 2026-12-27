@@ -13,6 +13,7 @@ import {
   ambilNode,
   gabungBarang,
   hitungNyawa,
+  ilustrasiNode,
   kalimatKedatangan,
   kekuranganSyarat,
   penuhiSyarat,
@@ -29,6 +30,7 @@ type RiwayatButir = {
 };
 
 type Akhir = {
+  id?: string;
   judul: string;
   cerita: string;
   bab: number;
@@ -141,8 +143,9 @@ function gabungBarangTersimpan(salinan: BabNode, tersimpan: unknown): BabNode {
   return salinan;
 }
 
-function akhirDari(node: BabNode): Akhir {
+function akhirDari(node: BabNode, id?: string | null): Akhir {
   return {
+    id: id ?? undefined,
     judul: node.judul,
     cerita: node.cerita,
     bab: node.bab,
@@ -234,7 +237,11 @@ export default function Permainan() {
 
       // Node akhir (pilihan kosong) selalu membuka layar penutup.
       if (simpul.pilihan.length === 0) {
-        setAkhir(simpan.akhir ?? akhirDari(simpul));
+        setAkhir(
+          simpan.akhir
+            ? { ...simpan.akhir, id: simpan.akhir.id ?? simpan.nodeId ?? undefined }
+            : akhirDari(simpul, simpan.nodeId),
+        );
         setTahap("akhir");
         if (simpan.nodeId && ID_AKHIR.has(simpan.nodeId)) {
           setDitemukan((lama) =>
@@ -349,7 +356,7 @@ export default function Permainan() {
     setRiwayat([...riwayat, { bab: node.bab, judul: node.judul, pilihan: p.teks }]);
 
     if (salinanBerikut.pilihan.length === 0 && p.next) {
-      setAkhir(akhirDari(salinanBerikut));
+      setAkhir(akhirDari(salinanBerikut, p.next));
       setTahap("akhir");
       setDitemukan((lama) => (lama.includes(p.next as string) ? lama : [...lama, p.next as string]));
     } else if (salinanBerikut.status.nyawa <= 0) {
@@ -439,6 +446,9 @@ export default function Permainan() {
     if (timerSalin.current !== null) window.clearTimeout(timerSalin.current);
     timerSalin.current = window.setTimeout(() => setStatusSalin("siap"), 2400);
   };
+  const ilustrasi = node ? ilustrasiNode(node, node.status.nyawa <= 2, nodeId) : null;
+  const ilustrasiAkhir =
+    akhir && node ? ilustrasiNode(node, node.status.nyawa <= 2, akhir.id) : null;
   const galeri = bukaGaleri ? (
     <Galeri
       ditemukan={ditemukan}
@@ -533,6 +543,22 @@ export default function Permainan() {
     return (
       <div className="penutup">
         <div className="penutup-kartu">
+          {ilustrasiAkhir ? (
+            <figure className="cukilan" data-suasana={ilustrasiAkhir.suasana}>
+              <img
+                src={ilustrasiAkhir.src}
+                alt={ilustrasiAkhir.alt}
+                width={1392}
+                height={752}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span className="cukilan-jenis">Cukilan kayu</span>
+                <span>{node.status.lokasi}</span>
+              </figcaption>
+            </figure>
+          ) : null}
           <p className="songket">Lembaran Terakhir</p>
           <h2>Perkara Ditutup</h2>
           {pembukaAsal ? <p className="kedatangan">{pembukaAsal}</p> : null}
@@ -768,6 +794,22 @@ export default function Permainan() {
         </aside>
 
         <main className="panggung">
+          {ilustrasi ? (
+            <figure className="cukilan" data-suasana={ilustrasi.suasana}>
+              <img
+                src={ilustrasi.src}
+                alt={ilustrasi.alt}
+                width={1392}
+                height={752}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span className="cukilan-jenis">Cukilan kayu</span>
+                <span>{node.status.lokasi}</span>
+              </figcaption>
+            </figure>
+          ) : null}
           <p className="bab-nomor">Bab {node.bab}</p>
           <h2 className="judul-bab" ref={judulRef} tabIndex={-1}>
             {node.judul}
