@@ -227,6 +227,34 @@ const CUKILAN_KHUSUS: Record<string, { src: string; alt: string }> = {
     src: "/cukilan/keris-gang.webp",
     alt: "Cukilan kayu gang sempit pada malam hari dengan bayangan orang berkeris.",
   },
+  b12k: {
+    src: "/cukilan/arus-malam.webp",
+    alt: "Cukilan kayu arus sungai pada malam hari dengan tangan yang tenggelam, pelita hanyut, dan penjaga berobor di tepi sungai.",
+  },
+  b12l: {
+    src: "/cukilan/atap-retak.webp",
+    alt: "Cukilan kayu atap bale catatan yang retak dengan juru tulis jatuh ke halaman batu.",
+  },
+  b15e5: {
+    src: "/cukilan/darah-paseban.webp",
+    alt: "Cukilan kayu halaman paseban agung saat hujan dengan juru tulis tergeletak dan keris di atas batu.",
+  },
+  b12n: {
+    src: "/cukilan/dua-nama-batu.webp",
+    alt: "Cukilan kayu batu hukuman dengan dua nama dipahat, perempuan dibawa penjaga, dan bhayangkara menyerahkan kuncinya.",
+  },
+  b12a: {
+    src: "/cukilan/pataka-pulang.webp",
+    alt: "Cukilan kayu pataka naga di ceruk gudang pusaka dengan pelita, dupa, dan cahaya fajar.",
+  },
+  b12c: {
+    src: "/cukilan/naga-seberang-air.webp",
+    alt: "Cukilan kayu kapal pedagang di muara fajar dengan perahu kecil membawa peti dan ukiran naga di dermaga.",
+  },
+  b15e8: {
+    src: "/cukilan/cincin-meja-raja.webp",
+    alt: "Cukilan kayu cincin bermata naga di atas lontar di meja raja, dengan tangan raja yang menimbangnya.",
+  },
 };
 
 /** Suasana simpul dari teks dan nyawa: tenang, tegang, malam, atau darurat. */
