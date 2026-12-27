@@ -53,9 +53,16 @@ type Simpanan = {
   asal?: string | null;
 };
 
+type Baca = {
+  ukuran: "normal" | "besar" | "sangat-besar";
+  jarak: "normal" | "renggang";
+};
+
+const BACA_BAWAAN: Baca = { ukuran: "normal", jarak: "normal" };
 const KUNCI_SIMPAN = "pataka-naga-amawabhumi-v1";
 const KUNCI_GALERI = "pataka-naga-amawabhumi-akhir-v1";
 const KUNCI_KUNJUNGAN = "pataka-naga-amawabhumi-kunjungan-v1";
+const KUNCI_BACA = "pataka-naga-amawabhumi-baca-v1";
 
 const ID_AKHIR = new Set(DAFTAR_AKHIR.map((a) => a.id));
 const ID_SIMPUL = new Set(Object.keys(NASKAH.nodes));
@@ -101,6 +108,30 @@ function simpanKunjungan(daftar: string[]) {
     window.localStorage.setItem(KUNCI_KUNJUNGAN, JSON.stringify(daftar));
   } catch {
     // localStorage penuh atau diblokir: peta tetap jalan di sesi ini
+  }
+}
+
+/** Pengaturan tampilan baca, disaring agar hanya nilai yang sah. */
+function bacaBaca(): Baca {
+  try {
+    const mentah = window.localStorage.getItem(KUNCI_BACA);
+    if (!mentah) return BACA_BAWAAN;
+    const isi = JSON.parse(mentah) as Partial<Baca>;
+    return {
+      ukuran:
+        isi.ukuran === "besar" || isi.ukuran === "sangat-besar" ? isi.ukuran : "normal",
+      jarak: isi.jarak === "renggang" ? "renggang" : "normal",
+    };
+  } catch {
+    return BACA_BAWAAN;
+  }
+}
+
+function simpanBaca(baca: Baca) {
+  try {
+    window.localStorage.setItem(KUNCI_BACA, JSON.stringify(baca));
+  } catch {
+    // localStorage penuh atau diblokir: pengaturan tetap jalan di sesi ini
   }
 }
 
@@ -192,6 +223,8 @@ export default function Permainan() {
   const [bukaGaleri, setBukaGaleri] = useState(false);
   const [bukaFakta, setBukaFakta] = useState(false);
   const [statusSalin, setStatusSalin] = useState<"siap" | "tersalin" | "gagal">("siap");
+  const [baca, setBaca] = useState<Baca>(BACA_BAWAAN);
+  const [bukaTampilan, setBukaTampilan] = useState(false);
   const [siap, setSiap] = useState(false);
 
   const sudahTampil = useRef(false);
@@ -205,6 +238,7 @@ export default function Permainan() {
     try {
       const galeri = bacaGaleri();
       if (galeri.length) setDitemukan(galeri);
+      setBaca(bacaBaca());
 
       const mentah = window.localStorage.getItem(KUNCI_SIMPAN);
       if (!mentah) return;
@@ -281,6 +315,16 @@ export default function Permainan() {
   }, [siap, dikunjungi]);
 
   useEffect(() => {
+    if (!siap) return;
+    simpanBaca(baca);
+  }, [siap, baca]);
+
+  useEffect(() => {
+    document.documentElement.dataset.bacaUkuran = baca.ukuran;
+    document.documentElement.dataset.bacaJarak = baca.jarak;
+  }, [baca]);
+
+  useEffect(() => {
     if (!siap || tahap === "pembuka" || !node) return;
     simpan({
       versi: 1,
@@ -329,6 +373,7 @@ export default function Permainan() {
     setSebelum([]);
     setAkhir(null);
     setStatusSalin("siap");
+    setBukaTampilan(false);
     setTahap("cerita");
   };
 
@@ -363,6 +408,33 @@ export default function Permainan() {
       setTahap("gagal");
     }
   };
+
+  /* Pintasan papan ketik: angka 1-9 memilih jawaban yang tersedia. */
+  useEffect(() => {
+    if (tahap !== "cerita" || !node) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (bukaGaleri || bukaFakta || bukaTampilan) return;
+      const sasaran = e.target as HTMLElement | null;
+      if (
+        sasaran &&
+        (sasaran.tagName === "INPUT" ||
+          sasaran.tagName === "TEXTAREA" ||
+          sasaran.isContentEditable)
+      ) {
+        return;
+      }
+      if (!/^[1-9]$/.test(e.key)) return;
+      const p = node.pilihan[Number(e.key) - 1];
+      if (!p) return;
+      if (!penuhiSyarat(node.status.barang, p.syarat)) return;
+      e.preventDefault();
+      pilih(p);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tahap, node, bukaGaleri, bukaFakta, bukaTampilan]);
 
   /* ---------- tampilan ---------- */
 
@@ -459,6 +531,53 @@ export default function Permainan() {
     />
   ) : null;
   const fakta = bukaFakta ? <FaktaSejarah onTutup={tutupFakta} /> : null;
+  const ubahBaca = (ubah: Partial<Baca>) => setBaca((lama) => ({ ...lama, ...ubah }));
+  const tampilanBaca = bukaTampilan ? (
+    <section className="tampilan-baca" aria-label="Pengaturan tampilan baca">
+      <div className="tampilan-grup" role="group" aria-label="Ukuran huruf">
+        <span className="tampilan-label">Ukuran huruf</span>
+        {(
+          [
+            ["normal", "Normal"],
+            ["besar", "Besar"],
+            ["sangat-besar", "Sangat besar"],
+          ] as const
+        ).map(([nilai, teks]) => (
+          <button
+            key={nilai}
+            className="tampilan-tombol"
+            type="button"
+            aria-pressed={baca.ukuran === nilai}
+            onClick={() => ubahBaca({ ukuran: nilai })}
+          >
+            {teks}
+          </button>
+        ))}
+      </div>
+      <div className="tampilan-grup" role="group" aria-label="Jarak baris">
+        <span className="tampilan-label">Jarak baris</span>
+        {(
+          [
+            ["normal", "Normal"],
+            ["renggang", "Renggang"],
+          ] as const
+        ).map(([nilai, teks]) => (
+          <button
+            key={nilai}
+            className="tampilan-tombol"
+            type="button"
+            aria-pressed={baca.jarak === nilai}
+            onClick={() => ubahBaca({ jarak: nilai })}
+          >
+            {teks}
+          </button>
+        ))}
+      </div>
+      <p className="tampilan-catatan">
+        Tekan angka 1–9 di papan ketik untuk memilih jawaban yang tersedia.
+      </p>
+    </section>
+  ) : null;
 
   if (tahap === "pembuka" || !node) {
     return (
@@ -496,7 +615,16 @@ export default function Permainan() {
             <button className="tautan-galeri" type="button" onClick={() => setBukaFakta(true)}>
               Fakta sejarah &amp; istilah
             </button>
+            <button
+              className="tautan-galeri"
+              type="button"
+              aria-expanded={bukaTampilan}
+              onClick={() => setBukaTampilan((v) => !v)}
+            >
+              Tampilan baca
+            </button>
           </div>
+          {tampilanBaca}
         </div>
         {galeri}
         {fakta}
@@ -510,6 +638,7 @@ export default function Permainan() {
   if (tahap === "gagal") {
     return (
       <div className="penutup">
+        {tampilanBaca}
         <div className="penutup-kartu">
           <p className="songket">Lembaran Terhenti</p>
           <h2>Nyawa Habis</h2>
@@ -533,6 +662,14 @@ export default function Permainan() {
             <button className="tautan-galeri" type="button" onClick={ulang}>
               Ulangi dari awal
             </button>
+            <button
+              className="tautan-galeri"
+              type="button"
+              aria-expanded={bukaTampilan}
+              onClick={() => setBukaTampilan((v) => !v)}
+            >
+              Tampilan baca
+            </button>
           </div>
         </div>
       </div>
@@ -542,6 +679,7 @@ export default function Permainan() {
   if (tahap === "akhir" && akhir) {
     return (
       <div className="penutup">
+        {tampilanBaca}
         <div className="penutup-kartu">
           {ilustrasiAkhir ? (
             <figure className="cukilan" data-suasana={ilustrasiAkhir.suasana}>
@@ -674,6 +812,14 @@ export default function Permainan() {
             <button className="tautan-galeri" type="button" onClick={() => setBukaFakta(true)}>
               Fakta sejarah &amp; istilah
             </button>
+            <button
+              className="tautan-galeri"
+              type="button"
+              aria-expanded={bukaTampilan}
+              onClick={() => setBukaTampilan((v) => !v)}
+            >
+              Tampilan baca
+            </button>
             <span className="status-salin" role="status" aria-live="polite">
               {statusSalin === "tersalin"
                 ? "Ringkasan perjalanan tersalin."
@@ -703,6 +849,14 @@ export default function Permainan() {
           <button
             className="tombol-kecil"
             type="button"
+            aria-expanded={bukaTampilan}
+            onClick={() => setBukaTampilan((v) => !v)}
+          >
+            Tampilan baca
+          </button>
+          <button
+            className="tombol-kecil"
+            type="button"
             onClick={kembali}
             disabled={sebelum.length === 0}
           >
@@ -713,6 +867,8 @@ export default function Permainan() {
           </button>
         </div>
       </header>
+
+      {tampilanBaca}
 
       <div className="grid">
         <aside className="panel" aria-label="Status pemain">
@@ -826,7 +982,7 @@ export default function Permainan() {
           )}
 
           <div className="tombol-pilihan">
-            {node.pilihan.map((p) => {
+            {node.pilihan.map((p, i) => {
               const kurang = kekuranganSyarat(status.barang, p.syarat);
               const terkunci = kurang.length > 0;
               return (
@@ -836,6 +992,7 @@ export default function Permainan() {
                   type="button"
                   onClick={() => pilih(p)}
                   disabled={terkunci}
+                  aria-keyshortcuts={String(i + 1)}
                 >
                   <span className="pilih-id" aria-hidden="true">
                     {p.id}
@@ -860,7 +1017,8 @@ export default function Permainan() {
 
           <p className="catatan-nyawa">
             Pilihan bertanda Nyawa −1 berisiko. Pilihan bertanda Butuh bukti memerlukan barang
-            tertentu. Bila nyawa habis, penyelidikan berakhir.
+            tertentu. Bila nyawa habis, penyelidikan berakhir. Tekan angka 1–9 di papan ketik
+            untuk memilih jawaban yang tersedia.
           </p>
         </main>
       </div>
