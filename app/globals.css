@@ -9,6 +9,20 @@
   --garis: #cdb48a;
   --merah: #8c3a2a;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --skala-baca: 1;
+  --jarak-baca: 1.82;
+}
+
+html[data-baca-ukuran="besar"] {
+  --skala-baca: 1.16;
+}
+
+html[data-baca-ukuran="sangat-besar"] {
+  --skala-baca: 1.34;
+}
+
+html[data-baca-jarak="renggang"] {
+  --jarak-baca: 2.15;
 }
 
 * {
@@ -539,14 +553,15 @@ button {
   padding-left: 12px;
   border-left: 2px solid rgba(182, 145, 63, 0.7);
   font-style: italic;
-  line-height: 1.7;
+  font-size: calc(1rem * var(--skala-baca));
+  line-height: var(--jarak-baca);
   color: var(--tinta-lembut);
 }
 
 .cerita {
   margin-top: 18px;
-  font-size: 1.03rem;
-  line-height: 1.82;
+  font-size: calc(1.03rem * var(--skala-baca));
+  line-height: var(--jarak-baca);
   color: #3d2c1e;
   white-space: pre-line;
   text-align: justify;
@@ -579,7 +594,8 @@ button {
   border-radius: 3px;
   padding: 13px 16px;
   color: #3b2a1b;
-  line-height: 1.55;
+  font-size: calc(1rem * var(--skala-baca));
+  line-height: var(--jarak-baca);
   transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease,
     background 0.15s ease;
 }
@@ -853,6 +869,81 @@ button {
 
 .pembuka-tautan .tautan-galeri {
   margin-top: 0;
+}
+
+/* ---------- Panel tampilan baca ---------- */
+
+.tampilan-baca {
+  background: var(--kertas);
+  border: 1px solid var(--emas);
+  border-radius: 4px;
+  padding: 14px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+  color: #3d2c1e;
+  text-align: left;
+}
+
+.bingkai > .tampilan-baca {
+  margin-bottom: 18px;
+}
+
+.penutup > .tampilan-baca {
+  margin-bottom: 14px;
+}
+
+.pembuka-kartu > .tampilan-baca {
+  margin-top: 18px;
+  box-shadow: 0 10px 24px rgba(78, 54, 27, 0.14);
+}
+
+.tampilan-grup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.tampilan-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cokelat-muda);
+  margin-right: 4px;
+}
+
+.tampilan-tombol {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--garis);
+  border-radius: 3px;
+  padding: 5px 11px;
+  font-size: 0.78rem;
+  color: #4b3520;
+}
+
+.tampilan-tombol:hover {
+  border-color: var(--emas);
+}
+
+.tampilan-tombol[aria-pressed="true"] {
+  background: linear-gradient(180deg, #c9a752, #a37c2b);
+  border-color: #8f6f2c;
+  color: #241708;
+  font-weight: 600;
+}
+
+.tampilan-tombol:focus-visible {
+  outline: 2px solid var(--merah);
+  outline-offset: 2px;
+}
+
+.tampilan-catatan {
+  flex: 1 1 100%;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: #5c462d;
 }
 
 .galeri-latar {
@@ -1307,7 +1398,7 @@ button {
   }
 
   .cerita {
-    font-size: 1rem;
+    font-size: calc(1rem * var(--skala-baca));
     text-align: left;
   }
 
