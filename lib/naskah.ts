@@ -149,3 +149,108 @@ export function salinStatus(s: Status): Status {
     lokasi: s.lokasi,
   };
 }
+
+export type Suasana = "tenang" | "tegang" | "malam" | "darurat";
+
+export type Ilustrasi = {
+  src: string;
+  alt: string;
+  suasana: Suasana;
+};
+
+/** Cukilan kayu menurut lokasi simpul. Urutan penting: lokasi khusus lebih dulu. */
+const CUKILAN_LOKASI: { cocok: RegExp; src: string; alt: string }[] = [
+  {
+    cocok: /paseban agung/i,
+    src: "/cukilan/paseban-agung.webp",
+    alt: "Cukilan kayu paseban agung dengan singgasana, tirai ukir, dan deretan lampu minyak.",
+  },
+  {
+    cocok: /paseban/i,
+    src: "/cukilan/paseban.webp",
+    alt: "Cukilan kayu pendapa paseban dengan pohon beringin dan tombak pengawal.",
+  },
+  {
+    cocok: /bale catatan/i,
+    src: "/cukilan/bale-catatan.webp",
+    alt: "Cukilan kayu ruang bale catatan dengan rak lontar dan satu pelita.",
+  },
+  {
+    cocok: /pasar|gang/i,
+    src: "/cukilan/pasar.webp",
+    alt: "Cukilan kayu gang pasar Trowulan dengan lampu gantung dan barang dagangan.",
+  },
+  {
+    cocok: /sungai|muara|tanjung/i,
+    src: "/cukilan/sungai.webp",
+    alt: "Cukilan kayu sungai utara pada malam hari dengan dua perahu dan gudang di tepi air.",
+  },
+  {
+    cocok: /gudang kain/i,
+    src: "/cukilan/gudang-kain.webp",
+    alt: "Cukilan kayu gudang kain dengan tumpukan kain upacara dan peti kayu.",
+  },
+  {
+    cocok: /gudang/i,
+    src: "/cukilan/gudang-pusaka.webp",
+    alt: "Cukilan kayu pintu gudang pusaka berukir naga dengan gembok dan pelita.",
+  },
+  {
+    cocok: /rumah adipati|pendapa/i,
+    src: "/cukilan/rumah-adipati.webp",
+    alt: "Cukilan kayu pendapa rumah adipati pada malam hari dengan lampu dan bayangan pengawal.",
+  },
+  {
+    cocok: /asrama|bhayangkara/i,
+    src: "/cukilan/asrama.webp",
+    alt: "Cukilan kayu asrama bhayangkara dengan tombak, perisai, dan keris.",
+  },
+  {
+    cocok: /bangsal|sumur|halaman/i,
+    src: "/cukilan/halaman-beringin.webp",
+    alt: "Cukilan kayu halaman dengan pohon beringin, sumur batu, dan bangsal kecil.",
+  },
+  {
+    cocok: /gapura|tembok|trowulan/i,
+    src: "/cukilan/gapura-tembok.webp",
+    alt: "Cukilan kayu gapura candi bentar dan tembok bata dengan bengkel ukir kayu.",
+  },
+];
+
+/** Cukilan khusus untuk suasana yang berbeda dari lokasinya. */
+const CUKILAN_KHUSUS: Record<string, { src: string; alt: string }> = {
+  b15e6: {
+    src: "/cukilan/kebakaran-bale.webp",
+    alt: "Cukilan kayu bale catatan terbakar dengan lontar beterbangan.",
+  },
+  b12m: {
+    src: "/cukilan/keris-gang.webp",
+    alt: "Cukilan kayu gang sempit pada malam hari dengan bayangan orang berkeris.",
+  },
+};
+
+/** Suasana simpul dari teks dan nyawa: tenang, tegang, malam, atau darurat. */
+export function suasanaNode(node: BabNode, nyawaRendah = false): Suasana {
+  const judul = node.judul.toLowerCase();
+  const teks = `${judul} ${node.cerita}`.toLowerCase();
+  // "api" hanya dicek di judul agar kiasan seperti "api kecil" tidak dianggap darurat.
+  const darurat = /darah|tertusuk|terbakar/.test(teks) || /\bapi\b/.test(judul);
+  if (node.status.nyawa === 0 || darurat) return "darurat";
+  if (nyawaRendah) return "tegang";
+  if (/malam|gelap|bulan|bintang|senja|fajar/.test(teks)) return "malam";
+  if (/jebakan|tuduh|bohong|rahasia|tipu|curiga|tawaran|sumpah/.test(teks)) return "tegang";
+  return "tenang";
+}
+
+/** Pilih cukilan kayu yang cocok dengan lokasi dan suasana simpul. */
+export function ilustrasiNode(
+  node: BabNode,
+  nyawaRendah = false,
+  id?: string | null,
+): Ilustrasi {
+  const khusus = id ? CUKILAN_KHUSUS[id] : undefined;
+  const lokasi = node.status.lokasi ?? "";
+  const cocok = CUKILAN_LOKASI.find((i) => i.cocok.test(lokasi)) ?? CUKILAN_LOKASI[CUKILAN_LOKASI.length - 1];
+  const pilih = khusus ?? cocok;
+  return { src: pilih.src, alt: pilih.alt, suasana: suasanaNode(node, nyawaRendah) };
+}

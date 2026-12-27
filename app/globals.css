@@ -429,6 +429,76 @@ button {
   inset: 10px;
   border: 1px solid rgba(140, 108, 50, 0.25);
   pointer-events: none;
+  z-index: 2;
+}
+
+/* ---------- Cukilan kayu pada kartu ---------- */
+
+.cukilan {
+  position: relative;
+  margin: -34px calc(clamp(20px, 4vw, 44px) * -1) 24px;
+  background: #2a1b10;
+  border-bottom: 1px solid var(--garis);
+  overflow: hidden;
+}
+
+.cukilan img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 6;
+  object-fit: cover;
+  object-position: center;
+  transition: filter 0.3s ease;
+}
+
+.cukilan::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.14), inset 0 -34px 40px -30px rgba(20, 12, 6, 0.6);
+}
+
+.cukilan figcaption {
+  position: absolute;
+  left: 12px;
+  bottom: 10px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 9px;
+  background: rgba(247, 236, 215, 0.92);
+  border: 1px solid rgba(140, 108, 50, 0.45);
+  border-radius: 2px;
+  color: #4b3520;
+  font-size: 0.68rem;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+}
+
+.cukilan-jenis {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.58rem;
+  color: var(--cokelat-muda);
+}
+
+.cukilan[data-suasana="malam"] img {
+  filter: brightness(0.9) saturate(0.9) contrast(1.04);
+}
+
+.cukilan[data-suasana="tegang"] img {
+  filter: contrast(1.08) saturate(0.88) brightness(0.96);
+}
+
+.cukilan[data-suasana="darurat"] img {
+  filter: contrast(1.12) saturate(0.85) sepia(0.18) hue-rotate(-10deg);
+}
+
+.cukilan[data-suasana="darurat"]::after {
+  box-shadow: inset 0 0 0 1px rgba(140, 58, 42, 0.4), inset 0 -44px 48px -32px rgba(140, 58, 42, 0.55);
 }
 
 .bab-nomor {
@@ -625,6 +695,11 @@ button {
   border-radius: 4px;
   padding: 38px clamp(22px, 5vw, 46px);
   box-shadow: 0 26px 60px rgba(0, 0, 0, 0.42);
+  overflow: hidden;
+}
+
+.penutup-kartu .cukilan {
+  margin: -38px calc(clamp(22px, 5vw, 46px) * -1) 28px;
 }
 
 .penutup h2 {
@@ -1202,6 +1277,10 @@ button {
     padding: 26px 20px 26px;
   }
 
+  .panggung .cukilan {
+    margin: -26px -20px 24px;
+  }
+
   .kepala {
     padding: 14px 0 10px;
   }
@@ -1215,6 +1294,16 @@ button {
 @media (max-width: 520px) {
   .pembuka-kartu {
     padding: 32px 20px 28px;
+  }
+
+  .cukilan img {
+    aspect-ratio: 16 / 7;
+  }
+
+  .cukilan figcaption {
+    left: 8px;
+    bottom: 8px;
+    font-size: 0.62rem;
   }
 
   .cerita {
