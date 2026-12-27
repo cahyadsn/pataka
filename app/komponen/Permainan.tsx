@@ -178,7 +178,7 @@ function akhirDari(node: BabNode, id?: string | null): Akhir {
   return {
     id: id ?? undefined,
     judul: node.judul,
-    cerita: node.cerita,
+    cerita: susunCerita(node, node.status.barang, node.status.nyawa <= 2),
     bab: node.bab,
   };
 }
@@ -271,11 +271,7 @@ export default function Permainan() {
 
       // Node akhir (pilihan kosong) selalu membuka layar penutup.
       if (simpul.pilihan.length === 0) {
-        setAkhir(
-          simpan.akhir
-            ? { ...simpan.akhir, id: simpan.akhir.id ?? simpan.nodeId ?? undefined }
-            : akhirDari(simpul, simpan.nodeId),
-        );
+        setAkhir(akhirDari(simpul, simpan.akhir?.id ?? simpan.nodeId));
         setTahap("akhir");
         if (simpan.nodeId && ID_AKHIR.has(simpan.nodeId)) {
           setDitemukan((lama) =>
